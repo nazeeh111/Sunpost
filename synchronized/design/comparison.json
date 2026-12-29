@@ -1,0 +1,160 @@
+{
+  "initial_tiles": 871,
+  "initial_error": 0.08200000000000002,
+  "retained": 706,
+  "minimum_pruning_slack": 0.0002969562589392105,
+  "added": [
+    [
+      18,
+      1534
+    ],
+    [
+      16,
+      1183
+    ],
+    [
+      7,
+      1094
+    ],
+    [
+      13,
+      2043
+    ],
+    [
+      8,
+      1193
+    ],
+    [
+      1,
+      308
+    ],
+    [
+      19,
+      1524
+    ],
+    [
+      17,
+      1384
+    ],
+    [
+      6,
+      895
+    ],
+    [
+      14,
+      2456
+    ],
+    [
+      15,
+      771
+    ],
+    [
+      5,
+      745
+    ],
+    [
+      4,
+      597
+    ],
+    [
+      3,
+      709
+    ],
+    [
+      2,
+      349
+    ],
+    [
+      20,
+      1937
+    ]
+  ],
+  "changed_labels": 180,
+  "plate_sha256": "0099580ee5123daeaa8046760e6e78aebac81a10b1baededd69ce04d4b88173c",
+  "shifts_mm": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      -0.01,
+      -0.01
+    ],
+    [
+      -0.01,
+      0.01
+    ],
+    [
+      0.01,
+      -0.01
+    ],
+    [
+      0.01,
+      0.01
+    ]
+  ],
+  "training": {
+    "divisions": 16,
+    "cutoff": 2,
+    "revised": {
+      "core": {
+        "aligned": 0.0809831,
+        "all_five": 0.0853616,
+        "persistent": 0.08459226202403491
+      },
+      "signed": {
+        "aligned": 0.0781606,
+        "all_five": 0.0824075,
+        "persistent": 0.08240745588923737
+      },
+      "training_min": 0.9186252184442892,
+      "positive_tiles": 722
+    },
+    "original": {
+      "core": {
+        "aligned": 0.101876,
+        "all_five": 0.1447711,
+        "persistent": 0.10240346380675136
+      },
+      "signed": {
+        "aligned": 0.0985836,
+        "all_five": 0.14163,
+        "persistent": 0.10014725233965716
+      },
+      "training_min": 0.9265875195591735,
+      "positive_tiles": 722
+    }
+  },
+  "check": {
+    "divisions": 40,
+    "cutoff": 3,
+    "revised": {
+      "core": {
+        "aligned": 0.0806433,
+        "all_five": 0.0856748,
+        "persistent": 0.08567476867146162
+      },
+      "signed": {
+        "aligned": 0.0778743,
+        "all_five": 0.0835905,
+        "persistent": 0.08359048590926721
+      },
+      "training_min": 0.9186252184442892,
+      "positive_tiles": 722
+    },
+    "original": {
+      "core": {
+        "aligned": 0.1028158,
+        "all_five": 0.1459388,
+        "persistent": 0.10330150314539355
+      },
+      "signed": {
+        "aligned": 0.099455,
+        "all_five": 0.1427514,
+        "persistent": 0.10110351691020958
+      },
+      "training_min": 0.9265875195591735,
+      "positive_tiles": 722
+    }
+  }
+}

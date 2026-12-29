@@ -1,0 +1,394 @@
+{
+  "uniformity": 0.8,
+  "minimum_contrast": 4,
+  "continuity": 0.9,
+  "segments": 24,
+  "selected": {
+    "model": {
+      "height": 5.25,
+      "rim": 1,
+      "reflectance": 0.92,
+      "exit_transmit": 0.65,
+      "wall_mm": 0.2,
+      "clear_mm": 3.0,
+      "depth_over_clear": 1.75
+    },
+    "image_radius": 24,
+    "quadrature": 6,
+    "image_tail": 0.0006577280143888244,
+    "impulse_minmax": 0.8724429819364096,
+    "min_efficiency": 0.7805413164114104,
+    "max_efficiency": 0.7897167953129712,
+    "nominal": {
+      "min_contrast": 4.30563410177897,
+      "min_bright_cd": 57.23159436695679,
+      "worst_class_error": 0.027927721091651314,
+      "max_direct_error": 0.058813314940256656,
+      "min_direct_throughput": 0.5045022237740562,
+      "min_bright_signal_retained": 0.5054622692688967,
+      "max_viewer_lux": 144.18103398314412
+    },
+    "expected": {
+      "min_contrast": 4.2292374834559885,
+      "min_bright_cd": 56.449550732598226,
+      "worst_class_error": 0.04394019942017213,
+      "max_direct_error": 0.09724888150069022,
+      "min_direct_throughput": 0.496435860233257,
+      "min_bright_signal_retained": 0.4981214058605318,
+      "max_viewer_lux": 140.6804957758407
+    },
+    "open_field": {
+      "samples": 471,
+      "min_signal": 0.5044545340029329,
+      "max_signal": 0.5130765562869262,
+      "min_to_peak": 0.9831954468035146
+    },
+    "meets": true
+  },
+  "candidates": [
+    {
+      "model": {
+        "height": 1.5,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 0.5
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 5.395413744134276e-05,
+      "impulse_minmax": 0.05089721398921847,
+      "min_efficiency": 0.9014587949742657,
+      "max_efficiency": 0.9420085770992765,
+      "nominal": {
+        "min_contrast": 4.823773284725979,
+        "min_bright_cd": 64.88686351751832,
+        "worst_class_error": 0.027894240018727867,
+        "max_direct_error": 0.05876632763838918,
+        "min_direct_throughput": 0.5903460249163844,
+        "min_bright_signal_retained": 0.5918001720174583,
+        "max_viewer_lux": 168.6798659828231
+      },
+      "expected": {
+        "min_contrast": 4.733084448325204,
+        "min_bright_cd": 63.97326857679429,
+        "worst_class_error": 0.04390712566310928,
+        "max_direct_error": 0.09720125250045819,
+        "min_direct_throughput": 0.58248936650935,
+        "min_bright_signal_retained": 0.5851529288741196,
+        "max_viewer_lux": 164.58722005823475
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.5903204119451996,
+        "max_signal": 0.6118985133992045,
+        "min_to_peak": 0.9647358165096124
+      },
+      "meets": false
+    },
+    {
+      "model": {
+        "height": 2.25,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 0.75
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 0.00012133101151443422,
+      "impulse_minmax": 0.19056060721991977,
+      "min_efficiency": 0.8783360548505131,
+      "max_efficiency": 0.9050223274034246,
+      "nominal": {
+        "min_contrast": 4.712813738881913,
+        "min_bright_cd": 63.22097664008805,
+        "worst_class_error": 0.027908761915137137,
+        "max_direct_error": 0.05878693723015116,
+        "min_direct_throughput": 0.5717580817647403,
+        "min_bright_signal_retained": 0.5730119130568795,
+        "max_viewer_lux": 163.37831045682088
+      },
+      "expected": {
+        "min_contrast": 4.625220970889841,
+        "min_bright_cd": 62.33556572755961,
+        "worst_class_error": 0.04392172875602807,
+        "max_direct_error": 0.09722269017310226,
+        "min_direct_throughput": 0.5641122830770614,
+        "min_bright_signal_retained": 0.5665258968132492,
+        "max_viewer_lux": 159.41333836202352
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.5717043347779207,
+        "max_signal": 0.5879153372627591,
+        "min_to_peak": 0.9724262977041656
+      },
+      "meets": false
+    },
+    {
+      "model": {
+        "height": 3.0,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 1.0
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 0.00021553602565389094,
+      "impulse_minmax": 0.4028766439300247,
+      "min_efficiency": 0.8534163512488152,
+      "max_efficiency": 0.872138121129107,
+      "nominal": {
+        "min_contrast": 4.604785979287563,
+        "min_bright_cd": 61.615977273161384,
+        "worst_class_error": 0.02791736246039389,
+        "max_direct_error": 0.058798932439316554,
+        "min_direct_throughput": 0.5537688481565226,
+        "min_bright_signal_retained": 0.5549103575755738,
+        "max_viewer_lux": 158.24834240806928
+      },
+      "expected": {
+        "min_contrast": 4.520190462864483,
+        "min_bright_cd": 60.758032445274665,
+        "worst_class_error": 0.04393012028414667,
+        "max_direct_error": 0.09723463043228586,
+        "min_direct_throughput": 0.5459474747977897,
+        "min_bright_signal_retained": 0.547823395747793,
+        "max_viewer_lux": 154.4071300754937
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.5537166613405656,
+        "max_signal": 0.5665850954138998,
+        "min_to_peak": 0.9772877292793353
+      },
+      "meets": false
+    },
+    {
+      "model": {
+        "height": 3.75,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 1.25
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 0.00033644704794474374,
+      "impulse_minmax": 0.6138335298739059,
+      "min_efficiency": 0.8283818018500045,
+      "max_efficiency": 0.8424613829697644,
+      "nominal": {
+        "min_contrast": 4.500559113898937,
+        "min_bright_cd": 60.07977257629951,
+        "worst_class_error": 0.027922400024748217,
+        "max_direct_error": 0.05880592758007008,
+        "min_direct_throughput": 0.5365201100209384,
+        "min_bright_signal_retained": 0.5375846843548204,
+        "max_viewer_lux": 153.32515540963487
+      },
+      "expected": {
+        "min_contrast": 4.4188397373936485,
+        "min_bright_cd": 59.24832802880528,
+        "worst_class_error": 0.04393501385472143,
+        "max_direct_error": 0.09724154573251187,
+        "min_direct_throughput": 0.5284508878112552,
+        "min_bright_signal_retained": 0.5302563482887435,
+        "max_viewer_lux": 149.6030248395132
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.536469474176859,
+        "max_signal": 0.5473248188853171,
+        "min_to_peak": 0.9801665403542887
+      },
+      "meets": false
+    },
+    {
+      "model": {
+        "height": 4.5,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 1.5
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 0.00048390773074822983,
+      "impulse_minmax": 0.7722536829658143,
+      "min_efficiency": 0.8039954855492503,
+      "max_efficiency": 0.8151557963254725,
+      "nominal": {
+        "min_contrast": 4.400808420860268,
+        "min_bright_cd": 58.61858359111475,
+        "worst_class_error": 0.02792556683348657,
+        "max_direct_error": 0.058810323401463416,
+        "min_direct_throughput": 0.5200982379621343,
+        "min_bright_signal_retained": 0.5211050557462172,
+        "max_viewer_lux": 148.63575781980208
+      },
+      "expected": {
+        "min_contrast": 4.321822887730528,
+        "min_bright_cd": 57.81245402041585,
+        "worst_class_error": 0.04393809662484005,
+        "max_direct_error": 0.09724590398479294,
+        "min_direct_throughput": 0.5119805375426971,
+        "min_bright_signal_retained": 0.513723311400664,
+        "max_viewer_lux": 145.02722296535168
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.5200491058064617,
+        "max_signal": 0.529596579218147,
+        "min_to_peak": 0.9819721769619805
+      },
+      "meets": false
+    },
+    {
+      "model": {
+        "height": 5.25,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 0.0006577280143888244,
+      "impulse_minmax": 0.8724429819364096,
+      "min_efficiency": 0.7805413164114104,
+      "max_efficiency": 0.7897167953129712,
+      "nominal": {
+        "min_contrast": 4.30563410177897,
+        "min_bright_cd": 57.23159436695679,
+        "worst_class_error": 0.027927721091651314,
+        "max_direct_error": 0.058813314940256656,
+        "min_direct_throughput": 0.5045022237740562,
+        "min_bright_signal_retained": 0.5054622692688967,
+        "max_viewer_lux": 144.18103398314412
+      },
+      "expected": {
+        "min_contrast": 4.2292374834559885,
+        "min_bright_cd": 56.449550732598226,
+        "worst_class_error": 0.04394019942017213,
+        "max_direct_error": 0.09724888150069022,
+        "min_direct_throughput": 0.496435860233257,
+        "min_bright_signal_retained": 0.4981214058605318,
+        "max_viewer_lux": 140.6804957758407
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.5044545340029329,
+        "max_signal": 0.5130765562869262,
+        "min_to_peak": 0.9831954468035146
+      },
+      "meets": true
+    },
+    {
+      "model": {
+        "height": 6.0,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 2.0
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 0.0008576847365675522,
+      "impulse_minmax": 0.9295994627161427,
+      "min_efficiency": 0.7580959132573031,
+      "max_efficiency": 0.7658352905498071,
+      "nominal": {
+        "min_contrast": 4.214866286544786,
+        "min_bright_cd": 55.91482942755585,
+        "worst_class_error": 0.027929284894579687,
+        "max_direct_error": 0.0588154873630824,
+        "min_direct_throughput": 0.4896912952876429,
+        "min_bright_signal_retained": 0.49061148857853065,
+        "max_viewer_lux": 139.94990293979652
+      },
+      "expected": {
+        "min_contrast": 4.140919859738448,
+        "min_bright_cd": 55.155683820499455,
+        "worst_class_error": 0.04394172895272386,
+        "max_direct_error": 0.09725105001194256,
+        "min_direct_throughput": 0.4817278792973441,
+        "min_bright_signal_retained": 0.4833604058202219,
+        "max_viewer_lux": 136.5519867919931
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.48964498355457753,
+        "max_signal": 0.4975659159500256,
+        "min_to_peak": 0.9840806370743377
+      },
+      "meets": true
+    },
+    {
+      "model": {
+        "height": 7.5,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.2,
+        "clear_mm": 3.0,
+        "depth_over_clear": 2.5
+      },
+      "image_radius": 24,
+      "quadrature": 6,
+      "image_tail": 0.0013349537011839317,
+      "impulse_minmax": 0.9765222772211323,
+      "min_efficiency": 0.7161694665777976,
+      "max_efficiency": 0.7219682743603901,
+      "nominal": {
+        "min_contrast": 4.045492753010782,
+        "min_bright_cd": 53.472526335055385,
+        "worst_class_error": 0.02793141773465424,
+        "max_direct_error": 0.058818451184712406,
+        "min_direct_throughput": 0.4622130699823492,
+        "min_bright_signal_retained": 0.4629663971105791,
+        "max_viewer_lux": 132.09898269409027
+      },
+      "expected": {
+        "min_contrast": 3.976067372289761,
+        "min_bright_cd": 52.755901344329914,
+        "worst_class_error": 0.04394381861491525,
+        "max_direct_error": 0.09725401571894043,
+        "min_direct_throughput": 0.4545258166243207,
+        "min_bright_signal_retained": 0.4560621479659887,
+        "max_viewer_lux": 128.89155267125832
+      },
+      "open_field": {
+        "samples": 471,
+        "min_signal": 0.4621693283724499,
+        "max_signal": 0.4690718117350311,
+        "min_to_peak": 0.9852848046079556
+      },
+      "meets": false
+    }
+  ],
+  "source": {
+    "plate_pitch": 3.2,
+    "pixels": [
+      48,
+      30
+    ],
+    "rear_bitmap_sha256": "e97ab54eeef6acddfdc03528f015e2776956429040b0d152e8a74158611f26dc"
+  }
+}

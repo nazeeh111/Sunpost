@@ -1,0 +1,80 @@
+-- Copyright 2026 WireWitness contributors and Sunpost contributors
+-- SPDX-License-Identifier: Apache-2.0
+-- Modified for Sunpost. The I/O protocol transports independent optical decisions.
+-- Convert the structured history proved by the driver into equations
+-- over the bytes actually transferred, including short reads and writes.
+from Prim.Native.Nat use ℕ
+from native.List use length, take
+from Rattle.std.specs.Lemmas.Io use
+    append_nothing, count_is, read_transfers, write_transfers, writes_transfer
+from Rattle.std.specs.System.Io use
+    Exchange, Transfers, bytes_in, bytes_out, bytes_read
+from Rattle.sunpost.specs use Gathered, begin, appendRead, AtEnd, ExitEvidence, complete,
+    failedRead, shortFrame, failedWrite, Report, reassemble, run
+from std.List use List, [], ◌∷◌, ◌++◌
+from std.Path use ap, refl, subst, sym, ◌∙◌, ◌≡◌
+
+pub empty : (xs : List ℕ) → length xs ≡ 0 → xs ≡ []
+empty [] _ = refl
+empty (_ ∷ _) eq = absurd omega
+
+gather : (calls : List Exchange) (input : List ℕ) →
+  Gathered calls input → Transfers 0 1 calls input []
+gather _ _ begin = record { nothing_else = refl; reads = refl; writes = refl; }
+gather _ _ (appendRead before _ xs _ _ prior it _ _) =
+  read_transfers (gather before xs prior) it
+
+atEnd : (calls : List Exchange) (input : List ℕ) →
+  AtEnd calls input → Transfers 0 1 calls input []
+atEnd calls input done =
+  let it = done.lastRead in
+  let none = empty (bytes_read it.call) (it.has_bytes ∙ count_is it.call 0 done.eof) in
+  let unchanged = ap (input ++◌) none ∙ append_nothing input in
+  subst (λ xs. Transfers 0 1 calls xs []) unchanged
+    (read_transfers (gather done.before input done.collected) it)
+
+pub report : (calls : List Exchange) (status : ℕ) →
+  ExitEvidence calls status → Report calls status
+report calls status (complete rc good) =
+  let (sent, allSent, t) = writes_transfer (atEnd _ _ good.accepted) good.emitted in
+  record {
+    reason = complete rc good;
+    ok = λ _.
+      (subst (λ xs. reassemble xs [] ≡ xs) (sym t.reads) good.aligned,
+       t.writes ∙ sym (append_nothing sent) ∙ allSent ∙ ap run (sym t.reads));
+    readFailure = λ bad. absurd omega;
+    rejected = λ bad. absurd omega;
+    incomplete = λ bad. absurd omega;
+  }
+report _ _ (failedRead rc err) =
+  let before = gather _ _ err.gathered in
+  record {
+    reason = failedRead rc err;
+    ok = λ bad. absurd omega;
+    readFailure = λ _. (read_transfers before err.attempt).writes;
+    rejected = λ bad. absurd omega;
+    incomplete = λ bad. absurd omega;
+  }
+report _ _ (shortFrame rc badFrame) =
+  let t = atEnd _ _ badFrame.finished in
+  record {
+    reason = shortFrame rc badFrame;
+    ok = λ bad. absurd omega;
+    readFailure = λ bad. absurd omega;
+    rejected = λ _. (badFrame.suffix, badFrame.nonempty, badFrame.short,
+      subst (λ xs. reassemble xs badFrame.suffix ≡ xs) (sym t.reads) badFrame.exact, t.writes);
+    incomplete = λ bad. absurd omega;
+  }
+report _ _ (failedWrite rc err) =
+  let (_, left, previous, it, stopped, _) = err.blocked.1 in
+  let (sent, covers, t) = writes_transfer (atEnd _ _ err.accepted) previous in
+  let u = write_transfers t it in
+  let unchanged = ap (λ n. sent ++ take n left) stopped ∙ append_nothing sent in
+  record {
+    reason = failedWrite rc err;
+    ok = λ bad. absurd omega;
+    readFailure = λ bad. absurd omega;
+    rejected = λ bad. absurd omega;
+    incomplete = λ _. (left, it.not_empty,
+      ap (◌++ left) (u.writes ∙ unchanged) ∙ covers ∙ ap run (sym u.reads));
+  }

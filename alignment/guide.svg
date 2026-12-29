@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 300.6 212.4" width="1180" height="834">
+<title>Sunpost alignment regions as seen at the diffuser</title>
+<rect x="-14" y="-14" width="300.6" height="212.4" fill="#f7f6ef"/>
+<rect width="272.6" height="184.4" fill="#171d21"/>
+<rect x="18.700000000000003" y="18.700000000000003" width="235.20000000000002" height="147.0" fill="#35424a"/>
+<text x="136.3" y="87.2" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="5.2" fill="white">Sunpost   /   Gauge map</text>
+<text x="136.3" y="95.2" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.4" fill="#ffe7be">Each gold square is one 4.9 mm reading region.</text>
+<text x="136.3" y="102.2" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.1" fill="white">Seen from the diffuser. Use this diagram for locating marks only.</text>
+<rect x="21.058547762896215" y="7.784839298352456" width="2.621500000000001" height="5.242999999999999" fill="#ffffff"/>
+<rect x="21.230047762896216" y="7.956339298352456" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="23.680047762896216" y1="10.406339298352457" x2="20.680047762896216" y2="-3.5" stroke="#bd6416" stroke-width=".33"/>
+<text x="20.680047762896216" y="-5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X1-</text>
+<rect x="28.580047762896218" y="7.784839298352456" width="2.621500000000001" height="5.242999999999999" fill="#ffffff"/>
+<rect x="26.13004776289622" y="7.956339298352456" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="28.580047762896218" y1="10.406339298352457" x2="31.580047762896218" y2="-3.5" stroke="#bd6416" stroke-width=".33"/>
+<text x="31.580047762896218" y="-5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X1+</text>
+<rect x="21.058547762896215" y="169.48483929835245" width="2.621500000000001" height="5.242999999999995" fill="#ffffff"/>
+<rect x="21.230047762896216" y="169.65633929835246" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="23.680047762896216" y1="172.10633929835245" x2="20.680047762896216" y2="186.4" stroke="#bd6416" stroke-width=".33"/>
+<text x="20.680047762896216" y="190.4" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X3-</text>
+<rect x="28.580047762896218" y="169.48483929835245" width="2.621500000000001" height="5.242999999999995" fill="#ffffff"/>
+<rect x="26.13004776289622" y="169.65633929835246" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="28.580047762896218" y1="172.10633929835245" x2="31.580047762896218" y2="186.4" stroke="#bd6416" stroke-width=".33"/>
+<text x="31.580047762896218" y="190.4" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X3+</text>
+<rect x="236.65854776289623" y="7.784839298352456" width="2.6214999999999975" height="5.242999999999999" fill="#ffffff"/>
+<rect x="236.83004776289624" y="7.956339298352456" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="239.28004776289623" y1="10.406339298352457" x2="236.28004776289623" y2="-3.5" stroke="#bd6416" stroke-width=".33"/>
+<text x="236.28004776289623" y="-5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X2-</text>
+<rect x="244.18004776289624" y="7.784839298352456" width="2.6214999999999975" height="5.242999999999999" fill="#ffffff"/>
+<rect x="241.73004776289625" y="7.956339298352456" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="244.18004776289624" y1="10.406339298352457" x2="247.18004776289624" y2="-3.5" stroke="#bd6416" stroke-width=".33"/>
+<text x="247.18004776289624" y="-5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X2+</text>
+<rect x="236.65854776289623" y="169.48483929835245" width="2.6214999999999975" height="5.242999999999995" fill="#ffffff"/>
+<rect x="236.83004776289624" y="169.65633929835246" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="239.28004776289623" y1="172.10633929835245" x2="236.28004776289623" y2="186.4" stroke="#bd6416" stroke-width=".33"/>
+<text x="236.28004776289623" y="190.4" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X4-</text>
+<rect x="244.18004776289624" y="169.48483929835245" width="2.6214999999999975" height="5.242999999999995" fill="#ffffff"/>
+<rect x="241.73004776289625" y="169.65633929835246" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="244.18004776289624" y1="172.10633929835245" x2="247.18004776289624" y2="186.4" stroke="#bd6416" stroke-width=".33"/>
+<text x="247.18004776289624" y="190.4" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">X4+</text>
+<rect x="6.358547762896216" y="22.484839298352455" width="5.242999999999999" height="2.621500000000001" fill="#ffffff"/>
+<rect x="6.530047762896216" y="22.656339298352457" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="8.980047762896216" y1="25.106339298352456" x2="-2" y2="25.106339298352456" stroke="#bd6416" stroke-width=".33"/>
+<text x="-6" y="26.106339298352456" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y1-</text>
+<rect x="6.358547762896216" y="30.006339298352458" width="5.242999999999999" height="2.6215000000000046" fill="#ffffff"/>
+<rect x="6.530047762896216" y="27.55633929835246" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="8.980047762896216" y1="30.006339298352458" x2="-2" y2="30.006339298352458" stroke="#bd6416" stroke-width=".33"/>
+<text x="-6" y="31.006339298352458" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y1+</text>
+<rect x="256.2585477628962" y="22.484839298352455" width="5.242999999999938" height="2.621500000000001" fill="#ffffff"/>
+<rect x="256.4300477628962" y="22.656339298352457" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="258.8800477628962" y1="25.106339298352456" x2="274.6" y2="25.106339298352456" stroke="#bd6416" stroke-width=".33"/>
+<text x="278.6" y="26.106339298352456" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y3-</text>
+<rect x="256.2585477628962" y="30.006339298352458" width="5.242999999999938" height="2.6215000000000046" fill="#ffffff"/>
+<rect x="256.4300477628962" y="27.55633929835246" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="258.8800477628962" y1="30.006339298352458" x2="274.6" y2="30.006339298352458" stroke="#bd6416" stroke-width=".33"/>
+<text x="278.6" y="31.006339298352458" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y3+</text>
+<rect x="6.358547762896216" y="149.8848392983525" width="5.242999999999999" height="2.6214999999999975" fill="#ffffff"/>
+<rect x="6.530047762896216" y="150.0563392983525" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="8.980047762896216" y1="152.5063392983525" x2="-2" y2="152.5063392983525" stroke="#bd6416" stroke-width=".33"/>
+<text x="-6" y="153.5063392983525" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y2-</text>
+<rect x="6.358547762896216" y="157.40633929835246" width="5.242999999999999" height="2.6214999999999975" fill="#ffffff"/>
+<rect x="6.530047762896216" y="154.95633929835247" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="8.980047762896216" y1="157.40633929835246" x2="-2" y2="157.40633929835246" stroke="#bd6416" stroke-width=".33"/>
+<text x="-6" y="158.40633929835246" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y2+</text>
+<rect x="256.2585477628962" y="149.8848392983525" width="5.242999999999938" height="2.6214999999999975" fill="#ffffff"/>
+<rect x="256.4300477628962" y="150.0563392983525" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="258.8800477628962" y1="152.5063392983525" x2="274.6" y2="152.5063392983525" stroke="#bd6416" stroke-width=".33"/>
+<text x="278.6" y="153.5063392983525" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y4-</text>
+<rect x="256.2585477628962" y="157.40633929835246" width="5.242999999999938" height="2.6214999999999975" fill="#ffffff"/>
+<rect x="256.4300477628962" y="154.95633929835247" width="4.9" height="4.9" stroke="#f9c351" stroke-width=".4" fill="none"/>
+<line x1="258.8800477628962" y1="157.40633929835246" x2="274.6" y2="157.40633929835246" stroke="#bd6416" stroke-width=".33"/>
+<text x="278.6" y="158.40633929835246" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="3.2" fill="#18232b">Y4+</text>
+</svg>

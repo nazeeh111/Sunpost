@@ -1,0 +1,17 @@
+{
+  "optimization": "duplex",
+  "printed_tiles": 3893760,
+  "unique_tiles": 1717040,
+  "area_tests": 635,
+  "direct_tests": 42,
+  "quantum": 1073741824,
+  "budget": 107374182,
+  "sky_tests": 1,
+  "cd_scale": 1048576,
+  "sky_low": 7794021,
+  "sky_required": 7273494,
+  "program_sha256": "e0be36bfecc17a72155ebdfb4e177968b3216a65df2061d19edb6ec15be0ac8c",
+  "expected_sha256": "53af84c4174426bf930fb13614c81e3a2f84e7d1d621e26a53b434ce136f3fef",
+  "output_sha256": "53af84c4174426bf930fb13614c81e3a2f84e7d1d621e26a53b434ce136f3fef",
+  "verified_records": 1717718
+}

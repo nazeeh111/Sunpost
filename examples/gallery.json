@@ -1,0 +1,93 @@
+{
+  "title": "Atlantic in close view",
+  "size": [
+    48,
+    30
+  ],
+  "tracks": [
+    {
+      "site": {
+        "name": "Reykjavík",
+        "lat": 64.1466,
+        "lon": -21.9426,
+        "zone": "Atlantic/Reykjavik"
+      },
+      "label": "Sounding",
+      "start": "2027-06-21T12:25:00Z",
+      "minutes": 12,
+      "frames": [
+        "frames/whale-1.png",
+        "frames/whale-2.png",
+        "frames/whale-3.png",
+        "frames/whale-4.png",
+        "frames/whale-5.png",
+        "frames/whale-6.png",
+        "frames/whale-7.png"
+      ]
+    },
+    {
+      "site": {
+        "name": "Lisbon",
+        "lat": 38.7223,
+        "lon": -9.1393,
+        "zone": "Europe/Lisbon"
+      },
+      "label": "Under sail",
+      "start": "2027-06-21T12:25:00Z",
+      "minutes": 12,
+      "frames": [
+        "frames/sail-1.png",
+        "frames/sail-2.png",
+        "frames/sail-3.png",
+        "frames/sail-4.png",
+        "frames/sail-5.png",
+        "frames/sail-6.png",
+        "frames/sail-7.png"
+      ]
+    },
+    {
+      "site": {
+        "name": "Dakar",
+        "lat": 14.7167,
+        "lon": -17.4677,
+        "zone": "Africa/Dakar"
+      },
+      "label": "Homeward",
+      "start": "2027-06-21T12:25:00Z",
+      "minutes": 12,
+      "frames": [
+        "frames/bird-1.png",
+        "frames/bird-2.png",
+        "frames/bird-3.png",
+        "frames/bird-4.png",
+        "frames/bird-5.png",
+        "frames/bird-6.png",
+        "frames/bird-7.png"
+      ]
+    }
+  ],
+  "search": {
+    "pitches": [
+      3.2
+    ],
+    "gaps": [
+      8.61
+    ],
+    "apertures": [
+      0.325
+    ],
+    "normals": [
+      [
+        158.19,
+        71.82
+      ]
+    ],
+    "rolls": [
+      7.51
+    ],
+    "shortlist": 1,
+    "hold_seconds": 60,
+    "error": 0.1,
+    "contrast": 4
+  }
+}

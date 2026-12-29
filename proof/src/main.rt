@@ -1,0 +1,155 @@
+// Copyright 2026 WireWitness contributors and Sunpost contributors
+// SPDX-License-Identifier: Apache-2.0
+// Modified for Sunpost. The I/O protocol transports independent optical decisions.
+#![targets("x86_64-linux")]
+
+use std::io;
+
+pub type Row = (usize, usize, usize, usize);
+
+
+/// The two costs are lit (if printed opaque) and dark + cost (if clear).
+/// Positive price discourages stray light through unneeded openings.
+/// The same inequality detects excessive pairwise overlap.
+#[total]
+pub fn open_tile(lit: usize, dark: usize, cost: usize) -> usize
+    ensures { result ≡ specs.openTile lit dark cost }
+    ensures range { result ≤ 1 }
+    ensures optimal_clear { result ≡ 1 → dark + cost < lit }
+    ensures optimal_opaque { result ≡ 0 → lit ≤ dark + cost }
+    ensures tie { lit ≡ dark + cost → result ≡ 0 }
+{
+    if lit <= dark { return 0; }
+    if cost < lit - dark { 1 } else { 0 }
+}
+
+/// Verify hit is a valid mass and the missed mass fits in the budget.
+#[total]
+pub fn covers(hit: usize, total: usize, error: usize) -> usize
+    ensures { result ≡ specs.covers hit total error }
+    ensures range { result ≤ 1 }
+    ensures sound { result ≡ 1 → (hit ≤ total) × (total ≤ hit + error) }
+    ensures complete { hit ≤ total → total ≤ hit + error → result ≡ 1 }
+{
+    if hit > total { return 0; }
+    if total - hit <= error { 1 } else { 0 }
+}
+
+#[total]
+fn step(row: Row) -> usize
+    ensures { result ≡ specs.step row }
+{
+    let (kind, a, b, c) = row;
+    if kind == 0 { return open_tile(a, b, c); }
+    if kind == 1 { return covers(a, b, c); }
+    2
+}
+
+#[total]
+pub fn compile(program: &[Row]) -> Vec<usize>
+    ensures { result ≡ specs.fold program.now [] }
+{
+    let mut bank = Vec::new();
+    for &row in program {
+        let word = step(row);
+        bank.push(word);
+    }
+    bank
+}
+
+/// Four little-endian fields in each complete input frame.
+pub type Frame = [u8; 16];
+
+#[total]
+fn decode(field: [u8; 4]) -> usize
+    ensures { result ≡ specs.number field }
+    ensures roundtrip { specs.field result ≡ field }
+{
+    u32::from_le_bytes(field) as usize
+}
+
+#[total]
+fn rows(frames: &[Frame]) -> Vec<Row>
+    ensures { result ≡ specs.rows frames.now [] }
+{
+    let mut program = Vec::new();
+    for &frame in frames {
+        program.push((
+            decode([frame[0], frame[1], frame[2], frame[3]]),
+            decode([frame[4], frame[5], frame[6], frame[7]]),
+            decode([frame[8], frame[9], frame[10], frame[11]]),
+            decode([frame[12], frame[13], frame[14], frame[15]]),
+        ));
+    }
+    program
+}
+
+#[total]
+fn encode(words: &[usize]) -> Vec<u8>
+    ensures { result ≡ specs.encode words.now [] }
+{
+    let mut output = Vec::new();
+    for &word in words {
+        output.extend_from_bytes(&word.to_le_bytes());
+    }
+    output
+}
+
+/// Transform a byte slice into a residual suffix and the output bytes of
+/// its complete frames. I/O rejects a nonempty suffix before writing.
+#[total]
+pub fn translate(bytes: &[u8]) -> (&[u8], Vec<u8>)
+    ensures rest { length result.0.now < 16 }
+    ensures exact { specs.reassemble bytes.now result.0.now ≡ bytes.now }
+    ensures output { result.1 ≡ specs.run bytes.now }
+{
+    let (frames, rest) = bytes.as_chunks::<16>();
+    let program = rows(frames);
+    let bank = compile(&program);
+    (rest, encode(&bank))
+}
+
+/// The entire successful byte stream, including EOF, is available before
+/// a single output request. A rejected suffix exits without writing.
+#[never_panics]
+fn finish(input: &[u8]) -> u8
+    requires io { specs.AtEnd io.old input.now }
+    always io { specs.Own specs.Open io.log }
+    ensures io { specs.ExitEvidence io.new result }
+{
+    let (rest, output) = translate(input);
+    if !rest.is_empty() { return 3; }
+    match io::write_all(1, output.as_slice()) {
+        Ok(()) => 0,
+        Err(_) => 4,
+    }
+}
+
+#[never_panics]
+fn receive() -> u8
+    requires io { [] ≡ io.old }
+    always io { specs.Own specs.Open io.log }
+    ensures io { specs.ExitEvidence io.new result }
+{
+    let mut buffer = [0u8; 8192];
+    let mut input = Vec::new();
+    loop {
+        let count = match io::read(0, &mut buffer) {
+            Ok(n) => n,
+            Err(_) => return 2,
+        };
+        if count == 0 {
+            return finish(input.as_slice());
+        }
+        let chunk = buffer.split_at(count).0;
+        input.extend_from_bytes(chunk);
+    }
+}
+
+#[never_panics]
+fn main() -> u8
+    always io { specs.Own specs.Open io.log }
+    ensures io { specs.Report (specs.all_calls io.log) result }
+{
+    receive()
+}

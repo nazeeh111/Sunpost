@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunpost · Optical simulator</title>
+<meta name="color-scheme" content="dark">
+<style>
+/* %%OFL%% */
+@font-face{font-family:Inter;src:url(data:font/woff2;base64,%%INTER%%) format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+:root{--ink:#fafafa;--dim:#bcbcbc;--meta:#a3a3a3;--rule:#303030;--amber:#f2b33d;--pad:clamp(16px,4vw,64px)}
+*{box-sizing:border-box}
+body{margin:0;background:#000;color:var(--ink);font:14px/1.48 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}h1,h2,h3,strong,b{font-weight:560}
+h1{font-size:clamp(23px,2vw,30px);line-height:1.18;letter-spacing:-.045em}
+h2{font-size:19px;letter-spacing:-.03em}h3{font-size:16px;letter-spacing:-.02em}
+main,header{width:min(100%,1488px);padding:0 var(--pad);margin:auto}
+main{padding-bottom:48px}header,.row,.brand,.bar,.actions,nav,.inline,.phead,.timeline,.tools,.bottombar{display:flex;align-items:center;gap:12px}
+header,.row,.phead,.bottombar{justify-content:space-between}
+header{min-height:72px;border-bottom:1px solid #252525}
+button,select,input{font:inherit;color:inherit;font-variant-numeric:tabular-nums}
+button,select{font-weight:540;background:#202020;border:0;border-radius:8px;min-height:36px;cursor:pointer;padding:8px 14px}
+button{display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .14s}
+button:hover,select:hover{background:#383838}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,canvas:focus-visible{outline:2px solid white;outline-offset:4px}
+button svg,.inline svg{width:17px;height:17px;flex-shrink:0;stroke:currentColor;stroke-width:1.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.brand{font-size:21px;font-weight:620;letter-spacing:-.055em;gap:10px}
+.brand svg{width:29px;height:29px}.product{font-size:13px;font-weight:460;color:var(--meta);letter-spacing:0;margin-left:6px}
+nav{gap:20px}nav button,.plain{background:none;color:var(--dim);font-size:13px;padding:8px 4px}
+nav button:hover,.plain:hover{color:white;background:transparent}
+nav button[aria-pressed=true]{color:white;text-decoration:underline;text-underline-offset:8px;text-decoration-thickness:1px}
+.small,figcaption,.location,.scale,.stamp{font-size:12px;color:var(--meta);font-weight:450}
+.intro{align-items:end;margin:28px 0 20px;gap:16px}
+.intro p{margin-top:6px;color:var(--dim);font-size:14px;max-width:74ch}
+.names{gap:4px}.read{font-size:20px;letter-spacing:-.04em;text-align:right;white-space:nowrap}
+.stamp{margin-top:2px;text-align:right}
+.plates{display:grid;grid-template-columns:repeat(var(--cols,3),minmax(0,1fr));gap:16px}
+.plate{background:#121212;border-radius:16px;padding:18px;min-width:0}
+.city{font-size:clamp(18px,1.65vw,23px);line-height:1.18;letter-spacing:-.035em;overflow-wrap:anywhere}
+.phead{align-items:baseline;gap:8px}.local{font-size:14px;color:#eee;white-space:nowrap}
+.location{margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#ababab}
+.screen{position:relative;margin:16px 0 12px;overflow:hidden;border-radius:4px;background:#000;line-height:0}
+.screen canvas{width:100%;height:auto;display:block;cursor:crosshair;image-rendering:pixelated}
+.screen:focus-within{outline:2px solid #fff;outline-offset:3px}
+.blank{font-size:14px;line-height:1.5;position:absolute;inset:0;background:#0b0b0b;color:#ddd;display:grid;place-items:center;text-align:center;padding:12px}
+[hidden]{display:none!important}
+.bottombar{font-size:13px;color:var(--dim);gap:8px}.bottombar span:last-child{font-size:12px;color:var(--meta);white-space:nowrap}
+.timeline{align-items:flex-start;gap:24px;margin:24px 0 20px}
+.actions{gap:6px;padding-top:1px}.circle,.primary{border-radius:99px;min-width:36px;height:36px}
+.circle{padding:8px;background:#1b1b1b}.primary{color:#0b0b0b;background:#f7f7f7;min-width:100px}.primary:hover{background:#d9d9d9}
+.scrub{flex:1;position:relative;min-width:0;height:56px;margin:0 18px}
+.track{position:absolute;left:0;right:0;height:1px;top:19px;background:#5f5f5f}
+.fill{background:#dedede;height:1px}
+#time{position:absolute;width:100%;left:0;top:1px;opacity:.001;cursor:pointer;margin:0;height:36px;z-index:2}
+.scrub:focus-within{outline:1px solid #959595;outline-offset:4px;border-radius:4px}
+.ticks button{background:none;font-size:12px;color:var(--meta);position:absolute;min-height:26px;padding:2px 4px;top:29px;transform:translateX(-50%);white-space:nowrap}
+.ticks button:hover,.ticks button.current{color:white}.ticks button:before,.handle{content:"";position:absolute;display:block;width:7px;height:7px;border-radius:50%;background:#8e8e8e;left:50%;transform:translate(-50%,-50%);top:-10px}
+.ticks button.current:before{background:#eee}.handle{pointer-events:none;z-index:1;width:14px;height:14px;background:white;top:19px}
+.speed{font-size:13px;padding:8px 10px;background:#191919}
+.tools{flex-wrap:wrap;gap:6px}.tools button{font-size:13px;min-height:32px;padding:6px 12px;background:#202020;color:var(--dim)}
+.tools button:hover{background:#303030}.tools button[aria-pressed=true]{background:#e8e8e8;color:#111}
+.tools .plain{background:none}
+.block{margin-top:24px;padding:22px 24px;background:#121212;border-radius:16px}
+.block .row{gap:16px;flex-wrap:wrap}
+.knobs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;margin-top:22px}
+label span{font-size:13px;color:#ccc}label output{font-size:13px;color:#fff;white-space:nowrap}
+.knobs label>div{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;align-items:center}
+.knobs input{width:100%;margin:10px 0 0;height:20px;appearance:none;background:transparent;cursor:pointer}
+input[type=range]{accent-color:#fff}
+.knobs input::-webkit-slider-runnable-track{height:3px;border-radius:3px;background:#494949}
+.knobs input::-moz-range-track{height:3px;background:#494949}
+.knobs input::-webkit-slider-thumb{appearance:none;height:13px;width:13px;border-radius:50%;margin-top:-5px;background:#e5e5e5}
+.hint{color:var(--dim);font-size:13px;margin-top:12px;line-height:1.6}
+footer{margin-top:24px;gap:12px;align-items:start;display:flex;justify-content:space-between;font-size:12px;color:var(--meta)}
+footer p{max-width:75ch}
+.summary{display:flex;gap:24px 40px;margin-top:24px;flex-wrap:wrap}
+.summary strong{display:block;font-size:21px;letter-spacing:-.035em;margin-top:3px;color:white}
+.section{padding:20px 0 8px;border-top:1px solid #252525;margin-top:24px}
+.form{display:flex;gap:16px;flex-wrap:wrap;align-items:end;margin-bottom:20px}
+.form label{display:grid;gap:6px}
+.form input{background:#141414;border:1px solid #444;padding:8px 12px;min-width:90px;height:40px;border-radius:8px}
+.form input[type=number]{width:124px}.form select{height:40px}
+.bigview{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:start}
+.bigview .plate,.largeplate{max-width:760px;width:100%;margin:auto}
+.side{padding:16px 0}.side p,.method p{color:var(--dim);margin:10px 0 16px;max-width:65ch}
+.method{max-width:760px;margin:18px auto 0;padding:20px 0}
+.method h2{margin-top:24px}.method h2:first-child{margin-top:0}
+.values{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;margin:20px 0}
+dt{font-size:13px;color:var(--dim)}dd{text-align:right;margin:0;overflow-wrap:anywhere}
+.films{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.films figure{min-width:0;padding:16px;border-radius:12px;background:#111}
+.films canvas{max-width:100%;max-height:340px;display:block;object-fit:contain;image-rendering:pixelated;margin:16px auto}
+.films figcaption{font-size:13px}.phead select{font-size:13px;max-width:200px}
+.filmhero{display:grid;gap:24px;grid-template-columns:1.45fr .9fr;align-items:center}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pair canvas{width:100%;aspect-ratio:1;display:block;background:#111;border-radius:4px;image-rendering:pixelated}
+.pair figcaption{margin-top:10px;color:#ccc;font-size:13px}
+.chip{color:#ddd}
+#world{width:100%;height:auto;cursor:crosshair;display:block;border-radius:8px;margin-top:12px}
+#other{max-width:100%;width:100%;font-size:13px;margin-bottom:8px}
+#starting{max-width:100%;font-size:13px}#geo label{max-width:100%}
+#choose{max-width:260px}#library{max-width:100%;font-size:13px}
+.download{font-size:13px;white-space:nowrap}nav{flex-wrap:wrap}
+#compare .screen canvas{touch-action:manipulation}
+@media(max-width:1060px){.brand .product{display:none}#choose{max-width:218px}nav{gap:10px}.download{padding:8px 10px}}
+@media(max-width:960px){header{flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:8px}nav{order:4;width:100%;gap:24px}#choose{margin-left:auto}}
+@media(max-width:700px){#choose{max-width:100%;width:100%;order:3}#library{width:100%}nav{gap:8px}.download{margin-left:auto}#geo label:first-child{width:100%}.form input[type=datetime-local]{width:100%}.form label:has(input[type=datetime-local]){width:100%}}
+
+.minor{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+#accessory{margin:0 0 18px;padding:13px 0;border-block:1px solid var(--rule);gap:16px;flex-wrap:wrap}
+#accessory p{font-size:13px;color:var(--dim);max-width:57ch}
+#accessory .tools{flex-wrap:nowrap}#accessory button{white-space:nowrap;font-size:13px}
+#accessory button[aria-pressed=true]{background:#fff;color:#111}
+.pair figure{min-width:0}
+#magnify{margin:20px auto 4px;max-width:900px}
+#magnify .pair{margin-top:14px}
+#magnify canvas{max-width:270px;border-radius:3px;border:1px solid #303030}
+#magnify p{margin-top:8px;max-width:67ch}
+#magnify section{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+#magnify .solo{grid-template-columns:1fr}
+#detailtext{font-size:13px;color:var(--dim);margin-top:14px}
+.side,.filmhero>*,.bigview>*,.form label,.phead,.names{min-width:0}
+.phead,.bottombar{flex-wrap:wrap}.bottombar span{overflow-wrap:anywhere}
+#site{max-width:min(200px,100%)}
+canvas{max-width:100%}
+h1,dd,.local,.form label,.city{overflow-wrap:anywhere}
+@media(max-width:700px){#magnify section{grid-template-columns:1fr;gap:8px}.tools{flex-wrap:wrap}}
+.note{padding:16px 0;font-size:14px;color:var(--dim)}
+@media(max-width:1100px){
+.plate{padding:14px}.plates{gap:10px}.knobs{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.local,.bottombar{font-size:12px}
+.bottombar{flex-wrap:wrap}.intro{align-items:start}.intro p{font-size:13px}.product{display:none}
+}
+@media(max-width:900px){
+header{min-height:60px}.brand{font-size:19px}.brand svg{width:24px;height:24px}nav{gap:12px}
+.plate{padding:12px;border-radius:12px}.knobs{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 24px}
+.plates .phead{flex-wrap:wrap;align-items:start;gap:3px}.location{font-size:11px}.timeline{gap:16px}
+.block{padding:18px}.bigview,.filmhero{grid-template-columns:1fr 1fr;gap:16px}
+.summary{gap:20px}.summary strong{font-size:18px}.block .row{gap:8px}.tools button{font-size:12px}
+}
+@media(max-width:700px){
+header{flex-wrap:wrap;gap:8px;padding-top:16px;padding-bottom:8px}nav{width:100%;justify-content:space-between;gap:2px}
+nav button{padding:8px 0;font-size:12px}.intro{margin:18px 0 14px;display:grid;gap:10px}.intro>.inline{justify-content:space-between}
+.read,.stamp{text-align:left}.read{font-size:17px}.plates{grid-template-columns:1fr;gap:12px}
+.plate{padding:16px}.plate .phead{align-items:center;gap:6px}.city{font-size:21px}
+.timeline{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;background:black;z-index:4;padding:10px 0 6px;margin:8px 0 4px;border-bottom:1px solid #303030;position:sticky;top:0}
+.speed{justify-self:end}.scrub{grid-column:1/-1;grid-row:2;margin:0 16px}
+.knobs{grid-template-columns:1fr 1fr}.block{padding:16px;margin-top:16px}.block .row{gap:12px}
+.tools{gap:6px}.tools button{padding:7px 10px}.bigview,.filmhero{grid-template-columns:1fr}
+footer{flex-direction:column}.summary{display:grid;grid-template-columns:1fr 1fr}
+#studio{display:flex;flex-direction:column}#timeline{order:-1}.plates{margin-top:12px}
+.form{gap:12px}.form input[type=number]{width:120px}.form input{max-width:100%}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head>
+<body>
+<header><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 16 4l13 7-13 7zM3 16l13 7 13-7M3 21l13 7 13-7"/></g><circle cx="16" cy="11" r="2.6" fill="currentColor"/></svg>Sunpost<span class="product">Optical simulator</span></div>
+<label id="choose" hidden><select id="library" aria-label="Physical design"></select></label><nav aria-label="View"><button data-view="compare" aria-pressed="true">Playback</button><button data-view="location" aria-pressed="false">Try a location</button><button data-view="film" aria-pressed="false">Inspect a pixel</button><button data-view="method" aria-pressed="false">How it works</button></nav><button class="download" id="get" hidden><svg viewBox="0 0 20 20"><path d="M10 2v10m-4-4 4 4 4-4M3 12v4h14v-4"/></svg>Print kit</button></header>
+<main><div class="intro row"><div><h1 id="title"></h1><p id="description"></p></div><div class="inline" id="clockbox"><div><div class="read" id="read"></div><div class="stamp" id="date"></div></div></div></div>
+<div id="studio">
+<section id="accessory" class="row" hidden><div class="tools" role="group" aria-label="Viewing screen">
+<button data-screen="contact" aria-pressed="true">Contact screen</button>
+<button data-screen="well" aria-pressed="false">Mirror cells</button>
+</div><p id="screen-note"></p></section>
+<section id="compare" aria-label="Compare screens"><div class="plates" id="grid"></div></section>
+<section id="location" hidden><form id="geo" class="form">
+<label><span>Appointment</span><select id="starting"></select></label>
+<label><span>Latitude, ° N</span><input type="number" id="lat" min="-90" max="90" step="any" required></label>
+<label><span>Longitude, ° E</span><input type="number" id="lon" min="-180" max="180" step="any" required></label>
+<label><span>Date and time, UTC</span><input type="datetime-local" min="1901-01-01T00:00" max="2099-12-31T23:59" id="utc" step="1" required></label>
+<button type="submit" class="primary">Simulate</button></form>
+<div class="bigview"><div><div id="single"></div>
+<div class="minor"><button type="button" id="earlier">−5 minutes</button><button type="button" id="later">+5 minutes</button></div>
+</div><div class="side"><h2>Where else does it appear?</h2>
+<canvas id="world" width="1100" height="550" aria-label="World map. Amber shows the current position, rings indicate repeating positions. Select a coordinate in the list below."></canvas>
+<p id="repeatText"></p><select id="other" aria-label="Locations with the same mask phase"></select>
+<p id="geonote">Keep the plate fixed. Change the location or clock to look for another reading.</p>
+<dl id="geovalues" class="values"></dl>
+<p class="small">Rings are geometric solutions, including at sea. Map from Natural Earth. Coordinates use north and east as positive.</p>
+</div></div></section>
+<section id="film" hidden>
+<div class="filmhero"><div id="enlarged"></div>
+<div><div class="phead"><h2 id="pixel">Selected pixel</h2><select id="site" aria-label="Track"></select></div>
+<div class="pair" style="margin-top:16px">
+<figure><canvas id="rear" width="320" height="320" aria-label="Rear openings"></canvas><figcaption>Clear tiles on the rear</figcaption></figure>
+<figure><canvas id="spot" width="320" height="320" aria-label="Light at rear film"></canvas><figcaption>Incident light, enlarged</figcaption></figure>
+</div><dl id="pixelvalues" class="values"></dl>
+<p class="small">Select a square on the screen or use the arrow keys. The right map scales to the peak in this pixel. The image uses one exposure for all locations.</p></div></div>
+<div id="magnify" hidden><section><div><h2>At the diffuser</h2>
+<p class="small">Light within the selected pixel, before room reflections. Each detail is scaled to its own peak. Compare the numbers for physical brightness.</p>
+<dl id="detailtext" class="values"></dl></div>
+<div class="pair" id="detailpair">
+<figure><canvas id="contact" aria-label="Contact light across selected pixel"></canvas><figcaption>Contact screen</figcaption></figure>
+<figure id="wellwrap"><canvas id="wells" aria-label="Output of the mirror cell"></canvas><figcaption>Mirror cell exit</figcaption></figure>
+</div></section></div></section>
+<div class="timeline" id="timeline">
+<div class="actions"><button id="prev" class="circle" aria-label="Previous frame"><svg viewBox="0 0 20 20"><path d="M6 4v12M15 4l-7 6 7 6z"/></svg></button>
+<button id="play" class="primary"><svg viewBox="0 0 20 20"><path d="m6 4 10 6-10 6z" fill="currentColor"/></svg><span>Play</span></button>
+<button id="next" class="circle" aria-label="Next frame"><svg viewBox="0 0 20 20"><path d="M14 4v12M5 4l7 6-7 6z"/></svg></button></div>
+<div class="scrub"><div class="track"><div class="fill" id="fill"></div></div><div class="ticks" id="marks"></div><i class="handle" id="handle"></i><input aria-label="Playback time" type="range" id="time" min="0" max="1" step="any" value="0.5"></div>
+<select id="speed" class="speed" aria-label="Playback duration"><option value="24">Slow · 24 s</option><option value="12" selected>Normal · 12 s</option><option value="6">Fast · 6 s</option></select>
+</div>
+<section class="block" id="controls"><div class="row"><h2>Light and alignment</h2><div class="tools" id="presets">
+<button data-mode="sun" aria-pressed="true">Clear sun</button><button data-mode="sky" aria-pressed="false">Overcast</button><button data-mode="glare" aria-pressed="false">No hood</button><button class="plain" id="reset">Reset</button></div></div>
+<div class="knobs" id="knobs"></div>
+<p class="hint" id="hint"></p>
+</section>
+</div>
+<section id="facts" class="section"><div class="row"><h2>One pair of masks</h2><span class="small">Simulated · unbuilt</span></div><div class="summary" id="numbers"></div></section>
+<section id="method" class="method" hidden>
+<h2>One fixed object, many directions</h2>
+<p>Every copy has a regular grid of square openings on the front and the same patterned film on the rear. As the Sun moves, each opening illuminates a different set of clear tiles. A diffuser behind the image film makes the pattern visible. The mount stays fixed relative to true north and level.</p>
+<h2>The screen is calculated from the film</h2>
+<p>This file stores the binary rear film and the front geometry. It computes the Sun direction, finite-disk blur and diffraction. The renderer integrates light over each pixel and applies the same amber display scale to all locations. A real diffuser may show moving dots and scattered light.</p>
+<p id="cloudmethod"></p>
+<h2>Reading the limits</h2>
+<p id="limits"></p>
+<p>Changing the date may bring a completely different pattern into view. At the same incoming light distribution the same passive object must give the same response. Grids also repeat after a shift of one pitch. Between keyframes the screen can blend, go dim or briefly show another image.</p>
+<h2>What was assumed</h2>
+<dl class="values" id="setup"></dl>
+<p>The contact screen assumes negligible spacing between rear ink and the scattering surface. The contrast is the ratio of the average bright and dark luminance at each designed instant under the default illumination. The value shown is the smallest of these ratios. It excludes mechanical errors. Daylight and observer light are assumed inputs. The weather presets illustrate conditions and do not predict the weather.</p>
+<p>Only inspect light on a fixed diffusing screen. Never look at the Sun through an aperture or unshielded film.</p>
+</section>
+<footer><p id="footer"></p><span>Sunpost 0.1 · Local simulation</span></footer>
+<noscript>Enable JavaScript to calculate the image from the two masks.</noscript>
+</main>
+<script id="edition" type="application/json">%%DATA%%</script>
+<script>
+'use strict';
+const BOOK=JSON.parse(document.getElementById('edition').textContent);
+const key=Number(new URLSearchParams(location.hash.slice(1)).get('plate'));
+const edition=Number.isInteger(key)&&key>=0&&key<BOOK.editions.length?key:0;
+const D=BOOK.editions[edition].film;

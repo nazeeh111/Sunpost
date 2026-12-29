@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220mm" height="915mm" viewBox="0 0 1220 915">
+<title>Viewing hood / through cuts / mm / no tool allowance</title>
+<circle id="Port" cx="465.5" cy="696" r="5" fill="none" stroke="black" stroke-width=".1"/>
+<rect id="Window" x="20.2" y="666.8" width="274.6" height="186.4" fill="none" stroke="black" stroke-width=".1"/>
+<rect id="A" x="7" y="7" width="530" height="301" fill="none" stroke="black" stroke-width=".1"/>
+<rect id="B" x="544" y="7" width="530" height="301" fill="none" stroke="black" stroke-width=".1"/>
+<rect id="C" x="7" y="315" width="530" height="290" fill="none" stroke="black" stroke-width=".1"/>
+<rect id="D" x="544" y="315" width="530" height="290" fill="none" stroke="black" stroke-width=".1"/>
+<rect id="E" x="7" y="612" width="301" height="296" fill="none" stroke="black" stroke-width=".1"/>
+<rect id="F" x="315" y="612" width="301" height="296" fill="none" stroke="black" stroke-width=".1"/>
+</svg>

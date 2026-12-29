@@ -1,0 +1,147 @@
+{
+  "format": "sunpost/1",
+  "version": "0.1.0",
+  "job": {
+    "title": "A waxing crescent",
+    "size": [
+      12,
+      8
+    ],
+    "events": [
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-08-01T12:25:00+00:00",
+        "label": "Lisbon",
+        "sun": {
+          "az": 168.07383346174774,
+          "el": 68.90909792117826,
+          "radius": 0.2626236317082281,
+          "geometric_el": 68.90269952631508,
+          "distance_au": 1.0150000526081693
+        },
+        "track": 0,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-08-01T12:50:00+00:00",
+        "label": "Lisbon",
+        "sun": {
+          "az": 184.7332002148414,
+          "el": 69.21252581900298,
+          "radius": 0.2626241903928245,
+          "geometric_el": 69.2062285087152,
+          "distance_au": 1.0149978933824946
+        },
+        "track": 0,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-08-01T13:15:00+00:00",
+        "label": "Lisbon",
+        "sun": {
+          "az": 200.84431505749083,
+          "el": 68.12253514519381,
+          "radius": 0.2626247494169201,
+          "geometric_el": 68.11587278934341,
+          "distance_au": 1.014995732853905
+        },
+        "track": 0,
+        "frame": 2
+      }
+    ],
+    "light": {
+      "direct_lux": 80000,
+      "diffuse_lux": 12000,
+      "viewer_lux": 130,
+      "clear": 0.88,
+      "optical_density": 4.0,
+      "transmit": 0.48,
+      "reflect": 0.3
+    },
+    "tol": {
+      "aim_deg": 0.1,
+      "register_mm": 0.035,
+      "gap_mm": 0.06,
+      "aperture_mm": 0.012,
+      "roll_deg": 0.055,
+      "edge_mm": 0.008,
+      "scale_ppm": 120.0,
+      "twist_deg": 0.015
+    },
+    "search": {
+      "pitches": [
+        2.4
+      ],
+      "gaps": [
+        12,
+        16
+      ],
+      "apertures": [
+        0.3,
+        0.4
+      ],
+      "cells": 16,
+      "rolls": [
+        0,
+        30,
+        60
+      ],
+      "normals": [],
+      "min_feature_mm": 0.065,
+      "min_elevation_deg": 10.0,
+      "max_incidence_deg": 36.0,
+      "error": 0.12,
+      "contrast": 3.0,
+      "hold_seconds": 45.0,
+      "shortlist": 4,
+      "max_plate_mm": [
+        188.0,
+        250.0
+      ]
+    },
+    "inputs": {
+      "tonal.json": "c00fb1feddf8f27697bb6f9b12cb488b6124772afee11c56a7c86083dd6fea7b",
+      "frames/crescent-1.png": "75c23ab5fdce16a06617898671884f59bd576673411ba3c5e60246d501a1aa3a",
+      "frames/crescent-2.png": "878a3f9c6e4d9a7e5a102cf4f0059a1f4e8e7d12f9aa9cb8809998801d0a91dd",
+      "frames/crescent-3.png": "42ea45baa953e600cf51e0de3932e4dc26174074bb023c9ae6b0d49a4edbb086"
+    }
+  },
+  "plate": {
+    "pitch": 2.4,
+    "cells": 16,
+    "gap": 12,
+    "aperture": 0.4,
+    "mount": {
+      "az": 184.74627663561554,
+      "el": 69.27931234011673,
+      "roll": 60
+    },
+    "offset": [
+      -0.005845205464113601,
+      0.6838155083113213
+    ]
+  }
+}

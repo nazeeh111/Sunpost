@@ -1,0 +1,78 @@
+{
+  "stock": [
+    1220.0,
+    915.0
+  ],
+  "panels": [
+    {
+      "id": "A",
+      "title": "Top",
+      "x": 7.0,
+      "y": 7.0,
+      "width": 530,
+      "height": 301.0
+    },
+    {
+      "id": "B",
+      "title": "Bottom",
+      "x": 544.0,
+      "y": 7.0,
+      "width": 530,
+      "height": 301.0
+    },
+    {
+      "id": "C",
+      "title": "Left",
+      "x": 7.0,
+      "y": 315.0,
+      "width": 530,
+      "height": 290
+    },
+    {
+      "id": "D",
+      "title": "Right",
+      "x": 544.0,
+      "y": 315.0,
+      "width": 530,
+      "height": 290
+    },
+    {
+      "id": "E",
+      "title": "Screen collar",
+      "x": 7.0,
+      "y": 612.0,
+      "width": 301.0,
+      "height": 296.0
+    },
+    {
+      "id": "F",
+      "title": "Inspection cap",
+      "x": 315.0,
+      "y": 612.0,
+      "width": 301.0,
+      "height": 296.0
+    }
+  ],
+  "window": {
+    "x": 20.19999999999999,
+    "y": 666.8,
+    "width": 274.6,
+    "height": 186.4
+  },
+  "port": {
+    "cx": 465.5,
+    "cy": 696.0,
+    "r": 5.0
+  },
+  "thickness": 3.0,
+  "interior": [
+    295,
+    290,
+    530
+  ],
+  "film": [
+    272.6,
+    184.4
+  ],
+  "port_offset": -64
+}

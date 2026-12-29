@@ -1,0 +1,26 @@
+{
+  "sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259",
+  "questions": 12916,
+  "small_and_boundary": 2916,
+  "random": 10000,
+  "input_sha256": "f6113090d1f1d7fef7a6373418fb98d5494af25d6e47e8e515b36429d0d1b0b9",
+  "output_sha256": "a3d5bbb560ddc5b55108eeeda5181357631676c8c87c4844579ad1db8ac5af5f",
+  "rejected_suffix_lengths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "receipt_sources_match": true
+}

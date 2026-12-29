@@ -1,0 +1,178 @@
+-- Sunpost finite-mask theorems. Counts are in a common arbitrary integer unit.
+-- They refer to data, not to a model of the sky or a floating-point algorithm.
+from Prim.Native.Nat use ℕ, zero, suc, ◌+◌, ◌<◌, ◌≤◌
+from native.Bool use eqb, ltb, leb
+from std.Bool use Bool, cond, false, true
+from std.Path use refl, ◌≡◌
+from std.List use List, [], ◌∷◌
+
+-- Necessity. Two desired frames differ at a pixel. Opening a tile incurs
+-- the unwanted mass in frame B. Closing it loses the wanted mass in A.
+pub data PairTile : Type 0 where
+  pair : ℕ → ℕ → Bool → PairTile
+
+abbrev pub common : List PairTile → ℕ
+common [] = 0
+common (pair a b bit ∷ rest) = cond (leb a b) a b + common rest
+
+abbrev pub lost : List PairTile → ℕ
+lost [] = 0
+lost (pair a b bit ∷ rest) = cond bit 0 a + lost rest
+
+abbrev pub leak : List PairTile → ℕ
+leak [] = 0
+leak (pair a b bit ∷ rest) = cond bit b 0 + leak rest
+
+pub overlap : (xs : List PairTile) → common xs ≤ lost xs + leak xs
+overlap [] = omega
+overlap (pair a b false ∷ rest) = grind (overlap rest)
+overlap (pair a b true ∷ rest) = grind (overlap rest)
+
+pub impossible : (xs : List PairTile) (u v : ℕ) →
+  u + v < common xs → lost xs ≤ u → leak xs ≤ v → ⊥
+impossible xs u v excess low small = omega (overlap xs, excess, low, small)
+
+-- Sufficiency. Each tile is assigned to one owner, a natural number. The
+-- compiled bit is the arbitrary image's value at that owner. At state j
+-- the error can only come from tiles whose owner differs from j.
+pub data Slot : Type 0 where
+  slot : ℕ → ℕ → Slot
+
+abbrev pub missed : ℕ → List Slot → ℕ
+missed j [] = 0
+missed j (slot mass owner ∷ rest) = cond (eqb j owner) 0 mass + missed j rest
+
+abbrev change : Bool → Bool → ℕ → ℕ
+change false false n = 0
+change false true n = n
+change true false n = n
+change true true n = 0
+
+abbrev pub error : (ℕ → Bool) → ℕ → List Slot → ℕ
+error film j [] = 0
+error film j (slot mass owner ∷ rest) = change (film j) (film owner) mass + error film j rest
+
+same-bit : (b : Bool) (n : ℕ) → change b b n ≡ 0
+same-bit false _ = refl
+same-bit true _ = refl
+
+at-most : (a b : Bool) (n : ℕ) → change a b n ≤ n
+at-most false false _ = omega
+at-most false true _ = omega
+at-most true false _ = omega
+at-most true true _ = omega
+
+single : (film : ℕ → Bool) (j owner mass : ℕ) →
+  change (film j) (film owner) mass ≤ cond (eqb j owner) 0 mass
+single film j owner mass = grind (same-bit (film j) mass, at-most (film j) (film owner) mass)
+
+pub arbitrary : (film : ℕ → Bool) (j : ℕ) (xs : List Slot) → error film j xs ≤ missed j xs
+arbitrary film j [] = omega
+arbitrary film j (slot n i ∷ rest) = omega (single film j i n, arbitrary film j rest)
+
+-- Optimality. Each column holds the two losses (opaque, clear) and competing
+-- choices. With no area constraint each term can be minimized independently.
+-- Under a quota a common dual adjustment to both costs cancels for equal counts.
+pub data Column : Type 0 where
+  offer : ℕ → ℕ → Bool → Bool → Column
+
+abbrev pub first : List Column → ℕ
+first [] = 0
+first (offer a b x y ∷ xs) = cond x b a + first xs
+
+abbrev pub second : List Column → ℕ
+second [] = 0
+second (offer a b x y ∷ xs) = cond y b a + second xs
+
+abbrev pub independent : (u : ℕ) → List Column → ℕ
+independent u [] = 0
+independent u (offer a b x y ∷ xs) = cond (ltb (b + u) a) (b + u) a + independent u xs
+
+abbrev pub other : (u : ℕ) → List Column → ℕ
+other u [] = 0
+other u (offer a b x y ∷ xs) = cond y (b + u) a + other u xs
+
+pub pointwise-optimal : (u : ℕ) (xs : List Column) → independent u xs ≤ other u xs
+pointwise-optimal u [] = omega
+pointwise-optimal u (offer a b x true ∷ xs) = grind (pointwise-optimal u xs)
+pointwise-optimal u (offer a b x false ∷ xs) = grind (pointwise-optimal u xs)
+
+abbrev pub adjustment : ℕ → ℕ → Bool → ℕ
+adjustment u v x = cond x u v
+
+abbrev pub feeA : ℕ → ℕ → List Column → ℕ
+feeA u v [] = 0
+feeA u v (offer a b x y ∷ rest) = adjustment u v x + feeA u v rest
+
+abbrev pub feeB : ℕ → ℕ → List Column → ℕ
+feeB u v [] = 0
+feeB u v (offer a b x y ∷ rest) = adjustment u v y + feeB u v rest
+
+abbrev pub ranked : ℕ → ℕ → List Column → Type 0
+ranked u v [] = u ≡ u
+ranked u v (offer a b x y ∷ rest) =
+  (cond x (b + u) (a + v) ≤ b + u) × (cond x (b + u) (a + v) ≤ a + v) × ranked u v rest
+
+pub adjusted : (u v : ℕ) (xs : List Column) → ranked u v xs →
+  first xs + feeA u v xs ≤ second xs + feeB u v xs
+adjusted u v [] h = omega
+adjusted u v (offer a b true true ∷ xs) h = omega (adjusted u v xs h.2)
+adjusted u v (offer a b false false ∷ xs) h = omega (adjusted u v xs h.2)
+adjusted u v (offer a b true false ∷ xs) h = omega (h.1, adjusted u v xs h.2)
+adjusted u v (offer a b false true ∷ xs) h = omega (h.0, adjusted u v xs h.2)
+
+pub fixed-area : (u v : ℕ) (xs : List Column) → ranked u v xs →
+  feeA u v xs ≡ feeB u v xs → first xs ≤ second xs
+fixed-area u v xs h equal = omega (adjusted u v xs h, equal)
+
+
+-- The same number of openings suffices to cancel both fees.
+abbrev pub countA : List Column → ℕ
+countA [] = zero
+countA (offer a b true y ∷ xs) = suc (countA xs)
+countA (offer a b false y ∷ xs) = countA xs
+
+abbrev pub countB : List Column → ℕ
+countB [] = zero
+countB (offer a b x true ∷ xs) = suc (countB xs)
+countB (offer a b x false ∷ xs) = countB xs
+
+abbrev shutA : List Column → ℕ
+shutA [] = zero
+shutA (offer a b true y ∷ xs) = shutA xs
+shutA (offer a b false y ∷ xs) = suc (shutA xs)
+
+abbrev shutB : List Column → ℕ
+shutB [] = zero
+shutB (offer a b x true ∷ xs) = shutB xs
+shutB (offer a b x false ∷ xs) = suc (shutB xs)
+
+total-count : (xs : List Column) → countA xs + shutA xs ≡ countB xs + shutB xs
+total-count [] = refl
+total-count (offer a b false false ∷ xs) = omega (total-count xs)
+total-count (offer a b false true ∷ xs) = omega (total-count xs)
+total-count (offer a b true false ∷ xs) = omega (total-count xs)
+total-count (offer a b true true ∷ xs) = omega (total-count xs)
+
+abbrev toll : ℕ → ℕ → ℕ
+toll u zero = 0
+toll u (suc n) = u + toll u n
+
+feesA : (u v : ℕ) (xs : List Column) → feeA u v xs ≡ toll u (countA xs) + toll v (shutA xs)
+feesA u v [] = omega
+feesA u v (offer a b true y ∷ xs) = omega (feesA u v xs)
+feesA u v (offer a b false y ∷ xs) = omega (feesA u v xs)
+
+feesB : (u v : ℕ) (xs : List Column) → feeB u v xs ≡ toll u (countB xs) + toll v (shutB xs)
+feesB u v [] = omega
+feesB u v (offer a b x true ∷ xs) = omega (feesB u v xs)
+feesB u v (offer a b x false ∷ xs) = omega (feesB u v xs)
+
+same-cost : (u v : ℕ) (xs : List Column) → countA xs ≡ countB xs →
+  shutA xs ≡ shutB xs → feeA u v xs ≡ feeB u v xs
+same-cost u v xs same other-same = grind (feesA u v xs, feesB u v xs, same, other-same)
+
+pub quota-optimal : (u v : ℕ) (xs : List Column) → ranked u v xs →
+  countA xs ≡ countB xs → first xs ≤ second xs
+quota-optimal u v xs ranking eq =
+  fixed-area u v xs ranking (same-cost u v xs eq (omega (total-count xs, eq)))

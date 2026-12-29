@@ -1,0 +1,308 @@
+{
+  "step_s": 6,
+  "planar_acceleration_allowance": 1e-07,
+  "maximum_acceleration_bound": 4.3777473544567915e-08,
+  "maximum_sampled_acceleration": 4.248951363401991e-09,
+  "radius_rate_allowance": 1e-10,
+  "radius": {
+    "value": 0.004731658330428935,
+    "first": 1.6051787922508224e-11,
+    "second": 3.413228080343897e-18
+  },
+  "pre_refraction": {
+    "value": 1,
+    "first": 7.313025111028078e-05,
+    "second": 2.1391903978693882e-08
+  },
+  "arcs": [
+    {
+      "event": 1,
+      "min_geometric_deg": 47.910342381376886,
+      "max_geometric_deg": 48.39007140421643,
+      "min_cosine": 0.9141507814080639,
+      "apparent": {
+        "value": 1,
+        "first": 7.321736915743123e-05,
+        "second": 2.1467039561390116e-08
+      },
+      "speed": 8.761499693900575e-05,
+      "acceleration": 3.972311800380029e-08,
+      "sampled_speed": 7.319083265151152e-05,
+      "sampled_acceleration": 2.415262532093192e-09,
+      "sampled_radius_rate": 3.4899740794051373e-12
+    },
+    {
+      "event": 2,
+      "min_geometric_deg": 48.36492907575632,
+      "max_geometric_deg": 48.75590300197739,
+      "min_cosine": 0.9169541104122874,
+      "apparent": {
+        "value": 1,
+        "first": 7.321626114339509e-05,
+        "second": 2.1466354565632468e-08
+      },
+      "speed": 8.7078781671826e-05,
+      "acceleration": 3.943672384911736e-08,
+      "sampled_speed": 7.27870725281374e-05,
+      "sampled_acceleration": 2.3250035864012873e-09,
+      "sampled_radius_rate": 3.4879483560660654e-12
+    },
+    {
+      "event": 3,
+      "min_geometric_deg": 48.73076067351728,
+      "max_geometric_deg": 49.03004084304156,
+      "min_cosine": 0.9174044168204101,
+      "apparent": {
+        "value": 1,
+        "first": 7.321537578442906e-05,
+        "second": 2.146579159135877e-08
+      },
+      "speed": 8.699226574976242e-05,
+      "acceleration": 3.9390194688617556e-08,
+      "sampled_speed": 7.2722881047034e-05,
+      "sampled_acceleration": 2.3103814430921226e-09,
+      "sampled_radius_rate": 3.485922921847573e-12
+    },
+    {
+      "event": 4,
+      "min_geometric_deg": 49.004898514581456,
+      "max_geometric_deg": 49.21021889016137,
+      "min_cosine": 0.9150501306467395,
+      "apparent": {
+        "value": 1,
+        "first": 7.321470799484075e-05,
+        "second": 2.1465343044209972e-08
+      },
+      "speed": 8.743968006089697e-05,
+      "acceleration": 3.962826315538899e-08,
+      "sampled_speed": 7.306136387908585e-05,
+      "sampled_acceleration": 2.3864635134230402e-09,
+      "sampled_radius_rate": 3.483897198508501e-12
+    },
+    {
+      "event": 5,
+      "min_geometric_deg": 49.185076561701266,
+      "max_geometric_deg": 49.294916936624915,
+      "min_cosine": 0.9109832352379086,
+      "apparent": {
+        "value": 1,
+        "first": 7.321425437288358e-05,
+        "second": 2.1465003946827674e-08
+      },
+      "speed": 8.822158869518606e-05,
+      "acceleration": 4.004531802775345e-08,
+      "sampled_speed": 7.365245067383915e-05,
+      "sampled_acceleration": 2.5169629504663653e-09,
+      "sampled_radius_rate": 3.4818716197297186e-12
+    },
+    {
+      "event": 6,
+      "min_geometric_deg": 49.2582693955273,
+      "max_geometric_deg": 49.30189012167901,
+      "min_cosine": 0.9052148705906814,
+      "apparent": {
+        "value": 1,
+        "first": 7.321405544874967e-05,
+        "second": 2.146482767892526e-08
+      },
+      "speed": 8.934928967471546e-05,
+      "acceleration": 4.064853614547396e-08,
+      "sampled_speed": 7.450386130274449e-05,
+      "sampled_acceleration": 2.699339644850468e-09,
+      "sampled_radius_rate": 3.4798458963906467e-12
+    },
+    {
+      "event": 8,
+      "min_geometric_deg": 74.44053746556699,
+      "max_geometric_deg": 74.72443507394796,
+      "min_cosine": 0.9932241523295293,
+      "apparent": {
+        "value": 1,
+        "first": 7.318173369568848e-05,
+        "second": 2.1478251006251926e-08
+      },
+      "speed": 7.418364188210735e-05,
+      "acceleration": 3.270415059469099e-08,
+      "sampled_speed": 6.75466135597467e-05,
+      "sampled_acceleration": 2.1873283957295168e-09,
+      "sampled_radius_rate": 3.4899740794051373e-12
+    },
+    {
+      "event": 9,
+      "min_geometric_deg": 74.5348088935104,
+      "max_geometric_deg": 74.72711120948343,
+      "min_cosine": 0.9867602493547847,
+      "apparent": {
+        "value": 1,
+        "first": 7.318153523205967e-05,
+        "second": 2.147797962536009e-08
+      },
+      "speed": 7.51585207676644e-05,
+      "acceleration": 3.3206232237311574e-08,
+      "sampled_speed": 6.843822083367959e-05,
+      "sampled_acceleration": 2.4471964690116223e-09,
+      "sampled_radius_rate": 3.4879483560660654e-12
+    },
+    {
+      "event": 10,
+      "min_geometric_deg": 73.96022921536046,
+      "max_geometric_deg": 74.55995122197051,
+      "min_cosine": 0.9779944163976328,
+      "apparent": {
+        "value": 1,
+        "first": 7.318252745181335e-05,
+        "second": 2.1478667026818714e-08
+      },
+      "speed": 7.651289837263818e-05,
+      "acceleration": 3.390690849173233e-08,
+      "sampled_speed": 6.967527007656131e-05,
+      "sampled_acceleration": 2.7851143393504345e-09,
+      "sampled_radius_rate": 3.485922921847573e-12
+    },
+    {
+      "event": 11,
+      "min_geometric_deg": 73.01755655714004,
+      "max_geometric_deg": 73.98537154382056,
+      "min_cosine": 0.9669506905826747,
+      "apparent": {
+        "value": 1,
+        "first": 7.318371435631453e-05,
+        "second": 2.1477926248565446e-08
+      },
+      "speed": 7.827188483487976e-05,
+      "acceleration": 3.481922393713503e-08,
+      "sampled_speed": 7.128080712379703e-05,
+      "sampled_acceleration": 3.1959928165653265e-09,
+      "sampled_radius_rate": 3.483897198508501e-12
+    },
+    {
+      "event": 12,
+      "min_geometric_deg": 71.76446489457048,
+      "max_geometric_deg": 73.04269888560015,
+      "min_cosine": 0.9536593561182484,
+      "apparent": {
+        "value": 1,
+        "first": 7.31850387207024e-05,
+        "second": 2.1476079075315336e-08
+      },
+      "speed": 8.047032570867685e-05,
+      "acceleration": 3.5964730953400815e-08,
+      "sampled_speed": 7.32856150705382e-05,
+      "sampled_acceleration": 3.682223573623459e-09,
+      "sampled_radius_rate": 3.4818716197297186e-12
+    },
+    {
+      "event": 13,
+      "min_geometric_deg": 70.26086383938913,
+      "max_geometric_deg": 71.78960722303059,
+      "min_cosine": 0.9381568637649048,
+      "apparent": {
+        "value": 1,
+        "first": 7.31864935193992e-05,
+        "second": 2.1473638046028533e-08
+      },
+      "speed": 8.315340149817085e-05,
+      "acceleration": 3.737177610798115e-08,
+      "sampled_speed": 7.572949940263606e-05,
+      "sampled_acceleration": 4.248951363401991e-09,
+      "sampled_radius_rate": 3.4798458963906467e-12
+    },
+    {
+      "event": 15,
+      "min_geometric_deg": 75.9438093321751,
+      "max_geometric_deg": 78.05723870147747,
+      "min_cosine": 0.8976757116200635,
+      "apparent": {
+        "value": 1,
+        "first": 7.318407976199903e-05,
+        "second": 2.1500690296265555e-08
+      },
+      "speed": 9.081919894289518e-05,
+      "acceleration": 4.148998374542449e-08,
+      "sampled_speed": 7.462413667743343e-05,
+      "sampled_acceleration": 2.605492070851166e-09,
+      "sampled_radius_rate": 3.4899740794051373e-12
+    },
+    {
+      "event": 16,
+      "min_geometric_deg": 78.03209637301737,
+      "max_geometric_deg": 79.78281850764299,
+      "min_cosine": 0.900604958703018,
+      "apparent": {
+        "value": 1,
+        "first": 7.318256276415562e-05,
+        "second": 2.1512598328531793e-08
+      },
+      "speed": 9.022750456505298e-05,
+      "acceleration": 4.118674957599832e-08,
+      "sampled_speed": 7.40919561019462e-05,
+      "sampled_acceleration": 2.411066337977511e-09,
+      "sampled_radius_rate": 3.4879483560660654e-12
+    },
+    {
+      "event": 17,
+      "min_geometric_deg": 79.75767617918288,
+      "max_geometric_deg": 80.93577343129421,
+      "min_cosine": 0.8989342407863473,
+      "apparent": {
+        "value": 1,
+        "first": 7.318060731940935e-05,
+        "second": 2.152137028059485e-08
+      },
+      "speed": 9.056078177065201e-05,
+      "acceleration": 4.13774093102535e-08,
+      "sampled_speed": 7.439552093500039e-05,
+      "sampled_acceleration": 2.5231878780027326e-09,
+      "sampled_radius_rate": 3.485922921847573e-12
+    },
+    {
+      "event": 18,
+      "min_geometric_deg": 80.9106311028341,
+      "max_geometric_deg": 81.29141796402736,
+      "min_cosine": 0.8943388275653741,
+      "apparent": {
+        "value": 1,
+        "first": 7.317808883040913e-05,
+        "second": 2.152067542386134e-08
+      },
+      "speed": 9.14906874831643e-05,
+      "acceleration": 4.187836872087807e-08,
+      "sampled_speed": 7.523928889589004e-05,
+      "sampled_acceleration": 2.819509641342206e-09,
+      "sampled_radius_rate": 3.483897198508501e-12
+    },
+    {
+      "event": 19,
+      "min_geometric_deg": 80.71605293528377,
+      "max_geometric_deg": 81.28572563947368,
+      "min_cosine": 0.8872512034748369,
+      "apparent": {
+        "value": 1,
+        "first": 7.317866315624782e-05,
+        "second": 2.1521780594161242e-08
+      },
+      "speed": 9.295896448057525e-05,
+      "acceleration": 4.267328007646472e-08,
+      "sampled_speed": 7.656713963678917e-05,
+      "sampled_acceleration": 3.2516179580250806e-09,
+      "sampled_radius_rate": 3.4818716197297186e-12
+    },
+    {
+      "event": 20,
+      "min_geometric_deg": 79.41448750723227,
+      "max_geometric_deg": 80.74119526374388,
+      "min_cosine": 0.8776908007971665,
+      "apparent": {
+        "value": 1,
+        "first": 7.3181099187186e-05,
+        "second": 2.1520035555305097e-08
+      },
+      "speed": 9.499830038392052e-05,
+      "acceleration": 4.3777473544567915e-08,
+      "sampled_speed": 7.840983621488911e-05,
+      "sampled_acceleration": 3.804380926196181e-09,
+      "sampled_radius_rate": 3.4798458963906467e-12
+    }
+  ],
+  "plan_sha256": "4abd081142c9a5480f67c653394b0b38d95b9428333b8398a27d5c54762e6488"
+}

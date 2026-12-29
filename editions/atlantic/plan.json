@@ -1,0 +1,570 @@
+{
+  "format": "sunpost/1",
+  "version": "0.1.0",
+  "job": {
+    "title": "Three Atlantic crossings",
+    "size": [
+      48,
+      30
+    ],
+    "events": [
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:25:00+00:00",
+        "label": "Sounding",
+        "sun": {
+          "az": 157.6298463838976,
+          "el": 47.937892946282126,
+          "radius": 0.26230754610705675,
+          "geometric_el": 47.92291354560694,
+          "distance_au": 1.016223147050472
+        },
+        "track": 0,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:37:00+00:00",
+        "label": "Sounding",
+        "sun": {
+          "az": 161.698688992693,
+          "el": 48.39224307271451,
+          "radius": 0.2623074021767265,
+          "geometric_el": 48.377500239986375,
+          "distance_au": 1.0162237046608633
+        },
+        "track": 0,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:49:00+00:00",
+        "label": "Sounding",
+        "sun": {
+          "az": 165.82064595916324,
+          "el": 48.757886665669226,
+          "radius": 0.2623072583299552,
+          "geometric_el": 48.743331837747334,
+          "distance_au": 1.0162242619481443
+        },
+        "track": 0,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:01:00+00:00",
+        "label": "Sounding",
+        "sun": {
+          "az": 169.98523689279256,
+          "el": 49.0318849797925,
+          "radius": 0.26230711456674544,
+          "geometric_el": 49.01746967881151,
+          "distance_au": 1.0162248189123044
+        },
+        "track": 0,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:13:00+00:00",
+        "label": "Sounding",
+        "sun": {
+          "az": 174.18075258898537,
+          "el": 49.21197194363431,
+          "radius": 0.2623069708870995,
+          "geometric_el": 49.19764772593132,
+          "distance_au": 1.0162253755533335
+        },
+        "track": 0,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:25:00+00:00",
+        "label": "Sounding",
+        "sun": {
+          "az": 178.39455599150574,
+          "el": 49.296627341997386,
+          "radius": 0.2623068272910198,
+          "geometric_el": 49.28234577239486,
+          "distance_au": 1.016225931871221
+        },
+        "track": 0,
+        "frame": 5
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:37:00+00:00",
+        "label": "Sounding",
+        "sun": {
+          "az": 182.6134467091712,
+          "el": 49.28512791630934,
+          "radius": 0.2623066837785087,
+          "geometric_el": 49.27084055975735,
+          "distance_au": 1.0162264878659566
+        },
+        "track": 0,
+        "frame": 6
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:25:00+00:00",
+        "label": "Under sail",
+        "sun": {
+          "az": 168.5102835354481,
+          "el": 74.45771538434118,
+          "radius": 0.26230754610705675,
+          "geometric_el": 74.45310862979704,
+          "distance_au": 1.016223147050472
+        },
+        "track": 1,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:37:00+00:00",
+        "label": "Under sail",
+        "sun": {
+          "az": 178.82989868655042,
+          "el": 74.71638971728699,
+          "radius": 0.2623074021767265,
+          "geometric_el": 74.7118639097179,
+          "distance_au": 1.0162237046608633
+        },
+        "track": 1,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:49:00+00:00",
+        "label": "Under sail",
+        "sun": {
+          "az": 189.20780498695612,
+          "el": 74.55195729812235,
+          "radius": 0.2623072583299552,
+          "geometric_el": 74.54738005774045,
+          "distance_au": 1.0162242619481443
+        },
+        "track": 1,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:01:00+00:00",
+        "label": "Under sail",
+        "sun": {
+          "az": 199.14269157469838,
+          "el": 73.97755792508103,
+          "radius": 0.26230711456674544,
+          "geometric_el": 73.97280037959051,
+          "distance_au": 1.0162248189123044
+        },
+        "track": 1,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:13:00+00:00",
+        "label": "Under sail",
+        "sun": {
+          "az": 208.25984137427338,
+          "el": 73.03518332610152,
+          "radius": 0.2623069708870995,
+          "geometric_el": 73.03012772137009,
+          "distance_au": 1.0162253755533335
+        },
+        "track": 1,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:25:00+00:00",
+        "label": "Under sail",
+        "sun": {
+          "az": 216.37623920496915,
+          "el": 71.7824924999101,
+          "radius": 0.2623068272910198,
+          "geometric_el": 71.77703605880053,
+          "distance_au": 1.016225931871221
+        },
+        "track": 1,
+        "frame": 5
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:37:00+00:00",
+        "label": "Under sail",
+        "sun": {
+          "az": 223.47491211581124,
+          "el": 70.27938002914442,
+          "radius": 0.2623066837785087,
+          "geometric_el": 70.27343500361918,
+          "distance_au": 1.0162264878659566
+        },
+        "track": 1,
+        "frame": 6
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:25:00+00:00",
+        "label": "Homeward",
+        "sun": {
+          "az": 49.858182321945165,
+          "el": 75.96051965676398,
+          "radius": 0.26230754610705675,
+          "geometric_el": 75.95638049640516,
+          "distance_au": 1.016223147050472
+        },
+        "track": 2,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:37:00+00:00",
+        "label": "Homeward",
+        "sun": {
+          "az": 41.85762488323616,
+          "el": 78.04816694038217,
+          "radius": 0.2623074021767265,
+          "geometric_el": 78.04466753724742,
+          "distance_au": 1.0162237046608633
+        },
+        "track": 2,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:49:00+00:00",
+        "label": "Homeward",
+        "sun": {
+          "az": 30.663418250972672,
+          "el": 79.77322546078783,
+          "radius": 0.2623072583299552,
+          "geometric_el": 79.77024734341293,
+          "distance_au": 1.0162242619481443
+        },
+        "track": 2,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:01:00+00:00",
+        "label": "Homeward",
+        "sun": {
+          "az": 15.69285072220809,
+          "el": 80.92583523017605,
+          "radius": 0.26230711456674544,
+          "geometric_el": 80.92320226706416,
+          "distance_au": 1.0162248189123044
+        },
+        "track": 2,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:13:00+00:00",
+        "label": "Homeward",
+        "sun": {
+          "az": 357.97973705839553,
+          "el": 81.27568311727993,
+          "radius": 0.2623069708870995,
+          "geometric_el": 81.27315447524363,
+          "distance_au": 1.0162253755533335
+        },
+        "track": 2,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:25:00+00:00",
+        "label": "Homeward",
+        "sun": {
+          "az": 340.6608734992894,
+          "el": 80.73131515236192,
+          "radius": 0.2623068272910198,
+          "geometric_el": 80.72862409951382,
+          "distance_au": 1.016225931871221
+        },
+        "track": 2,
+        "frame": 5
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:37:00+00:00",
+        "label": "Homeward",
+        "sun": {
+          "az": 326.5231168910202,
+          "el": 79.43013999041048,
+          "radius": 0.2623066837785087,
+          "geometric_el": 79.42705867146232,
+          "distance_au": 1.0162264878659566
+        },
+        "track": 2,
+        "frame": 6
+      }
+    ],
+    "light": {
+      "direct_lux": 80000,
+      "diffuse_lux": 12000,
+      "viewer_lux": 130,
+      "clear": 0.88,
+      "optical_density": 4.0,
+      "transmit": 0.48,
+      "reflect": 0.3
+    },
+    "tol": {
+      "aim_deg": 0.1,
+      "register_mm": 0.035,
+      "gap_mm": 0.06,
+      "aperture_mm": 0.012,
+      "roll_deg": 0.055,
+      "edge_mm": 0.008,
+      "scale_ppm": 120.0,
+      "twist_deg": 0.015
+    },
+    "search": {
+      "pitches": [
+        2.4,
+        2.8,
+        3.2,
+        3.6
+      ],
+      "gaps": [
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0
+      ],
+      "apertures": [
+        0.18,
+        0.25,
+        0.32,
+        0.4,
+        0.5
+      ],
+      "cells": 32,
+      "rolls": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85
+      ],
+      "normals": [],
+      "min_feature_mm": 0.065,
+      "min_elevation_deg": 10.0,
+      "max_incidence_deg": 36.0,
+      "error": 0.1,
+      "contrast": 4,
+      "hold_seconds": 60,
+      "shortlist": 30,
+      "max_plate_mm": [
+        188.0,
+        250.0
+      ]
+    },
+    "inputs": {
+      "atlantic.json": "a21fd213fdce8db54026c296cabd85d74d44cc9b7651b03876c2b3ac85f2fc9c",
+      "frames/whale-1.png": "d9d9fe05c7aabadc8359c3bf7de02df9bda7f0581b8f865da99783375af97c3e",
+      "frames/whale-2.png": "b1abc35f9f050704fb5a1393151d3db5e0163cb4de320d008635868b41c15084",
+      "frames/whale-3.png": "4ddcd0f420c9c717c13d0ef3e7f89f875dbd08f6297cf4e714020480b3b24bf6",
+      "frames/whale-4.png": "2ecf0bb69f214c8e41682d7483443f2a5c5b4e339278efbe69e3f24aeab460eb",
+      "frames/whale-5.png": "ad08f95894930e60843d0ada9fe905a2fb863ff02635797c1c953871cb8b1a41",
+      "frames/whale-6.png": "2ecb698b10d899e1b87478b7a8df37c5c5cbebc172a1ec515aab835a34356dc5",
+      "frames/whale-7.png": "9ddcd129883b46d04693bb043413accf2be1e522a8c7caf89e03292dedf7d930",
+      "frames/sail-1.png": "aff0ee039a895e46c3d998d052e3c2d40cc0143844e8eb8e4cbbcf42ba6ee9eb",
+      "frames/sail-2.png": "c2b502a6c8e2f9fe082db4dae9ae7bcb293c2be046a302103ef1d5c66147d701",
+      "frames/sail-3.png": "f806e23bb972be7dfe6e17d547e4a1d62fee902a9ca3cd4917ab99a3afe6efb5",
+      "frames/sail-4.png": "503e3bda88b572adcc8c2c6560d574854599e3e67ff16c92efc0b0f30fb3ac87",
+      "frames/sail-5.png": "9f43e366998d378e1f947195701dcb34e9f0a33462af383fe2ddfb13b41641dd",
+      "frames/sail-6.png": "b0e2a221b15c1e8d278472cedd37962d3159db05d37d54a4d85155f8be4cd295",
+      "frames/sail-7.png": "5665cf0e248febdc9bcb15fb73ef2d803bd83bc9120f438e219de8407fe75441",
+      "frames/bird-1.png": "121ce2af6262a99948f2e137ede5a12a15778469ee6d7d0a3593b9cc4270d799",
+      "frames/bird-2.png": "c404ed6251f43fc9aff6a6882a405cfea5991647bf822748d7ce6f0fb7f81ec8",
+      "frames/bird-3.png": "12dce2121d8f77c376bd9584bb86d1dcbffb425cc69f551da1aa309f44385b13",
+      "frames/bird-4.png": "211dd9b43070da56f954e1e04e132c9a99068a1c5f547be4655598a1bfb5bd28",
+      "frames/bird-5.png": "51905a96a382cbc764064c273fa28d4ef606960d8f3b80d38e03775137647086",
+      "frames/bird-6.png": "7c8fae969bbee16fad6a5edc7ab946642607a81ffbce7bbfcd9bdd14b297a800",
+      "frames/bird-7.png": "add299dbe40e9da1cd0f70add849e4fe295de255565e8cf7c90d09e4c5a347e9"
+    }
+  },
+  "plate": {
+    "pitch": 3.2,
+    "cells": 32,
+    "gap": 10.0,
+    "aperture": 0.32,
+    "mount": {
+      "az": 174.9570750378289,
+      "el": 74.46435937503102,
+      "roll": 65
+    },
+    "offset": [
+      1.234625801693905,
+      -1.0819257988309028
+    ]
+  }
+}

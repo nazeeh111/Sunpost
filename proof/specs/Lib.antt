@@ -1,0 +1,143 @@
+-- Copyright 2026 WireWitness contributors and Sunpost contributors
+-- SPDX-License-Identifier: Apache-2.0
+-- Modified for Sunpost. The I/O protocol transports independent optical decisions.
+from Prim.Native.Nat use ◌<◌
+pub from Rattle.std.specs.System.Io use Own, all_calls
+from Rattle.std.specs.System.Io use Exchange, Reads, WritesOn, bytes_read, GivesUp, bytes_in, bytes_out
+from RattleIntegers.Integer use pos, negsuc
+from std.Path use ◌≡◌
+-- Costs are natural numbers in a common fixed-point unit.
+from RattleGenerated.Prelude use List, cond, eqb, length, ltb, ℕ, ◌++◌, ◌+◌, [], ◌∷◌
+from native.List use get_or, take
+from Prim.Native.Nat use ◌/◌, ◌*◌
+use Rattle.core.specs.Sequences.Slice.Nested as nested
+from Rattle.core.specs.Numbers.Bits use little_endian, of_little_endian
+
+abbrev pub Row : Type 0
+Row = ℕ × ℕ × ℕ × ℕ
+
+
+-- Also decides the two-event obstruction when called on overlap and two budgets.
+abbrev pub openTile : ℕ → ℕ → ℕ → ℕ
+openTile lit dark cost = cond (ltb (dark + cost) lit) 1 0
+
+-- A decoder region covers enough of the incident distribution.
+abbrev pub covers : ℕ → ℕ → ℕ → ℕ
+covers hit total error = cond (ltb total hit) 0 (cond (ltb (hit + error) total) 0 1)
+
+abbrev pub step : Row → ℕ
+step row = cond (eqb row.0 0) (openTile row.1 row.2 row.3)
+             (cond (eqb row.0 1) (covers row.1 row.2 row.3) 2)
+
+abbrev pub fold : List Row → List ℕ → List ℕ
+fold [] bank = bank
+fold (row ∷ rows) bank = fold rows (bank ++ [ step row ])
+
+abbrev pub Frame : Type 0
+Frame = List ℕ
+
+abbrev pub number : List ℕ → ℕ
+number = of_little_endian
+
+abbrev pub field : ℕ → List ℕ
+field = little_endian 4
+
+abbrev pub unpack : Frame → Row
+unpack frame =
+  (number (get_or frame 0 0 ∷ get_or frame 1 0 ∷ get_or frame 2 0 ∷ get_or frame 3 0 ∷ []),
+   number (get_or frame 4 0 ∷ get_or frame 5 0 ∷ get_or frame 6 0 ∷ get_or frame 7 0 ∷ []),
+   number (get_or frame 8 0 ∷ get_or frame 9 0 ∷ get_or frame 10 0 ∷ get_or frame 11 0 ∷ []),
+   number (get_or frame 12 0 ∷ get_or frame 13 0 ∷ get_or frame 14 0 ∷ get_or frame 15 0 ∷ []))
+
+abbrev pub rows : List Frame → List Row → List Row
+rows [] program = program
+rows (frame ∷ rest) program = rows rest (program ++ [ unpack frame ])
+
+abbrev pub encode : List ℕ → List ℕ → List ℕ
+encode [] output = output
+encode (word ∷ rest) output = encode rest (output ++ little_endian 8 word)
+
+abbrev pub frames : List ℕ → List Frame
+frames bytes =
+  let count = length bytes / 16 in
+  nested.rows 16 count (take (count * 16) bytes)
+
+abbrev pub reassemble : List ℕ → List ℕ → List ℕ
+reassemble bytes suffix = nested.flattened (frames bytes) ++ suffix
+
+abbrev pub run : List ℕ → List ℕ
+run bytes = encode (fold (rows (frames bytes) []) []) []
+
+-- Return contracts cover the complete log. Open places no separate
+-- condition on intermediate prefixes while blocked or still running.
+abbrev pub Open : List Exchange → Type 0
+Open _ = Unit {0}
+
+pub data Gathered : List Exchange → List ℕ → Type 0 where
+  begin : Gathered [] []
+  appendRead : (before after : List Exchange) (input : List ℕ) (size n : ℕ)
+    → Gathered before input → (it : Reads 0 size before after)
+    → it.call.result ≡ pos n → 0 < n
+    → Gathered after (input ++ bytes_read it.call)
+
+pub record AtEnd (calls : List Exchange) (input : List ℕ) : Type 0 where
+  pub before : List Exchange
+  pub collected : Gathered before input
+  pub size : ℕ
+  pub lastRead : Reads 0 size before calls
+  pub eof : lastRead.call.result ≡ pos 0
+
+pub record Success (calls : List Exchange) : Type 0 where
+  pub input : List ℕ
+  pub split : List Exchange
+  pub accepted : AtEnd split input
+  pub aligned : reassemble input [] ≡ input
+  pub emitted : WritesOn 1 (run input) split calls []
+
+-- Every returned status has a positive explanation in the I/O log.
+-- In particular a short frame fails before any write is attempted.
+pub record ReadError (calls : List Exchange) : Type 0 where
+  pub before : List Exchange
+  pub partial : List ℕ
+  pub gathered : Gathered before partial
+  pub size : ℕ
+  pub attempt : Reads 0 size before calls
+  pub failed : (k : ℕ) × (attempt.call.result ≡ negsuc k)
+
+pub record Fragment (calls : List Exchange) : Type 0 where
+  pub input : List ℕ
+  pub finished : AtEnd calls input
+  pub suffix : List ℕ
+  pub nonempty : 0 < length suffix
+  pub short : length suffix < 16
+  pub exact : reassemble input suffix ≡ input
+
+pub record WriteError (calls : List Exchange) : Type 0 where
+  pub input : List ℕ
+  pub split : List Exchange
+  pub accepted : AtEnd split input
+  pub aligned : reassemble input [] ≡ input
+  pub blocked : (reason : ℕ) × GivesUp 1 (run input) split calls reason
+
+pub data ExitEvidence (calls : List Exchange) (status : ℕ) : Type 0 where
+  complete : status ≡ 0 → Success calls → ExitEvidence calls status
+  failedRead : status ≡ 2 → ReadError calls → ExitEvidence calls status
+  shortFrame : status ≡ 3 → Fragment calls → ExitEvidence calls status
+  failedWrite : status ≡ 4 → WriteError calls → ExitEvidence calls status
+
+-- These equations use the standard observation functions on the full
+-- process log. They concern returned executions. No finite-time response
+-- from the environment is assumed.
+pub record Report (calls : List Exchange) (status : ℕ) : Type 0 where
+  pub reason : ExitEvidence calls status
+  pub ok : status ≡ 0 →
+    (reassemble (bytes_in 0 calls) [] ≡ bytes_in 0 calls)
+    × (bytes_out 1 calls ≡ run (bytes_in 0 calls))
+  pub readFailure : status ≡ 2 → bytes_out 1 calls ≡ []
+  pub rejected : status ≡ 3 →
+    (rest : List ℕ) × (0 < length rest) × (length rest < 16)
+    × (reassemble (bytes_in 0 calls) rest ≡ bytes_in 0 calls)
+    × (bytes_out 1 calls ≡ [])
+  pub incomplete : status ≡ 4 →
+    (left : List ℕ) × (0 < length left)
+    × (bytes_out 1 calls ++ left ≡ run (bytes_in 0 calls))

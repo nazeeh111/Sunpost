@@ -1,0 +1,300 @@
+{
+  "presets": {
+    "order": [
+      "direct_normal_lux",
+      "diffuse_front_lux",
+      "viewer_lux"
+    ],
+    "sun": [
+      80000,
+      8000,
+      15
+    ],
+    "cloud": [
+      0,
+      18000.0,
+      10.0
+    ]
+  },
+  "quality": {
+    "minimum_sun_weight": 0.7156023979187012,
+    "maximum_cloud_mode_sun_weight": 0.0060117244720458984,
+    "required_sun_ratio": 4.0,
+    "required_sky_ratio": 1.85,
+    "samples": [
+      {
+        "sun_weight": 0.0,
+        "sun_ratio": 0.3845431379407571,
+        "sky_ratio": 1.9823651101612159
+      },
+      {
+        "sun_weight": 0.02,
+        "sun_ratio": 0.47413115907919745,
+        "sky_ratio": 1.6003209952210642
+      },
+      {
+        "sun_weight": 0.04,
+        "sun_ratio": 0.5642699311940749,
+        "sky_ratio": 1.3401833818136202
+      },
+      {
+        "sun_weight": 0.06,
+        "sun_ratio": 0.6550021432555359,
+        "sky_ratio": 1.1516630800104763
+      },
+      {
+        "sun_weight": 0.08,
+        "sun_ratio": 0.7463337599572416,
+        "sky_ratio": 1.008767655765198
+      },
+      {
+        "sun_weight": 0.1,
+        "sun_ratio": 0.8382707557364434,
+        "sky_ratio": 0.8967236303986924
+      },
+      {
+        "sun_weight": 0.12,
+        "sun_ratio": 0.9308191683594834,
+        "sky_ratio": 0.8065131723927266
+      },
+      {
+        "sun_weight": 0.14,
+        "sun_ratio": 1.0239850962419568,
+        "sky_ratio": 0.7323209484744375
+      },
+      {
+        "sun_weight": 0.16,
+        "sun_ratio": 1.117774758900231,
+        "sky_ratio": 0.6702284284191977
+      },
+      {
+        "sun_weight": 0.18,
+        "sun_ratio": 1.2121944411171437,
+        "sky_ratio": 0.617498852499471
+      },
+      {
+        "sun_weight": 0.2,
+        "sun_ratio": 1.3072505123944596,
+        "sky_ratio": 0.5721629347680453
+      },
+      {
+        "sun_weight": 0.22,
+        "sun_ratio": 1.40294942838521,
+        "sky_ratio": 0.5327674677755355
+      },
+      {
+        "sun_weight": 0.24,
+        "sun_ratio": 1.4992977323551957,
+        "sky_ratio": 0.49821666061266423
+      },
+      {
+        "sun_weight": 0.26,
+        "sun_ratio": 1.5963020566743387,
+        "sky_ratio": 0.4676686206906038
+      },
+      {
+        "sun_weight": 0.28,
+        "sun_ratio": 1.6939691243386044,
+        "sky_ratio": 0.44046584382530535
+      },
+      {
+        "sun_weight": 0.3,
+        "sun_ratio": 1.7923057505232225,
+        "sky_ratio": 0.41608735461114366
+      },
+      {
+        "sun_weight": 0.32,
+        "sun_ratio": 1.891318844167962,
+        "sky_ratio": 0.3941150180047333
+      },
+      {
+        "sun_weight": 0.34,
+        "sun_ratio": 1.9910154095952397,
+        "sky_ratio": 0.3742093569106809
+      },
+      {
+        "sun_weight": 0.36,
+        "sun_ratio": 2.0914025481618443,
+        "sky_ratio": 0.3560918862748716
+      },
+      {
+        "sun_weight": 0.38,
+        "sun_ratio": 2.192487459945109,
+        "sky_ratio": 0.33953200447666826
+      },
+      {
+        "sun_weight": 0.4,
+        "sun_ratio": 2.294277445464374,
+        "sky_ratio": 0.3243371286285881
+      },
+      {
+        "sun_weight": 0.42,
+        "sun_ratio": 2.3967799074385776,
+        "sky_ratio": 0.31034516619514046
+      },
+      {
+        "sun_weight": 0.44,
+        "sun_ratio": 2.5000023525809083,
+        "sky_ratio": 0.2973809473221753
+      },
+      {
+        "sun_weight": 0.46,
+        "sun_ratio": 2.603952393431384,
+        "sky_ratio": 0.28534852584657516
+      },
+      {
+        "sun_weight": 0.48,
+        "sun_ratio": 2.708637610963,
+        "sky_ratio": 0.27416687474646706
+      },
+      {
+        "sun_weight": 0.5,
+        "sun_ratio": 2.8140658138788885,
+        "sky_ratio": 0.2637488426173492
+      },
+      {
+        "sun_weight": 0.52,
+        "sun_ratio": 2.9202450554095387,
+        "sky_ratio": 0.254018788530383
+      },
+      {
+        "sun_weight": 0.54,
+        "sun_ratio": 3.0271833433888684,
+        "sky_ratio": 0.2449107424721465
+      },
+      {
+        "sun_weight": 0.56,
+        "sun_ratio": 3.1348889409110643,
+        "sky_ratio": 0.23636690764713783
+      },
+      {
+        "sun_weight": 0.58,
+        "sun_ratio": 3.243369983599836,
+        "sky_ratio": 0.22833643274963955
+      },
+      {
+        "sun_weight": 0.6,
+        "sun_ratio": 3.3526345961825097,
+        "sky_ratio": 0.2207743990865695
+      },
+      {
+        "sun_weight": 0.62,
+        "sun_ratio": 3.462691740204939,
+        "sky_ratio": 0.21364097992933484
+      },
+      {
+        "sun_weight": 0.64,
+        "sun_ratio": 3.57355006978149,
+        "sky_ratio": 0.20690073886961738
+      },
+      {
+        "sun_weight": 0.66,
+        "sun_ratio": 3.6852183654859414,
+        "sky_ratio": 0.2005220410827302
+      },
+      {
+        "sun_weight": 0.68,
+        "sun_ratio": 3.797705536669825,
+        "sky_ratio": 0.1944765568551181
+      },
+      {
+        "sun_weight": 0.7000000000000001,
+        "sun_ratio": 3.9110206238319813,
+        "sky_ratio": 0.18873884093630663
+      },
+      {
+        "sun_weight": 0.72,
+        "sun_ratio": 4.025172801040611,
+        "sky_ratio": 0.1832859745402037
+      },
+      {
+        "sun_weight": 0.74,
+        "sun_ratio": 4.140171378409185,
+        "sky_ratio": 0.178097259373605
+      },
+      {
+        "sun_weight": 0.76,
+        "sun_ratio": 4.256025804627681,
+        "sky_ratio": 0.17315395507933762
+      },
+      {
+        "sun_weight": 0.78,
+        "sun_ratio": 4.372745272405206,
+        "sky_ratio": 0.16843904403652368
+      },
+      {
+        "sun_weight": 0.8,
+        "sun_ratio": 4.490339598563219,
+        "sky_ratio": 0.1639369697155971
+      },
+      {
+        "sun_weight": 0.8200000000000001,
+        "sun_ratio": 4.608818971919817,
+        "sky_ratio": 0.15963372416810936
+      },
+      {
+        "sun_weight": 0.84,
+        "sun_ratio": 4.7281931346543695,
+        "sky_ratio": 0.15551642040780703
+      },
+      {
+        "sun_weight": 0.86,
+        "sun_ratio": 4.8484723387216695,
+        "sky_ratio": 0.15157326158095732
+      },
+      {
+        "sun_weight": 0.88,
+        "sun_ratio": 4.969667133598035,
+        "sky_ratio": 0.1477934280833397
+      },
+      {
+        "sun_weight": 0.9,
+        "sun_ratio": 5.091787919446726,
+        "sky_ratio": 0.14416697841945242
+      },
+      {
+        "sun_weight": 0.92,
+        "sun_ratio": 5.214845024133034,
+        "sky_ratio": 0.14068476189096416
+      },
+      {
+        "sun_weight": 0.9400000000000001,
+        "sun_ratio": 5.338849289182483,
+        "sky_ratio": 0.13733834149984192
+      },
+      {
+        "sun_weight": 0.96,
+        "sun_ratio": 5.463812057168907,
+        "sky_ratio": 0.13411992569862216
+      },
+      {
+        "sun_weight": 0.98,
+        "sun_ratio": 5.589744522093015,
+        "sky_ratio": 0.13102230782560434
+      },
+      {
+        "sun_weight": 1.0,
+        "sun_ratio": 5.716658015026491,
+        "sky_ratio": 0.12803881223402178
+      }
+    ]
+  },
+  "separation": {
+    "minimum_sun_weight": 0.13486385345458984,
+    "maximum_cloud_mode_sun_weight": 0.08140778541564941,
+    "required_sun_ratio": 1.0,
+    "required_sky_ratio": 1.0,
+    "samples": [
+      {
+        "sun_weight": 0.0,
+        "sun_ratio": 0.3845431379407571,
+        "sky_ratio": 1.9823651101612159
+      },
+      {
+        "sun_weight": 1.0,
+        "sun_ratio": 5.716658015026491,
+        "sky_ratio": 0.12803881223402178
+      }
+    ]
+  }
+}

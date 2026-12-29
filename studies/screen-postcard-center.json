@@ -1,0 +1,527 @@
+{
+  "geometry": {
+    "size_mm": [
+      64.4,
+      48.4,
+      6.3
+    ],
+    "bores": 192,
+    "triangles": 4300,
+    "vertices": 1768,
+    "euler_characteristic": -382,
+    "volume_mm3": 3960.4373522195187,
+    "analytical_mm3": 3960.431999999999
+  },
+  "model": {
+    "height": 6.3,
+    "rim": 1,
+    "reflectance": 0.92,
+    "exit_transmit": 0.65,
+    "wall_mm": 0.4,
+    "clear_mm": 3.6,
+    "depth_over_clear": 1.75
+  },
+  "rays_per_case": 1048576,
+  "sobol_seed": 2081,
+  "ray_comparisons": [
+    {
+      "source": 0,
+      "power_from_rays": 0.7810568163475229,
+      "power_from_transfer": 0.7810498718391143,
+      "absolute_power_difference": 6.944508408546213e-06,
+      "normalized_tv": 0.0031696583560338097
+    },
+    {
+      "source": 171,
+      "power_from_rays": 0.7897938668192419,
+      "power_from_transfer": 0.7897983062720342,
+      "absolute_power_difference": 4.43945279227087e-06,
+      "normalized_tv": 0.003683835435305336
+    },
+    {
+      "source": 310,
+      "power_from_rays": 0.7841792268326938,
+      "power_from_transfer": 0.7841755970862075,
+      "absolute_power_difference": 3.629746486266683e-06,
+      "normalized_tv": 0.003568334485133738
+    }
+  ],
+  "image_tail": 0.0006577280143888244,
+  "fine_image_tail": 8.417483878926889e-06,
+  "max_column_l1_change": 0.0001084343209716114,
+  "fine": {
+    "model": {
+      "height": 6.3,
+      "rim": 1,
+      "reflectance": 0.92,
+      "exit_transmit": 0.65,
+      "wall_mm": 0.4,
+      "clear_mm": 3.6,
+      "depth_over_clear": 1.75
+    },
+    "image_radius": 56,
+    "quadrature": 10,
+    "image_tail": 8.417483878926889e-06,
+    "impulse_minmax": 0.8737889202134262,
+    "min_efficiency": 0.781049871839114,
+    "max_efficiency": 0.7897983062720345,
+    "nominal": {
+      "min_contrast": 8.416388406493226,
+      "min_bright_cd": 196.76804877309206,
+      "worst_class_error": 0.003186322089294702,
+      "max_direct_error": 0.00420976134761919,
+      "min_direct_throughput": 0.4510146838837974,
+      "min_bright_signal_retained": 0.4485516332730975,
+      "max_viewer_lux": 863.0361867708176
+    },
+    "expected": {
+      "min_contrast": 7.216449365197158,
+      "min_bright_cd": 172.06833346460868,
+      "worst_class_error": 0.029921681649116794,
+      "max_direct_error": 0.05605306737698701,
+      "min_direct_throughput": 0.3928482900039231,
+      "min_bright_signal_retained": 0.3933761077479461,
+      "max_viewer_lux": 726.4085025173164
+    }
+  },
+  "wall_sweep": [
+    {
+      "model": {
+        "height": 6.3,
+        "rim": 1,
+        "reflectance": 0.6,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.4,
+        "clear_mm": 3.6,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 36,
+      "quadrature": 8,
+      "image_tail": 1.4589564064258904e-11,
+      "impulse_minmax": 0.7321383114992053,
+      "min_efficiency": 0.3447733013665354,
+      "max_efficiency": 0.36823688663494947,
+      "nominal": {
+        "min_contrast": 4.696099583557692,
+        "min_bright_cd": 98.89405969365008,
+        "worst_class_error": 0.003197312369712546,
+        "max_direct_error": 0.004216032010011306,
+        "min_direct_throughput": 0.2024015084172725,
+        "min_bright_signal_retained": 0.20145492490660408,
+        "max_viewer_lux": 387.0177714258407
+      },
+      "expected": {
+        "min_contrast": 4.13687465506671,
+        "min_bright_cd": 88.00450562363822,
+        "worst_class_error": 0.029732286477787362,
+        "max_direct_error": 0.056180889270605494,
+        "min_direct_throughput": 0.17687893186214193,
+        "min_bright_signal_retained": 0.1771980496888256,
+        "max_viewer_lux": 326.63208345591494
+      }
+    },
+    {
+      "model": {
+        "height": 6.3,
+        "rim": 1,
+        "reflectance": 0.75,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.4,
+        "clear_mm": 3.6,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 36,
+      "quadrature": 8,
+      "image_tail": 5.619695661382441e-08,
+      "impulse_minmax": 0.80325378751363,
+      "min_efficiency": 0.49874578809113007,
+      "max_efficiency": 0.5182098793159099,
+      "nominal": {
+        "min_contrast": 6.10216878607548,
+        "min_bright_cd": 133.52896969348063,
+        "worst_class_error": 0.003191685249221643,
+        "max_direct_error": 0.004212757452138005,
+        "min_direct_throughput": 0.29036906272167323,
+        "min_bright_signal_retained": 0.2888956467574465,
+        "max_viewer_lux": 555.4310200410288
+      },
+      "expected": {
+        "min_contrast": 5.30819230062347,
+        "min_bright_cd": 117.76527342275695,
+        "worst_class_error": 0.029827567744579175,
+        "max_direct_error": 0.056116040081363394,
+        "min_direct_throughput": 0.2533327271598299,
+        "min_bright_signal_retained": 0.25373066965627267,
+        "max_viewer_lux": 468.1274064554072
+      }
+    },
+    {
+      "model": {
+        "height": 6.3,
+        "rim": 1,
+        "reflectance": 0.85,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.4,
+        "clear_mm": 3.6,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 36,
+      "quadrature": 8,
+      "image_tail": 5.766951547814257e-06,
+      "impulse_minmax": 0.8462481240841793,
+      "min_efficiency": 0.6449280132067262,
+      "max_efficiency": 0.659136863921511,
+      "nominal": {
+        "min_contrast": 7.339363913105743,
+        "min_bright_cd": 166.29889272251538,
+        "worst_class_error": 0.003188405756304191,
+        "max_direct_error": 0.0042109107467686036,
+        "min_direct_throughput": 0.3736117737964287,
+        "min_bright_signal_retained": 0.37162794560474716,
+        "max_viewer_lux": 714.8202612771976
+      },
+      "expected": {
+        "min_contrast": 6.331276406257092,
+        "min_bright_cd": 145.90782947926735,
+        "worst_class_error": 0.029884715359184577,
+        "max_direct_error": 0.05607768467610719,
+        "min_direct_throughput": 0.32563544739360956,
+        "min_bright_signal_retained": 0.326101905577453,
+        "max_viewer_lux": 601.9727510947328
+      }
+    },
+    {
+      "model": {
+        "height": 6.3,
+        "rim": 1,
+        "reflectance": 0.9,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.4,
+        "clear_mm": 3.6,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 36,
+      "quadrature": 8,
+      "image_tail": 4.779900985960156e-05,
+      "impulse_minmax": 0.8660952522347495,
+      "min_efficiency": 0.7383952163508227,
+      "max_efficiency": 0.7488836368070508,
+      "nominal": {
+        "min_contrast": 8.0861758956724,
+        "min_bright_cd": 187.2228258653239,
+        "worst_class_error": 0.0031868993652426347,
+        "max_direct_error": 0.004210077915504429,
+        "min_direct_throughput": 0.4267660559157914,
+        "min_bright_signal_retained": 0.42445336995188404,
+        "max_viewer_lux": 816.6029661037712
+      },
+      "expected": {
+        "min_contrast": 6.945584942450426,
+        "min_bright_cd": 163.87322377633217,
+        "worst_class_error": 0.029911387621331276,
+        "max_direct_error": 0.05605990835150254,
+        "min_direct_throughput": 0.3717928971667527,
+        "min_bright_signal_retained": 0.37230161062482475,
+        "max_viewer_lux": 687.4265599359003
+      }
+    },
+    {
+      "model": {
+        "height": 6.3,
+        "rim": 1,
+        "reflectance": 0.92,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.4,
+        "clear_mm": 3.6,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 36,
+      "quadrature": 8,
+      "image_tail": 0.00010779426682761146,
+      "impulse_minmax": 0.873787255824055,
+      "min_efficiency": 0.781038871593923,
+      "max_efficiency": 0.7897873170601969,
+      "nominal": {
+        "min_contrast": 8.41630331333487,
+        "min_bright_cd": 196.76555608915774,
+        "worst_class_error": 0.0031863221220390647,
+        "max_direct_error": 0.004209761365367215,
+        "min_direct_throughput": 0.4510083551035085,
+        "min_bright_signal_retained": 0.44854534014045866,
+        "max_viewer_lux": 863.0240744124733
+      },
+      "expected": {
+        "min_contrast": 7.216379475214583,
+        "min_bright_cd": 172.0661887168989,
+        "worst_class_error": 0.029921681062104577,
+        "max_direct_error": 0.056053067767516285,
+        "min_direct_throughput": 0.39284278142886364,
+        "min_bright_signal_retained": 0.39337059232702326,
+        "max_viewer_lux": 726.398313759601
+      }
+    },
+    {
+      "model": {
+        "height": 6.3,
+        "rim": 1,
+        "reflectance": 0.96,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.4,
+        "clear_mm": 3.6,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 36,
+      "quadrature": 8,
+      "image_tail": 0.0005205730412074826,
+      "impulse_minmax": 0.8888081761512009,
+      "min_efficiency": 0.8782677478781258,
+      "max_efficiency": 0.8830336305114427,
+      "nominal": {
+        "min_contrast": 9.145626537836595,
+        "min_bright_cd": 218.5210571073552,
+        "worst_class_error": 0.0031852135103662693,
+        "max_direct_error": 0.004209157453095136,
+        "min_direct_throughput": 0.5062760288217169,
+        "min_bright_signal_retained": 0.503470175032977,
+        "max_viewer_lux": 968.8553085563142
+      },
+      "expected": {
+        "min_contrast": 7.8130073433557765,
+        "min_bright_cd": 190.7442973980859,
+        "worst_class_error": 0.02994156538941528,
+        "max_direct_error": 0.056039882470063196,
+        "min_direct_throughput": 0.44083181324656495,
+        "min_bright_signal_retained": 0.4414031096013353,
+        "max_viewer_lux": 815.2455440844708
+      }
+    },
+    {
+      "model": {
+        "height": 6.3,
+        "rim": 1,
+        "reflectance": 0.99,
+        "exit_transmit": 0.65,
+        "wall_mm": 0.4,
+        "clear_mm": 3.6,
+        "depth_over_clear": 1.75
+      },
+      "image_radius": 36,
+      "quadrature": 8,
+      "image_tail": 0.0016253550737351363,
+      "impulse_minmax": 0.8998534606971184,
+      "min_efficiency": 0.965350454145296,
+      "max_efficiency": 0.9666248970998378,
+      "nominal": {
+        "min_contrast": 9.772766157537617,
+        "min_bright_cd": 238.01065841384303,
+        "worst_class_error": 0.003184426314876254,
+        "max_direct_error": 0.004208731857348602,
+        "min_direct_throughput": 0.5557867790200635,
+        "min_bright_signal_retained": 0.5526744260858237,
+        "max_viewer_lux": 1063.6615830717128
+      },
+      "expected": {
+        "min_contrast": 8.324301171693136,
+        "min_bright_cd": 207.477794152087,
+        "worst_class_error": 0.02995577876684874,
+        "max_direct_error": 0.05603047913117454,
+        "min_direct_throughput": 0.48382428981191145,
+        "min_bright_signal_retained": 0.4844348739847259,
+        "max_viewer_lux": 894.8404188558937
+      }
+    }
+  ],
+  "grid_registration": [
+    {
+      "shift_mm": [
+        -0.1,
+        -0.1
+      ],
+      "result": {
+        "min_contrast": 6.837094999101015,
+        "min_bright_cd": 163.3139413309055,
+        "worst_class_error": 0.029906496372783864,
+        "max_direct_error": 0.05652508701107839,
+        "min_direct_throughput": 0.3694817981771126,
+        "min_bright_signal_retained": 0.37086336309239476,
+        "max_viewer_lux": 679.902286996341
+      }
+    },
+    {
+      "shift_mm": [
+        -0.1,
+        0.0
+      ],
+      "result": {
+        "min_contrast": 7.398841609597264,
+        "min_bright_cd": 176.37732457465503,
+        "worst_class_error": 0.029923863283266572,
+        "max_direct_error": 0.056511456128661486,
+        "min_direct_throughput": 0.40100122442030484,
+        "min_bright_signal_retained": 0.40379536411764033,
+        "max_viewer_lux": 749.4900992951444
+      }
+    },
+    {
+      "shift_mm": [
+        -0.1,
+        0.1
+      ],
+      "result": {
+        "min_contrast": 7.462564381111723,
+        "min_bright_cd": 170.96197704753575,
+        "worst_class_error": 0.0299303976144224,
+        "max_direct_error": 0.056485965899329194,
+        "min_direct_throughput": 0.38689163242279706,
+        "min_bright_signal_retained": 0.38951732151047047,
+        "max_viewer_lux": 735.29668956628
+      }
+    },
+    {
+      "shift_mm": [
+        0.0,
+        -0.1
+      ],
+      "result": {
+        "min_contrast": 6.669965348029769,
+        "min_bright_cd": 159.23349229574032,
+        "worst_class_error": 0.02990431683757977,
+        "max_direct_error": 0.05606817042079859,
+        "min_direct_throughput": 0.3588881038124158,
+        "min_bright_signal_retained": 0.360370103731187,
+        "max_viewer_lux": 658.7450893940389
+      }
+    },
+    {
+      "shift_mm": [
+        0.0,
+        0.0
+      ],
+      "result": {
+        "min_contrast": 7.216449365197158,
+        "min_bright_cd": 172.06833346460868,
+        "worst_class_error": 0.029921681649116794,
+        "max_direct_error": 0.05605306737698701,
+        "min_direct_throughput": 0.3928482900039231,
+        "min_bright_signal_retained": 0.3933761077479461,
+        "max_viewer_lux": 726.4085025173164
+      }
+    },
+    {
+      "shift_mm": [
+        0.0,
+        0.1
+      ],
+      "result": {
+        "min_contrast": 7.473839107207873,
+        "min_bright_cd": 170.87135957505126,
+        "worst_class_error": 0.02992821359797515,
+        "max_direct_error": 0.05602579060624757,
+        "min_direct_throughput": 0.3868431748017372,
+        "min_bright_signal_retained": 0.3892848950080233,
+        "max_viewer_lux": 735.5555378672397
+      }
+    },
+    {
+      "shift_mm": [
+        0.1,
+        -0.1
+      ],
+      "result": {
+        "min_contrast": 6.299724573702855,
+        "min_bright_cd": 150.44245779368404,
+        "worst_class_error": 0.032216333498003125,
+        "max_direct_error": 0.06947797635463604,
+        "min_direct_throughput": 0.33588075987667826,
+        "min_bright_signal_retained": 0.33776312977110956,
+        "max_viewer_lux": 612.5961497619351
+      }
+    },
+    {
+      "shift_mm": [
+        0.1,
+        0.0
+      ],
+      "result": {
+        "min_contrast": 6.80198925318581,
+        "min_bright_cd": 162.23266665695402,
+        "worst_class_error": 0.03220804330092153,
+        "max_direct_error": 0.06946425419641256,
+        "min_direct_throughput": 0.3670647635562909,
+        "min_bright_signal_retained": 0.36808276333567735,
+        "max_viewer_lux": 674.8012707951781
+      }
+    },
+    {
+      "shift_mm": [
+        0.1,
+        0.1
+      ],
+      "result": {
+        "min_contrast": 7.148026971777802,
+        "min_bright_cd": 170.35002837163412,
+        "worst_class_error": 0.0321914747624058,
+        "max_direct_error": 0.0694382110352707,
+        "min_direct_throughput": 0.38675949638939494,
+        "min_bright_signal_retained": 0.3889573242153302,
+        "max_viewer_lux": 717.6023287735344
+      }
+    }
+  ],
+  "lit_examples": [
+    {
+      "event": 1,
+      "x": 3,
+      "y": 9,
+      "before_peak_to_mean": 24.93249450091823,
+      "after_peak_to_mean": 1.2814816552888992,
+      "interior_min_to_max": 0.9195878652992631,
+      "efficiency": 0.5119494680474188
+    },
+    {
+      "event": 2,
+      "x": 8,
+      "y": 7,
+      "before_peak_to_mean": 23.31627485653619,
+      "after_peak_to_mean": 1.2492631434694375,
+      "interior_min_to_max": 0.9663956346563702,
+      "efficiency": 0.507046739904102
+    },
+    {
+      "event": 3,
+      "x": 11,
+      "y": 5,
+      "before_peak_to_mean": 23.697526461360106,
+      "after_peak_to_mean": 1.306060582262547,
+      "interior_min_to_max": 0.8898269915680054,
+      "efficiency": 0.4480705192462201
+    },
+    {
+      "event": 4,
+      "x": 1,
+      "y": 7,
+      "before_peak_to_mean": 25.42002888437838,
+      "after_peak_to_mean": 1.2807647252302932,
+      "interior_min_to_max": 0.9199869679991224,
+      "efficiency": 0.4550119998370206
+    },
+    {
+      "event": 5,
+      "x": 4,
+      "y": 7,
+      "before_peak_to_mean": 24.678889486723932,
+      "after_peak_to_mean": 1.2805071371022536,
+      "interior_min_to_max": 0.9202859226578389,
+      "efficiency": 0.478616218797331
+    },
+    {
+      "event": 6,
+      "x": 8,
+      "y": 7,
+      "before_peak_to_mean": 23.15481465457186,
+      "after_peak_to_mean": 1.2886541603843278,
+      "interior_min_to_max": 0.9112108203933188,
+      "efficiency": 0.4782302009559756
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Twenty-seven postmarks",
+  "size": [
+    48,
+    30
+  ],
+  "tracks": [
+    {
+      "site": {
+        "name": "Reykjavík",
+        "lat": 64.1466,
+        "lon": -21.9426,
+        "zone": "Atlantic/Reykjavik"
+      },
+      "label": "Local postmark",
+      "start": "2027-06-21T12:25:00Z",
+      "minutes": 9,
+      "frames": [
+        "frames/rkv-1.png",
+        "frames/rkv-2.png",
+        "frames/rkv-3.png",
+        "frames/rkv-4.png",
+        "frames/rkv-5.png",
+        "frames/rkv-6.png",
+        "frames/rkv-7.png",
+        "frames/rkv-8.png",
+        "frames/rkv-9.png"
+      ]
+    },
+    {
+      "site": {
+        "name": "Lisbon",
+        "lat": 38.7223,
+        "lon": -9.1393,
+        "zone": "Europe/Lisbon"
+      },
+      "label": "Local postmark",
+      "start": "2027-06-21T12:25:00Z",
+      "minutes": 9,
+      "frames": [
+        "frames/lis-1.png",
+        "frames/lis-2.png",
+        "frames/lis-3.png",
+        "frames/lis-4.png",
+        "frames/lis-5.png",
+        "frames/lis-6.png",
+        "frames/lis-7.png",
+        "frames/lis-8.png",
+        "frames/lis-9.png"
+      ]
+    },
+    {
+      "site": {
+        "name": "Dakar",
+        "lat": 14.7167,
+        "lon": -17.4677,
+        "zone": "Africa/Dakar"
+      },
+      "label": "Local postmark",
+      "start": "2027-06-21T12:25:00Z",
+      "minutes": 9,
+      "frames": [
+        "frames/dkr-1.png",
+        "frames/dkr-2.png",
+        "frames/dkr-3.png",
+        "frames/dkr-4.png",
+        "frames/dkr-5.png",
+        "frames/dkr-6.png",
+        "frames/dkr-7.png",
+        "frames/dkr-8.png",
+        "frames/dkr-9.png"
+      ]
+    }
+  ],
+  "search": {
+    "pitches": [
+      3.2
+    ],
+    "gaps": [
+      10.0
+    ],
+    "apertures": [
+      0.32
+    ],
+    "rolls": [
+      65
+    ],
+    "normals": [
+      [
+        174.9570750378289,
+        74.46435937503102
+      ]
+    ],
+    "hold_seconds": 0,
+    "shortlist": 1,
+    "error": 0.1,
+    "contrast": 4.0
+  }
+}

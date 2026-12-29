@@ -1,0 +1,14 @@
+The proof/ directory uses the Apache License 2.0.
+
+Sunpost
+Copyright 2026 Sunpost contributors
+
+Portions of the record I/O, loop invariants, decoding and proofs are modified from
+WireWitness by the WireWitness contributors (2026), Apache License 2.0.
+The proof in proofs/Lib.antt adapts event and loop reasoning from
+Rattle tests/programs/cat and compiler/cli/verified, revision
+3237c1496bb7566637d2bacf51c67d8c984d4e56, Apache License 2.0.
+
+Rattle
+Copyright 2026 Anthropic PBC
+This product includes software developed at Anthropic PBC.

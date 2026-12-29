@@ -1,0 +1,33 @@
+{
+  "title": "Impossible double exposure",
+  "size": [
+    16,
+    12
+  ],
+  "tracks": [
+    {
+      "site": {
+        "name": "Amman",
+        "lat": 31.95,
+        "lon": 35.93,
+        "zone": "Asia/Amman"
+      },
+      "start": "2027-03-20T12:15:00",
+      "frames": [
+        "frames/balloon-1.png"
+      ]
+    },
+    {
+      "site": {
+        "name": "Amman",
+        "lat": 31.95,
+        "lon": 35.93,
+        "zone": "Asia/Amman"
+      },
+      "start": "2027-03-20T12:15:00",
+      "frames": [
+        "frames/fish-1.png"
+      ]
+    }
+  ]
+}

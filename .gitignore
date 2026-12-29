@@ -1,0 +1,22 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.taste-skill/
+.stackplus-review/
+
+# Local annotations, design exploration and package outputs
+/docs/brief.md
+/reviews/*-findings.md
+/reviews/replay.md
+/studies/relay-hold.json
+/tools/hood-build.md
+/downloads/
+/FILES.sha256
+.env
+.env.*

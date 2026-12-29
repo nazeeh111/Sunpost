@@ -1,0 +1,251 @@
+{
+  "cases": [
+    {
+      "cutoff": 3,
+      "locations": [
+        {
+          "site": "Reykjavík",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            92378,
+            68068,
+            48763,
+            32278,
+            19536,
+            10360,
+            4722,
+            1610,
+            212
+          ],
+          "remaining": 212,
+          "branched": 7,
+          "leaves": 221,
+          "max_pivots": 2,
+          "min_leaf_floor": 0.1001345842069099,
+          "upper": 9
+        },
+        {
+          "site": "Lisbon",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            84161,
+            26055,
+            7452,
+            1605,
+            204,
+            3,
+            0
+          ],
+          "remaining": 0,
+          "branched": 0,
+          "leaves": 0,
+          "max_pivots": 0,
+          "min_leaf_floor": null,
+          "upper": 9
+        },
+        {
+          "site": "Dakar",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            92378,
+            68068,
+            48734,
+            30417,
+            16786,
+            8311,
+            3236,
+            898,
+            132
+          ],
+          "remaining": 132,
+          "branched": 1,
+          "leaves": 133,
+          "max_pivots": 1,
+          "min_leaf_floor": 0.10005410394213037,
+          "upper": 9
+        }
+      ],
+      "owner_hit_lower": 0.9014119862113148,
+      "upper": 27,
+      "lower": 27,
+      "matrix_sha256": "657e9ffb74cff1f84f854ffdac99e3f6b0e04783c4d863e60db16303cbdd757a",
+      "bitwise_input_match": true
+    },
+    {
+      "cutoff": 4,
+      "locations": [
+        {
+          "site": "Reykjavík",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            92378,
+            68068,
+            48763,
+            32278,
+            19536,
+            10360,
+            4722,
+            1610,
+            212
+          ],
+          "remaining": 212,
+          "branched": 7,
+          "leaves": 221,
+          "max_pivots": 2,
+          "min_leaf_floor": 0.10013458360685057,
+          "upper": 9
+        },
+        {
+          "site": "Lisbon",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            84161,
+            26055,
+            7452,
+            1605,
+            204,
+            3,
+            0
+          ],
+          "remaining": 0,
+          "branched": 0,
+          "leaves": 0,
+          "max_pivots": 0,
+          "min_leaf_floor": null,
+          "upper": 9
+        },
+        {
+          "site": "Dakar",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            92378,
+            68068,
+            48734,
+            30417,
+            16786,
+            8311,
+            3236,
+            898,
+            132
+          ],
+          "remaining": 132,
+          "branched": 1,
+          "leaves": 133,
+          "max_pivots": 1,
+          "min_leaf_floor": 0.10005409999781124,
+          "upper": 9
+        }
+      ],
+      "owner_hit_lower": 0.9014120067004114,
+      "upper": 27,
+      "lower": 27,
+      "matrix_sha256": "2dc11656a259ee8cdc4205077f893547da8bb29f6ebef5efd12a3e3514687f9d",
+      "bitwise_input_match": false
+    },
+    {
+      "cutoff": 6,
+      "locations": [
+        {
+          "site": "Reykjavík",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            92378,
+            68068,
+            48763,
+            32278,
+            19536,
+            10360,
+            4722,
+            1610,
+            212
+          ],
+          "remaining": 212,
+          "branched": 7,
+          "leaves": 221,
+          "max_pivots": 2,
+          "min_leaf_floor": 0.10013458360685057,
+          "upper": 9
+        },
+        {
+          "site": "Lisbon",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            84161,
+            26055,
+            7452,
+            1605,
+            204,
+            3,
+            0
+          ],
+          "remaining": 0,
+          "branched": 0,
+          "leaves": 0,
+          "max_pivots": 0,
+          "min_leaf_floor": null,
+          "upper": 9
+        },
+        {
+          "site": "Dakar",
+          "pair_comparisons": 417,
+          "ten_subsets": 621324937376,
+          "after_minimum_spacing": 92378,
+          "after_each_edge": [
+            92378,
+            68068,
+            48734,
+            30417,
+            16786,
+            8311,
+            3236,
+            898,
+            132
+          ],
+          "remaining": 132,
+          "branched": 1,
+          "leaves": 133,
+          "max_pivots": 1,
+          "min_leaf_floor": 0.10005409999781124,
+          "upper": 9
+        }
+      ],
+      "owner_hit_lower": 0.9014120069332421,
+      "upper": 27,
+      "lower": 27,
+      "matrix_sha256": "df8d10fdec36e43cbb98bbafc4db14a72da8472dff9921b67d7e5778b3b750a5",
+      "bitwise_input_match": false
+    }
+  ],
+  "strict_checks": 4896,
+  "clock": {
+    "appointments": 27,
+    "owners": 1024,
+    "owner_file_sha256": "3c48e5f4ffe7632e8e37a8b3e569a5e2a594b976e5db690051a4d78d970b09b5",
+    "clock_schedule_sha256": "736bba215ae850eee6aeefd63cfb6ed1b91d36d8c1d4ada368e06d6a528ed8dc",
+    "front_sha256": "bcfc23e0fd2baf7bca360977be35a1a3229dca62978af5078bc18d2ce1fe6381",
+    "rear_sha256": "b9ecbab5a511fcd5eb6c0a47f476cc95558f72368ee5d1d87ff5e86fb2200183"
+  },
+  "rattle": {
+    "records": 14688,
+    "checker_sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259",
+    "input_sha256": "6a39da8fa97a6275301dcdde93688868105d40112909a924e5777c57f2e681d4",
+    "expected_sha256": "a5d09f09888ea8e3b30d5f4aba7a9eff16e90c8f8d0c920515220c21f46f91d7",
+    "received_sha256": "a5d09f09888ea8e3b30d5f4aba7a9eff16e90c8f8d0c920515220c21f46f91d7"
+  }
+}

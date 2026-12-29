@@ -1,0 +1,124 @@
+{
+  "cut_validation": {
+    "width": 295.0,
+    "height": 290.0,
+    "depth": 530.0,
+    "port_y": -64.0,
+    "radius": 5.0,
+    "min_stock_gap": 7.0,
+    "dxf": "8eb5a1a08cb24ce95838d1fb39358b8a42d1148dadbd5146b7a4f4bd04755739",
+    "svg": "42ce94b13d649f25d782caaa861122bb87a1ebcbe47df26cb1d17e4a70c24954"
+  },
+  "search_sha256": "0afadb1a5cef4f52155eaa23b42cdef06e49ff02f7c7b702ac5a12fc9cc7b8a9",
+  "method": "Projected solid angles, constant patch exitance, receiver centers, Gauss quadrature on circular opening",
+  "rows": [
+    {
+      "screen": [
+        12,
+        6
+      ],
+      "maximum_wall_step_mm": 65,
+      "patches": 305,
+      "closure": 2.220446049250313e-16,
+      "aperture_refinement": 2.168404344971009e-19,
+      "port_factor_max": 8.892612727096586e-05,
+      "steps": 8,
+      "iteration_residual": 2.19841922444175e-11,
+      "scenarios": {
+        "sun": {
+          "minimum": 3.304523191767437,
+          "mean": 3.6434903713573306,
+          "maximum": 3.8651342388717254,
+          "x_mm": -9.800000000000004,
+          "y_mm": -61.25
+        },
+        "sky": {
+          "minimum": 3.064969207792749,
+          "mean": 3.422197812548381,
+          "maximum": 3.659727765825285,
+          "x_mm": -9.800000000000004,
+          "y_mm": -61.25
+        },
+        "dark_screen": {
+          "minimum": 3.003369611913543,
+          "mean": 3.3652940117117947,
+          "maximum": 3.6069089584704863,
+          "x_mm": -9.800000000000004,
+          "y_mm": -61.25
+        }
+      }
+    },
+    {
+      "screen": [
+        24,
+        15
+      ],
+      "maximum_wall_step_mm": 45,
+      "patches": 772,
+      "closure": 2.220446049250313e-16,
+      "aperture_refinement": 3.2526065174565133e-19,
+      "port_factor_max": 8.896311521297296e-05,
+      "steps": 8,
+      "iteration_residual": 1.993072373807081e-11,
+      "scenarios": {
+        "sun": {
+          "minimum": 3.233369069410489,
+          "mean": 3.6401383513459424,
+          "maximum": 3.866621107916531,
+          "x_mm": -4.900000000000006,
+          "y_mm": -68.6
+        },
+        "sky": {
+          "minimum": 3.004543027769022,
+          "mean": 3.4202026190249897,
+          "maximum": 3.6611316453571896,
+          "x_mm": -4.900000000000006,
+          "y_mm": -58.800000000000004
+        },
+        "dark_screen": {
+          "minimum": 2.945702045632645,
+          "mean": 3.363647716428173,
+          "maximum": 3.60831438577713,
+          "x_mm": -4.900000000000006,
+          "y_mm": -58.800000000000004
+        }
+      }
+    },
+    {
+      "screen": [
+        48,
+        30
+      ],
+      "maximum_wall_step_mm": 30,
+      "patches": 2285,
+      "closure": 2.220446049250313e-16,
+      "aperture_refinement": 4.336808689942018e-19,
+      "port_factor_max": 8.898499315265862e-05,
+      "steps": 8,
+      "iteration_residual": 2.1280754936015e-11,
+      "scenarios": {
+        "sun": {
+          "minimum": 3.2049349516973864,
+          "mean": 3.6400649758458763,
+          "maximum": 3.868771571213067,
+          "x_mm": 2.4499999999999957,
+          "y_mm": -66.14999999999999
+        },
+        "sky": {
+          "minimum": 2.980290710763881,
+          "mean": 3.4198676644618686,
+          "maximum": 3.662028609280624,
+          "x_mm": -2.450000000000003,
+          "y_mm": -61.25
+        },
+        "dark_screen": {
+          "minimum": 2.9225250488095513,
+          "mean": 3.3632454986774087,
+          "maximum": 3.608894004948527,
+          "x_mm": -2.450000000000003,
+          "y_mm": -61.25
+        }
+      }
+    }
+  ]
+}

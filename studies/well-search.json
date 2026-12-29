@@ -1,0 +1,792 @@
+{
+  "candidates": [
+    {
+      "seed": 17,
+      "azimuth": 158.19083337259204,
+      "elevation": 71.81769381919786,
+      "roll": 7.5127817272550175,
+      "gap_mm": 8.605750586097317,
+      "pitch": 3.2,
+      "iterations": 157,
+      "converged": true,
+      "seam_weight": 1.0,
+      "merit": 0.3853715765534518
+    },
+    {
+      "seed": 18,
+      "azimuth": 154.10902425578143,
+      "elevation": 72.8593160515151,
+      "roll": 3.0923375647688545,
+      "gap_mm": 8.683669594294079,
+      "pitch": 3.2,
+      "iterations": 156,
+      "converged": true,
+      "seam_weight": 1.12,
+      "merit": 0.3913662464537311
+    },
+    {
+      "seed": 19,
+      "azimuth": 167.45153543348948,
+      "elevation": 70.41276612627483,
+      "roll": 17.06128462055394,
+      "gap_mm": 8.476243838799133,
+      "pitch": 3.2,
+      "iterations": 156,
+      "converged": true,
+      "seam_weight": 0.85,
+      "merit": 0.37503109597597367
+    },
+    {
+      "seed": 20,
+      "azimuth": 160.42634959993973,
+      "elevation": 71.33058642393436,
+      "roll": 9.877533231080946,
+      "gap_mm": 8.568463369457753,
+      "pitch": 3.2,
+      "iterations": 144,
+      "converged": true,
+      "seam_weight": 0.95,
+      "merit": 0.3823371911924933
+    },
+    {
+      "seed": 21,
+      "azimuth": 158.06767382322374,
+      "elevation": 71.79023799302429,
+      "roll": 7.395856693844246,
+      "gap_mm": 8.605328179929309,
+      "pitch": 3.2,
+      "iterations": 147,
+      "converged": true,
+      "seam_weight": 1.0,
+      "merit": 0.38537230766627184
+    },
+    {
+      "seed": 22,
+      "azimuth": 154.14108609450878,
+      "elevation": 72.86751135473605,
+      "roll": 3.122633340584386,
+      "gap_mm": 8.683839020308055,
+      "pitch": 3.2,
+      "iterations": 138,
+      "converged": true,
+      "seam_weight": 1.12,
+      "merit": 0.391367242470038
+    },
+    {
+      "seed": 23,
+      "azimuth": 166.2515202906463,
+      "elevation": 70.24371229047911,
+      "roll": 15.918113823916368,
+      "gap_mm": 8.474428408779133,
+      "pitch": 3.2,
+      "iterations": 142,
+      "converged": true,
+      "seam_weight": 0.85,
+      "merit": 0.37503630360395523
+    },
+    {
+      "seed": 24,
+      "azimuth": 161.87187621031921,
+      "elevation": 71.6032382181048,
+      "roll": 11.252873802543064,
+      "gap_mm": 8.572827566328575,
+      "pitch": 3.2,
+      "iterations": 178,
+      "converged": true,
+      "seam_weight": 0.95,
+      "merit": 0.3823336908450463
+    }
+  ],
+  "shortlist": [
+    {
+      "seed": 22,
+      "azimuth": 154.14108609450878,
+      "elevation": 72.86751135473605,
+      "roll": 3.122633340584386,
+      "gap_mm": 8.683839020308055,
+      "pitch": 3.2,
+      "iterations": 138,
+      "converged": true,
+      "seam_weight": 1.12,
+      "merit": 0.391367242470038
+    },
+    {
+      "seed": 21,
+      "azimuth": 158.06767382322374,
+      "elevation": 71.79023799302429,
+      "roll": 7.395856693844246,
+      "gap_mm": 8.605328179929309,
+      "pitch": 3.2,
+      "iterations": 147,
+      "converged": true,
+      "seam_weight": 1.0,
+      "merit": 0.38537230766627184
+    },
+    {
+      "seed": 17,
+      "azimuth": 158.19083337259204,
+      "elevation": 71.81769381919786,
+      "roll": 7.5127817272550175,
+      "gap_mm": 8.605750586097317,
+      "pitch": 3.2,
+      "iterations": 157,
+      "converged": true,
+      "seam_weight": 1.0,
+      "merit": 0.3853715765534518
+    },
+    {
+      "seed": 20,
+      "azimuth": 160.42634959993973,
+      "elevation": 71.33058642393436,
+      "roll": 9.877533231080946,
+      "gap_mm": 8.568463369457753,
+      "pitch": 3.2,
+      "iterations": 144,
+      "converged": true,
+      "seam_weight": 0.95,
+      "merit": 0.3823371911924933
+    }
+  ],
+  "tests": [
+    {
+      "seed": 22,
+      "width_mm": 0.34,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.68,
+        "aperture": 0.34,
+        "mount": {
+          "az": 154.14,
+          "el": 72.87,
+          "roll": 3.12
+        },
+        "offset": [
+          -1.3240423422482985,
+          -0.43866448277184267
+        ]
+      },
+      "nominal": {
+        "min_contrast": 4.5722481128884604,
+        "min_bright_cd": 61.38791191676015,
+        "min_bright_signal_retained": 0.5010092808369094,
+        "max_viewer_lux": 156.8191373451948
+      },
+      "expected": {
+        "min_contrast": 4.439065377869641,
+        "min_bright_cd": 60.009414996099586,
+        "min_bright_signal_retained": 0.48875461292002637,
+        "max_viewer_lux": 150.71879090643242
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.04848639765170892,
+        "mean_class_error": 0.03076028079226322,
+        "min_contrast": 7.285016315576681,
+        "mean_mae": 0.014337962949686877,
+        "meets": true
+      },
+      "min_hit": 0.9007429142092126,
+      "max_error": 0.11212520705809359
+    },
+    {
+      "seed": 22,
+      "width_mm": 0.38,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.68,
+        "aperture": 0.38,
+        "mount": {
+          "az": 154.14,
+          "el": 72.87,
+          "roll": 3.12
+        },
+        "offset": [
+          -1.3240423422482985,
+          -0.43866448277184267
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.281155144886395,
+        "min_bright_cd": 72.73503711302209,
+        "min_bright_signal_retained": 0.4947073186247627,
+        "max_viewer_lux": 191.59193198280434
+      },
+      "expected": {
+        "min_contrast": 5.066041012239027,
+        "min_bright_cd": 70.60177740746458,
+        "min_bright_signal_retained": 0.48104695503032374,
+        "max_viewer_lux": 181.8594861846935
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.06229267965028662,
+        "mean_class_error": 0.038366327037616624,
+        "min_contrast": 7.92602878396726,
+        "mean_mae": 0.018605049465680173,
+        "meets": true
+      },
+      "min_hit": 0.8717523325566358,
+      "max_error": 0.15160544739275983
+    },
+    {
+      "seed": 22,
+      "width_mm": 0.42,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.68,
+        "aperture": 0.42,
+        "mount": {
+          "az": 154.14,
+          "el": 72.87,
+          "roll": 3.12
+        },
+        "offset": [
+          -1.3240423422482985,
+          -0.43866448277184267
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.878220792299779,
+        "min_bright_cd": 84.27714987639526,
+        "min_bright_signal_retained": 0.48350099486462883,
+        "max_viewer_lux": 224.96335117669616
+      },
+      "expected": {
+        "min_contrast": 5.6187825304704,
+        "min_bright_cd": 81.6577168030207,
+        "min_bright_signal_retained": 0.4721219642079219,
+        "max_viewer_lux": 212.3958643254917
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.08227830217575072,
+        "mean_class_error": 0.04820494750898664,
+        "min_contrast": 8.3151112553486,
+        "mean_mae": 0.024104413097205256,
+        "meets": true
+      },
+      "min_hit": 0.8304658457482521,
+      "max_error": 0.20825092141914825
+    },
+    {
+      "seed": 22,
+      "width_mm": 0.46,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.68,
+        "aperture": 0.46,
+        "mount": {
+          "az": 154.14,
+          "el": 72.87,
+          "roll": 3.12
+        },
+        "offset": [
+          -1.3240423422482985,
+          -0.43866448277184267
+        ]
+      },
+      "nominal": {
+        "min_contrast": 6.288711319637994,
+        "min_bright_cd": 95.46853114236491,
+        "min_bright_signal_retained": 0.46715285227574327,
+        "max_viewer_lux": 254.20697127775347
+      },
+      "expected": {
+        "min_contrast": 6.024509346351078,
+        "min_bright_cd": 92.96834274622023,
+        "min_bright_signal_retained": 0.4596705298137076,
+        "max_viewer_lux": 241.329352400413
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.10437520346839202,
+        "mean_class_error": 0.060368222572329475,
+        "min_contrast": 8.613647268906035,
+        "mean_mae": 0.03079814990014534,
+        "meets": false
+      },
+      "min_hit": 0.7854399494546535,
+      "max_error": 0.27087352373159657
+    },
+    {
+      "seed": 21,
+      "width_mm": 0.34,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.34,
+        "mount": {
+          "az": 158.07,
+          "el": 71.79,
+          "roll": 7.4
+        },
+        "offset": [
+          -1.542744823496787,
+          -0.6223674770154437
+        ]
+      },
+      "nominal": {
+        "min_contrast": 4.582922123601148,
+        "min_bright_cd": 61.382069158704354,
+        "min_bright_signal_retained": 0.504846609798714,
+        "max_viewer_lux": 157.25316517429516
+      },
+      "expected": {
+        "min_contrast": 4.4849510319776895,
+        "min_bright_cd": 60.395377540419624,
+        "min_bright_signal_retained": 0.49638463272966143,
+        "max_viewer_lux": 152.79561145342305
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.04903895283196347,
+        "mean_class_error": 0.031513366580147736,
+        "min_contrast": 7.217249937133529,
+        "mean_mae": 0.015018732813824537,
+        "meets": true
+      },
+      "min_hit": 0.899901144376889,
+      "max_error": 0.11021946323910936
+    },
+    {
+      "seed": 21,
+      "width_mm": 0.38,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.38,
+        "mount": {
+          "az": 158.07,
+          "el": 71.79,
+          "roll": 7.4
+        },
+        "offset": [
+          -1.542744823496787,
+          -0.6223674770154437
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.267881470505131,
+        "min_bright_cd": 73.23176409054676,
+        "min_bright_signal_retained": 0.5012402461886067,
+        "max_viewer_lux": 192.71003360817107
+      },
+      "expected": {
+        "min_contrast": 5.1478442513235185,
+        "min_bright_cd": 71.58821840660585,
+        "min_bright_signal_retained": 0.48972700493320964,
+        "max_viewer_lux": 186.311899223892
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.0635799040808116,
+        "mean_class_error": 0.03829215284840472,
+        "min_contrast": 7.866804536445019,
+        "mean_mae": 0.0192776845484223,
+        "meets": true
+      },
+      "min_hit": 0.8633053348556956,
+      "max_error": 0.14313776736848705
+    },
+    {
+      "seed": 21,
+      "width_mm": 0.42,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.42,
+        "mount": {
+          "az": 158.07,
+          "el": 71.79,
+          "roll": 7.4
+        },
+        "offset": [
+          -1.542744823496787,
+          -0.6223674770154437
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.768455618769818,
+        "min_bright_cd": 85.72647121700645,
+        "min_bright_signal_retained": 0.4950560631349113,
+        "max_viewer_lux": 228.72619420422512
+      },
+      "expected": {
+        "min_contrast": 5.5418890213588226,
+        "min_bright_cd": 83.36178008067986,
+        "min_bright_signal_retained": 0.48252219519567824,
+        "max_viewer_lux": 218.95629492523074
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.08434217592491511,
+        "mean_class_error": 0.04776616422396677,
+        "min_contrast": 8.147393972143343,
+        "mean_mae": 0.02504432594568344,
+        "meets": true
+      },
+      "min_hit": 0.8174767990498212,
+      "max_error": 0.1866434572619884
+    },
+    {
+      "seed": 21,
+      "width_mm": 0.46,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.46,
+        "mount": {
+          "az": 158.07,
+          "el": 71.79,
+          "roll": 7.4
+        },
+        "offset": [
+          -1.542744823496787,
+          -0.6223674770154437
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.985072375520939,
+        "min_bright_cd": 98.06495670051322,
+        "min_bright_signal_retained": 0.4838675993468754,
+        "max_viewer_lux": 253.70552259520042
+      },
+      "expected": {
+        "min_contrast": 5.785592241518575,
+        "min_bright_cd": 95.30606000351118,
+        "min_bright_signal_retained": 0.47284227181391775,
+        "max_viewer_lux": 242.4526067343104
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.1044985414172862,
+        "mean_class_error": 0.05942933908750574,
+        "min_contrast": 8.1377604424328,
+        "mean_mae": 0.032013216775512374,
+        "meets": false
+      },
+      "min_hit": 0.7666520562918023,
+      "max_error": 0.23747014805393651
+    },
+    {
+      "seed": 17,
+      "width_mm": 0.34,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.34,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -1.5478413926024706,
+          -0.61633816012024
+        ]
+      },
+      "nominal": {
+        "min_contrast": 4.584226838830819,
+        "min_bright_cd": 61.394077369757134,
+        "min_bright_signal_retained": 0.5047846743592673,
+        "max_viewer_lux": 157.31173218437394
+      },
+      "expected": {
+        "min_contrast": 4.4861766255956645,
+        "min_bright_cd": 60.401484841630236,
+        "min_bright_signal_retained": 0.4964228889858758,
+        "max_viewer_lux": 152.84928869913267
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.048824265599552,
+        "mean_class_error": 0.031452107142309296,
+        "min_contrast": 7.2229944674839945,
+        "mean_mae": 0.014980417855958869,
+        "meets": true
+      },
+      "min_hit": 0.9002653444532476,
+      "max_error": 0.10996645303729524
+    },
+    {
+      "seed": 17,
+      "width_mm": 0.38,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.38,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -1.5478413926024706,
+          -0.61633816012024
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.2706080209595045,
+        "min_bright_cd": 73.23362759970374,
+        "min_bright_signal_retained": 0.5012720122611304,
+        "max_viewer_lux": 192.8310911011398
+      },
+      "expected": {
+        "min_contrast": 5.151658842998696,
+        "min_bright_cd": 71.57560785105305,
+        "min_bright_signal_retained": 0.48977799226065816,
+        "max_viewer_lux": 186.32075301869153
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.06328197018194293,
+        "mean_class_error": 0.03825660668381142,
+        "min_contrast": 7.875265120638941,
+        "mean_mae": 0.019234039028474044,
+        "meets": true
+      },
+      "min_hit": 0.8637529838386898,
+      "max_error": 0.14274842869097126
+    },
+    {
+      "seed": 17,
+      "width_mm": 0.42,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.42,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -1.5478413926024706,
+          -0.61633816012024
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.774698981469648,
+        "min_bright_cd": 85.73002866072918,
+        "min_bright_signal_retained": 0.49511675966800295,
+        "max_viewer_lux": 228.87201317962632
+      },
+      "expected": {
+        "min_contrast": 5.5467897494270275,
+        "min_bright_cd": 83.36258044427846,
+        "min_bright_signal_retained": 0.48261215159628085,
+        "max_viewer_lux": 219.19645932883284
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.08401724778036201,
+        "mean_class_error": 0.047618100560397135,
+        "min_contrast": 8.157062341990185,
+        "mean_mae": 0.024964874050923687,
+        "meets": true
+      },
+      "min_hit": 0.8179715842432717,
+      "max_error": 0.18619613748414499
+    },
+    {
+      "seed": 17,
+      "width_mm": 0.46,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.61,
+        "aperture": 0.46,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -1.5478413926024706,
+          -0.61633816012024
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.994251683245648,
+        "min_bright_cd": 98.04039961169526,
+        "min_bright_signal_retained": 0.48395957641488063,
+        "max_viewer_lux": 254.14597447399353
+      },
+      "expected": {
+        "min_contrast": 5.793636908348738,
+        "min_bright_cd": 95.29013060781479,
+        "min_bright_signal_retained": 0.4729171176877441,
+        "max_viewer_lux": 242.94582257756753
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.1041296884556594,
+        "mean_class_error": 0.05931035915106765,
+        "min_contrast": 8.153143325401372,
+        "mean_mae": 0.03195047251724668,
+        "meets": false
+      },
+      "min_hit": 0.7671772321539373,
+      "max_error": 0.2369770229033108
+    },
+    {
+      "seed": 20,
+      "width_mm": 0.34,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.57,
+        "aperture": 0.34,
+        "mount": {
+          "az": 160.43,
+          "el": 71.33,
+          "roll": 9.88
+        },
+        "offset": [
+          1.5239024087629165,
+          -0.6876740870671125
+        ]
+      },
+      "nominal": {
+        "min_contrast": 4.5712685537208175,
+        "min_bright_cd": 61.174043909743524,
+        "min_bright_signal_retained": 0.5060798927348423,
+        "max_viewer_lux": 156.68567152995325
+      },
+      "expected": {
+        "min_contrast": 4.473241966559382,
+        "min_bright_cd": 60.177992956363404,
+        "min_bright_signal_retained": 0.5006661762092658,
+        "max_viewer_lux": 152.22316558178417
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.055337054001224684,
+        "mean_class_error": 0.03396516037814983,
+        "min_contrast": 7.117211349424922,
+        "mean_mae": 0.015610489748212145,
+        "meets": true
+      },
+      "min_hit": 0.8907992802451361,
+      "max_error": 0.11688717221366185
+    },
+    {
+      "seed": 20,
+      "width_mm": 0.38,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.57,
+        "aperture": 0.38,
+        "mount": {
+          "az": 160.43,
+          "el": 71.33,
+          "roll": 9.88
+        },
+        "offset": [
+          1.5239024087629165,
+          -0.6876740870671125
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.253978317826605,
+        "min_bright_cd": 73.08153778089337,
+        "min_bright_signal_retained": 0.5031822110617329,
+        "max_viewer_lux": 193.06821918024627
+      },
+      "expected": {
+        "min_contrast": 5.0598235341637094,
+        "min_bright_cd": 71.535072767761,
+        "min_bright_signal_retained": 0.4935902690793542,
+        "max_viewer_lux": 186.06455240766823
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.07057096787716477,
+        "mean_class_error": 0.04031610575004328,
+        "min_contrast": 7.670527662002973,
+        "mean_mae": 0.01990297226791788,
+        "meets": true
+      },
+      "min_hit": 0.8534390807676255,
+      "max_error": 0.1572685009343221
+    },
+    {
+      "seed": 20,
+      "width_mm": 0.42,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.57,
+        "aperture": 0.42,
+        "mount": {
+          "az": 160.43,
+          "el": 71.33,
+          "roll": 9.88
+        },
+        "offset": [
+          1.5239024087629165,
+          -0.6876740870671125
+        ]
+      },
+      "nominal": {
+        "min_contrast": 5.782501220245456,
+        "min_bright_cd": 85.55368454777476,
+        "min_bright_signal_retained": 0.4986754792426844,
+        "max_viewer_lux": 225.21649617209323
+      },
+      "expected": {
+        "min_contrast": 5.569181841677823,
+        "min_bright_cd": 83.24443828512544,
+        "min_bright_signal_retained": 0.4872082369720198,
+        "max_viewer_lux": 215.46938650156136
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.08884595052496391,
+        "mean_class_error": 0.05096721822553071,
+        "min_contrast": 8.316642367390877,
+        "mean_mae": 0.02572684866358649,
+        "meets": true
+      },
+      "min_hit": 0.8105813809326079,
+      "max_error": 0.19915282742327722
+    },
+    {
+      "seed": 20,
+      "width_mm": 0.46,
+      "plate": {
+        "pitch": 3.2,
+        "cells": 32,
+        "gap": 8.57,
+        "aperture": 0.46,
+        "mount": {
+          "az": 160.43,
+          "el": 71.33,
+          "roll": 9.88
+        },
+        "offset": [
+          1.5239024087629165,
+          -0.6876740870671125
+        ]
+      },
+      "nominal": {
+        "min_contrast": 6.099096395062822,
+        "min_bright_cd": 98.00853488157452,
+        "min_bright_signal_retained": 0.4901526561056323,
+        "max_viewer_lux": 255.82124599806792
+      },
+      "expected": {
+        "min_contrast": 5.892200743963614,
+        "min_bright_cd": 95.19523903934693,
+        "min_bright_signal_retained": 0.4796722304922495,
+        "max_viewer_lux": 245.9724865605229
+      },
+      "unmixed_expected": {
+        "worst_class_error": 0.10528220007319455,
+        "mean_class_error": 0.06309384792213514,
+        "min_contrast": 8.44819008458783,
+        "mean_mae": 0.03279161852777723,
+        "meets": false
+      },
+      "min_hit": 0.7643183313592944,
+      "max_error": 0.2374358732794023
+    }
+  ]
+}

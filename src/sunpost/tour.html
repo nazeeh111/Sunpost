@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Sunpost · The westward tour</title>
+<style>
+/* %%OFL%% */
+@font-face{font-family:Inter;src:url(data:font/woff2;base64,%%FONT%%) format('woff2');font-weight:100 900;font-display:swap}
+:root{--white:#f5f4ef;--muted:#b2b6b6;--rule:#303638;--dark:#151819;--gold:#ffcb68;--gap:clamp(14px,2.2vw,36px)}
+*{box-sizing:border-box}body{background:#060808;margin:0;color:var(--white);font:14px/1.5 Inter,system-ui,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+main,header{width:min(100%,1360px);padding:0 clamp(16px,4vw,60px);margin:auto}
+header,.brand,.row,.tools,.mode,.readout,.controls,.timeline,.shelf,.below,footer{display:flex;align-items:center}
+header,.row,.readout,.shelf,.below,footer{justify-content:space-between;gap:14px}
+header{min-height:68px;border-bottom:1px solid var(--rule)}
+.brand{font-size:20px;letter-spacing:-.8px;font-weight:630;gap:10px}.brand svg{width:29px;height:29px}.brand span{font-weight:470;color:var(--muted);font-size:14px;letter-spacing:-.18px}
+button,input,select{font:inherit;color:inherit;font-variant-numeric:inherit}
+button,select,.mode{border:1px solid var(--rule);min-height:37px;border-radius:8px;background:#151819}
+button,select{cursor:pointer;font-weight:520;padding:8px 14px}
+button{display:inline-flex;gap:7px;justify-content:center;align-items:center}
+button svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.7;fill:none}
+button:hover,select:hover,.mode button:hover{background:#252a2c}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,canvas:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+h1,h2,p,figure{margin:0}h1{font-size:clamp(26px,2.8vw,40px);line-height:1.15;font-weight:560;letter-spacing:-.055em}
+h2{font-size:clamp(16px,1.3vw,21px);font-weight:540;letter-spacing:-.03em}p{color:var(--muted)}
+.intro{margin:26px 0 20px;align-items:flex-end;flex-wrap:wrap}.intro p{margin-top:7px}
+.tools,.controls,.timeline{gap:10px;flex-wrap:wrap}.tools{gap:6px}.tools button{font-size:13px}.controls{justify-content:flex-end}
+.mode{gap:2px;padding:3px}.mode button{border:0;background:none;font-size:13px;padding:6px 12px;min-height:30px;color:var(--muted);border-radius:5px}
+.mode [aria-pressed=true]{background:#34393a;color:white}
+select{min-height:40px;font-size:13px}
+canvas{display:block;max-width:100%;height:auto}
+#map{cursor:crosshair;width:100%;aspect-ratio:4/1;touch-action:pan-y;background:#0d1214;border-radius:8px}
+.readout{margin:12px 0 21px;font-size:13px;flex-wrap:wrap}
+#slide{flex:1;min-width:92px}.pos{display:flex;gap:5px;align-items:center}
+.pos input{width:86px;color:var(--white);border:1px solid var(--rule);background:var(--dark);padding:7px 5px;text-align:right;border-radius:6px}
+#shift{color:var(--muted);min-width:134px;text-align:right}
+input[type=range]{margin:0;accent-color:var(--gold);cursor:pointer;height:30px;min-width:0}
+.films{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap);border-top:1px solid var(--rule);padding-top:16px}
+figure{min-width:0}
+figure canvas{background:#0e1010;width:100%;aspect-ratio:8/5;image-rendering:pixelated;border-radius:5px;box-shadow:0 0 0 1px var(--rule)}
+figure .shelf{margin-bottom:10px;flex-wrap:wrap;gap:4px 10px}
+.shelf h2{display:flex;align-items:center;gap:9px}.shelf h2 span{font-size:12px;font-weight:620;letter-spacing:.02em}.shelf output,figcaption{font-size:12px;color:var(--muted)}
+#id0{color:#8eddd5}#id1{color:#ffce77}#id2{color:#ff9992}
+figcaption{margin-top:8px;min-height:19px}
+.timeline{margin-top:19px;border-top:1px solid var(--rule);padding:16px 0 12px;gap:18px}
+#play{background:var(--white);color:#161818;min-width:98px}
+#phase{flex:1;min-width:110px}
+#clock{font-size:17px;font-weight:550;letter-spacing:-.03em}
+#minute{min-width:88px;color:var(--muted);font-size:13px}
+.below{align-items:baseline;flex-wrap:wrap;gap:10px 24px;padding-bottom:20px}
+#msg{color:var(--gold);font-size:14px;max-width:860px}
+details{color:var(--muted);font-size:13px;max-width:660px}summary{cursor:pointer;color:var(--white)}
+details p{margin-top:12px}details strong{color:var(--white);font-weight:550}
+footer{font-size:12px;color:var(--muted);flex-wrap:wrap;border-top:1px solid var(--rule);padding:15px 0 32px;gap:8px}
+@media(max-width:860px){.intro{align-items:flex-start}.controls{justify-content:flex-start}.films{gap:13px}.readout{gap:8px}#map{aspect-ratio:3/1}.brand span{display:none}.timeline{gap:8px 14px}.shelf h2{font-size:16px}.shelf output{font-size:11px}}
+@media(max-width:620px){header{min-height:62px}.tools span{display:none}.tools button{padding:8px 10px}.intro{margin-top:21px}.mode button{padding:6px 8px;font-size:12px}.controls{gap:6px}#map{aspect-ratio:2.25/1}.readout label{font-size:12px}.readout .pos input{width:78px}#shift{width:100%;text-align:left;font-size:12px}.timeline #clock{width:100%}.timeline{margin-top:16px}.readout{margin-bottom:10px}.films{display:flex;flex-direction:column;gap:14px;padding-top:12px}.shelf{flex-direction:column;align-items:flex-start;justify-content:center}figure{display:grid;grid-template-columns:43% 1fr;grid-template-rows:auto auto;align-items:end;gap:1px 14px}figure canvas{grid-row:1/3;grid-column:1}figure .shelf,figcaption{grid-column:2}figure .shelf{margin:0}figcaption{align-self:start;margin-top:4px;font-size:11px} #play{min-width:75px}.timeline #minute{min-width:68px} #clock{font-size:15px}}
+</style>
+</head><body>
+<header>
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="6" r="3" fill="#ffca65"/><path d="m3 9 13 6 13-6M3 15l13 6 13-6M3 21l13 6 13-6" stroke="currentColor" stroke-width="2" fill="none"/></svg>Sunpost<span>Geographic simulator</span></div>
+<div class="tools"><button type="button" id="reset" title="Restore the three original coordinates, date and clock">
+<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8a7 7 0 1 1 1.2 6M4 2v6h6"/></svg>Reset</button>
+<button type="button" id="save" title="Download 21 simulated times and solar angles"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 13v4h14v-4M10 2v10m-5-5 5 5 5-5"/></svg>Save<span> schedule</span></button></div>
+</header>
+<main>
+<div class="row intro">
+<div><h1>The westward tour</h1>
+<p>Move three identical prints east or west. Match the Sun’s angle to replay the show.</p></div>
+<div class="controls">
+<div class="mode" role="group" aria-label="Clock rule">
+<button id="follow" aria-pressed="true">Solar time</button><button id="fixed" aria-pressed="false">Original UTC</button>
+</div>
+<select id="day" aria-label="Apparent solar days from 21 June 2027">
+<option value="0">21 Jun 2027</option><option value="-30">−30 days</option><option value="-7">−7 days</option>
+<option value="-1">−1 day</option><option value="1">+1 day</option><option value="7">+7 days</option><option value="30">+30 days</option><option value="182">+182 days</option></select>
+</div>
+</div>
+<canvas id="map" width="2240" height="560" role="slider" tabindex="0" aria-label="Eastward shift of all three copies in degrees" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0">Map of the three latitude bands. Use the longitude control below.</canvas>
+<div class="readout">
+<label for="delta">Shift east</label><div class="pos"><input id="delta" type="number" min="-180" max="180" step="any" value="0" aria-label="Rotation east, degrees">°</div>
+<input id="slide" type="range" min="-180" max="180" step=".1" value="0" aria-label="Rotate all longitudes east in degrees">
+<output id="shift">Original sites</output>
+</div>
+<div class="films">
+<figure><div class="shelf"><h2><span id="id0">A</span>Whale</h2><output id="geo0"></output></div><canvas id="film0" width="576" height="360" aria-label="Computed whale screen"></canvas><figcaption id="info0"></figcaption></figure>
+<figure><div class="shelf"><h2><span id="id1">B</span>Sailboat</h2><output id="geo1"></output></div><canvas id="film1" width="576" height="360" aria-label="Computed sailboat screen"></canvas><figcaption id="info1"></figcaption></figure>
+<figure><div class="shelf"><h2><span id="id2">C</span>Bird</h2><output id="geo2"></output></div><canvas id="film2" width="576" height="360" aria-label="Computed bird screen"></canvas><figcaption id="info2"></figcaption></figure>
+</div>
+<div class="timeline">
+<button id="play">Play</button>
+<input id="phase" type="range" min="0" max="72" step=".25" value="36" aria-label="Minutes after the first frame">
+<output id="minute">36 of 72 min</output><time id="clock"></time>
+</div>
+<div class="below"><p id="msg" role="status"></p><details>
+<summary>What the map means</summary>
+<p>Each dot is a <strong>stationary</strong> copy oriented the same way relative to true north and level. Every copy uses the same printed pattern. The three lines mark 64.1466°, 38.7223° and 14.7167° north. They are exaggerated for visibility. Points may lie at sea. The shaded area shows geometric night.</p>
+<p>The original sites are Reykjavík, Lisbon and Dakar. All longitudes shift together, with east positive. Drag the nearest line to choose a new longitude. Use one clock shift for the whole film. Solar time matches the apparent hour angle at the middle of the movie. Original UTC keeps the original clock and advances whole 24-hour days.</p>
+<p>This is a wave calculation on the synchronized rear film. Every exposure is computed from its actual tiles. The fixed white point is <strong id="scale"></strong>. The illumination presets stay fixed wherever a reading is modeled. Unmodeled angles are blank. Dates far from the solstice are experiments without a playback guarantee.</p>
+</details></div>
+<footer><span>SIMULATION ONLY　/　Synchronized plate　·　48 × 30　·　No tracking</span><span>Land outlines from Natural Earth　/　Offline</span></footer>
+</main>
+<script id="edition" type="application/json">%%DATA%%</script>
+<script>
+'use strict';
+const BOOK=JSON.parse(document.getElementById('edition').textContent),D=BOOK.model;
+%%ENGINE%%
+%%TOUR%%
+</script>
+</body>
+</html>

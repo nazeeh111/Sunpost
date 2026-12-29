@@ -1,0 +1,451 @@
+{
+  "geometry_cutoff": 2,
+  "segments": 4,
+  "lux": {
+    "direct": 80000,
+    "front": 8000,
+    "viewer": 15,
+    "overcast": 18000,
+    "room": 10
+  },
+  "trials": [
+    {
+      "candidate": 1,
+      "orientation": "atlantic",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 13.75,
+        "aperture": 0.32,
+        "mount": {
+          "az": 174.9570750378289,
+          "el": 74.46435937503102,
+          "roll": 65
+        },
+        "offset": [
+          1.6976104773291194,
+          -1.487647973392491
+        ]
+      },
+      "limit": 0.095,
+      "bridge": null,
+      "core_size": 555,
+      "adjacent_min": 0.20858839010029093,
+      "stable_min": 0.2108418197442431,
+      "nominal_ratio": 5.463284167408138,
+      "expected_ratio": 4.277044981013559,
+      "sky_ratio": 2.1196325574233437
+    },
+    {
+      "candidate": 1,
+      "orientation": "atlantic",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 13.75,
+        "aperture": 0.32,
+        "mount": {
+          "az": 174.9570750378289,
+          "el": 74.46435937503102,
+          "roll": 65
+        },
+        "offset": [
+          1.6976104773291194,
+          -1.487647973392491
+        ]
+      },
+      "limit": 0.095,
+      "bridge": 0.12,
+      "core_size": 716,
+      "adjacent_min": 0.880833083635931,
+      "stable_min": 0.8824009293144435,
+      "nominal_ratio": 5.915955607832256,
+      "expected_ratio": 4.714192217950969,
+      "sky_ratio": 1.6024190030412957
+    },
+    {
+      "candidate": 1,
+      "orientation": "atlantic",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 13.75,
+        "aperture": 0.32,
+        "mount": {
+          "az": 174.9570750378289,
+          "el": 74.46435937503102,
+          "roll": 65
+        },
+        "offset": [
+          1.6976104773291194,
+          -1.487647973392491
+        ]
+      },
+      "limit": 0.084,
+      "bridge": 0.099,
+      "core_size": 752,
+      "adjacent_min": 0.9034193051478718,
+      "stable_min": 0.9051492198583841,
+      "nominal_ratio": 6.261443411325073,
+      "expected_ratio": 5.1537542598432795,
+      "sky_ratio": 1.510880311885005
+    },
+    {
+      "candidate": 2,
+      "orientation": "gallery",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 11.834,
+        "aperture": 0.31,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -2.129193384443396,
+          -0.8480076407506294
+        ]
+      },
+      "limit": 0.095,
+      "bridge": null,
+      "core_size": 499,
+      "adjacent_min": 0.36022815427942434,
+      "stable_min": 0.3607874115139567,
+      "nominal_ratio": 5.273122394860468,
+      "expected_ratio": 4.176095233162386,
+      "sky_ratio": 2.45830944220864
+    },
+    {
+      "candidate": 2,
+      "orientation": "gallery",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 11.834,
+        "aperture": 0.31,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -2.129193384443396,
+          -0.8480076407506294
+        ]
+      },
+      "limit": 0.095,
+      "bridge": 0.12,
+      "core_size": 609,
+      "adjacent_min": 0.8816759257306783,
+      "stable_min": 0.8836589512993431,
+      "nominal_ratio": 5.67238543086534,
+      "expected_ratio": 4.675559644988366,
+      "sky_ratio": 2.011475666078377
+    },
+    {
+      "candidate": 2,
+      "orientation": "gallery",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 11.834,
+        "aperture": 0.31,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -2.129193384443396,
+          -0.8480076407506294
+        ]
+      },
+      "limit": 0.084,
+      "bridge": 0.099,
+      "core_size": 635,
+      "adjacent_min": 0.905010220115602,
+      "stable_min": 0.9060654149448812,
+      "nominal_ratio": 5.927183354292098,
+      "expected_ratio": 4.979146917175106,
+      "sky_ratio": 1.9228675309373733
+    },
+    {
+      "candidate": 3,
+      "orientation": "atlantic",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 13.75,
+        "aperture": 0.28,
+        "mount": {
+          "az": 174.9570750378289,
+          "el": 74.46435937503102,
+          "roll": 65
+        },
+        "offset": [
+          1.6976104773291194,
+          -1.487647973392491
+        ]
+      },
+      "limit": 0.095,
+      "bridge": null,
+      "core_size": 501,
+      "adjacent_min": 0.1509471193783432,
+      "stable_min": 0.15135736561770016,
+      "nominal_ratio": 5.007629060338104,
+      "expected_ratio": 4.013247524824794,
+      "sky_ratio": 2.2474463710556902
+    },
+    {
+      "candidate": 3,
+      "orientation": "atlantic",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 13.75,
+        "aperture": 0.28,
+        "mount": {
+          "az": 174.9570750378289,
+          "el": 74.46435937503102,
+          "roll": 65
+        },
+        "offset": [
+          1.6976104773291194,
+          -1.487647973392491
+        ]
+      },
+      "limit": 0.095,
+      "bridge": 0.12,
+      "core_size": 669,
+      "adjacent_min": 0.8811141328185716,
+      "stable_min": 0.8833609915315779,
+      "nominal_ratio": 5.508882834011632,
+      "expected_ratio": 4.606532287084302,
+      "sky_ratio": 1.6901512465224728
+    },
+    {
+      "candidate": 3,
+      "orientation": "atlantic",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 13.75,
+        "aperture": 0.28,
+        "mount": {
+          "az": 174.9570750378289,
+          "el": 74.46435937503102,
+          "roll": 65
+        },
+        "offset": [
+          1.6976104773291194,
+          -1.487647973392491
+        ]
+      },
+      "limit": 0.084,
+      "bridge": 0.099,
+      "core_size": 700,
+      "adjacent_min": 0.9020065544656294,
+      "stable_min": 0.9035942168000071,
+      "nominal_ratio": 5.678622293274366,
+      "expected_ratio": 4.817268035749197,
+      "sky_ratio": 1.6087573089211322
+    },
+    {
+      "candidate": 4,
+      "orientation": "gallery",
+      "plate": {
+        "pitch": 4.9,
+        "cells": 52,
+        "gap": 13.185,
+        "aperture": 0.34,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -2.369952237103784,
+          -0.9436607016475449
+        ]
+      },
+      "limit": 0.095,
+      "bridge": null,
+      "core_size": 549,
+      "adjacent_min": 0.28396352567046745,
+      "stable_min": 0.28568518464707615,
+      "nominal_ratio": 5.167677542980752,
+      "expected_ratio": 4.097425496433609,
+      "sky_ratio": 2.5969625286722713
+    },
+    {
+      "candidate": 4,
+      "orientation": "gallery",
+      "plate": {
+        "pitch": 4.9,
+        "cells": 52,
+        "gap": 13.185,
+        "aperture": 0.34,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -2.369952237103784,
+          -0.9436607016475449
+        ]
+      },
+      "limit": 0.095,
+      "bridge": 0.12,
+      "core_size": 687,
+      "adjacent_min": 0.8825643641000747,
+      "stable_min": 0.8844879505805439,
+      "nominal_ratio": 5.590645138978468,
+      "expected_ratio": 4.5061439641126455,
+      "sky_ratio": 2.088208081305547
+    },
+    {
+      "candidate": 4,
+      "orientation": "gallery",
+      "plate": {
+        "pitch": 4.9,
+        "cells": 52,
+        "gap": 13.185,
+        "aperture": 0.34,
+        "mount": {
+          "az": 158.19,
+          "el": 71.82,
+          "roll": 7.51
+        },
+        "offset": [
+          -2.369952237103784,
+          -0.9436607016475449
+        ]
+      },
+      "limit": 0.084,
+      "bridge": 0.099,
+      "core_size": 710,
+      "adjacent_min": 0.9092276143928447,
+      "stable_min": 0.9111753592718826,
+      "nominal_ratio": 5.707089778248427,
+      "expected_ratio": 4.7788222987543865,
+      "sky_ratio": 2.0178726976303865
+    },
+    {
+      "candidate": 5,
+      "orientation": "bright",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 15.95,
+        "aperture": 0.34,
+        "mount": {
+          "az": 162,
+          "el": 73.5,
+          "roll": 26.5
+        },
+        "offset": [
+          0.605823810263117,
+          -0.6933068062923615
+        ]
+      },
+      "limit": 0.095,
+      "bridge": null,
+      "core_size": 641,
+      "adjacent_min": 0.16450094086888184,
+      "stable_min": 0.16556468218476308,
+      "nominal_ratio": 5.842439778201362,
+      "expected_ratio": 4.500261830774551,
+      "sky_ratio": 1.7771844460001418
+    },
+    {
+      "candidate": 5,
+      "orientation": "bright",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 15.95,
+        "aperture": 0.34,
+        "mount": {
+          "az": 162,
+          "el": 73.5,
+          "roll": 26.5
+        },
+        "offset": [
+          0.605823810263117,
+          -0.6933068062923615
+        ]
+      },
+      "limit": 0.095,
+      "bridge": 0.12,
+      "core_size": 883,
+      "adjacent_min": 0.8804486132482285,
+      "stable_min": 0.8835530083180071,
+      "nominal_ratio": 6.612338808409289,
+      "expected_ratio": 5.145707047861692,
+      "sky_ratio": 1.1927494135778698
+    },
+    {
+      "candidate": 5,
+      "orientation": "bright",
+      "plate": {
+        "pitch": 4.4,
+        "cells": 48,
+        "gap": 15.95,
+        "aperture": 0.34,
+        "mount": {
+          "az": 162,
+          "el": 73.5,
+          "roll": 26.5
+        },
+        "offset": [
+          0.605823810263117,
+          -0.6933068062923615
+        ]
+      },
+      "limit": 0.084,
+      "bridge": 0.099,
+      "core_size": 927,
+      "adjacent_min": 0.9018035017947997,
+      "stable_min": 0.9038187774227803,
+      "nominal_ratio": 7.080714247945131,
+      "expected_ratio": 5.745558997490507,
+      "sky_ratio": 1.114277138365466
+    }
+  ],
+  "selected": {
+    "candidate": 4,
+    "orientation": "gallery",
+    "plate": {
+      "pitch": 4.9,
+      "cells": 52,
+      "gap": 13.185,
+      "aperture": 0.34,
+      "mount": {
+        "az": 158.19,
+        "el": 71.82,
+        "roll": 7.51
+      },
+      "offset": [
+        -2.369952237103784,
+        -0.9436607016475449
+      ]
+    },
+    "limit": 0.084,
+    "bridge": 0.099,
+    "core_size": 710,
+    "adjacent_min": 0.9092276143928447,
+    "stable_min": 0.9111753592718826,
+    "nominal_ratio": 5.707089778248427,
+    "expected_ratio": 4.7788222987543865,
+    "sky_ratio": 2.0178726976303865
+  },
+  "final_layout": {
+    "segments": 8,
+    "limit": 0.084,
+    "bridge": 0.092,
+    "geometry_cutoff": 4
+  }
+}

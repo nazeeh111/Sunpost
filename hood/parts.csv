@@ -1,0 +1,7 @@
+panel,part,width_mm,height_mm,thickness_mm
+A,Top,530,301.0,3.0
+B,Bottom,530,301.0,3.0
+C,Left,530,290,3.0
+D,Right,530,290,3.0
+E,Screen collar,301.0,296.0,3.0
+F,Inspection cap,301.0,296.0,3.0

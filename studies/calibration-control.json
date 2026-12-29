@@ -1,0 +1,45 @@
+{
+  "source": "Synthetic calibration exercise only. No physical data.",
+  "clean": {
+    "units": "cd/m²",
+    "observations_sha256": "2717d4f56c1b979af01696094c9cf01e7064b9f0283e0738178016ba7f563ee2",
+    "clear": 0.88,
+    "optical_density": 3.2,
+    "samples": 1152,
+    "reference_min": 381.9331729248713,
+    "min_direct": 0.0,
+    "max_direct": 0.9987765255252876,
+    "outside_unit_interval": 0,
+    "model_mae": 2.1873565417297013e-17,
+    "peak_deviation": 2.220446049250313e-16,
+    "summary": {
+      "worst_class_error": 0.003861212569676422,
+      "mean_class_error": 0.0035603880516815456,
+      "min_contrast": 14.208220180963364,
+      "mean_mae": 0.0011862254687147033,
+      "meets": true
+    },
+    "wrong_pixels": 0
+  },
+  "cycled": {
+    "units": "cd/m²",
+    "observations_sha256": "f636a64c6821bc776753378b84b351bcb0ac60120fe00ce04cc1ab5cb99e3eae",
+    "clear": 0.88,
+    "optical_density": 3.2,
+    "samples": 1152,
+    "reference_min": 381.9331729248713,
+    "min_direct": 0.0,
+    "max_direct": 0.9987765255252877,
+    "outside_unit_interval": 0,
+    "model_mae": 0.2956597220516316,
+    "peak_deviation": 0.9971279432334899,
+    "summary": {
+      "worst_class_error": 0.8622939336965028,
+      "mean_class_error": 0.5894731489655277,
+      "min_contrast": 0.68688506490927,
+      "mean_mae": 0.2967201259982007,
+      "meets": false
+    },
+    "wrong_pixels": 342
+  }
+}

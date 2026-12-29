@@ -1,0 +1,179 @@
+{
+  "side": 320,
+  "rays_per_wavelength": 36,
+  "events": [
+    {
+      "event": 1,
+      "tv": 0.011740781954466137,
+      "max_response_change": 0.011067006965819947,
+      "energy_fraction": 0.987377442705754
+    },
+    {
+      "event": 2,
+      "tv": 0.011653706827404367,
+      "max_response_change": 0.010322030112098625,
+      "energy_fraction": 0.987377442705754
+    },
+    {
+      "event": 3,
+      "tv": 0.011426555465838706,
+      "max_response_change": 0.01074494236345271,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 4,
+      "tv": 0.011432055364225863,
+      "max_response_change": 0.011155342109933884,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 5,
+      "tv": 0.011478426953376603,
+      "max_response_change": 0.010829672982319787,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 6,
+      "tv": 0.011335094981994146,
+      "max_response_change": 0.010826463478275136,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 7,
+      "tv": 0.011571904855479292,
+      "max_response_change": 0.010745699982553735,
+      "energy_fraction": 0.987377442705754
+    },
+    {
+      "event": 8,
+      "tv": 0.01044044282043257,
+      "max_response_change": 0.010236641606075875,
+      "energy_fraction": 0.987377442705754
+    },
+    {
+      "event": 9,
+      "tv": 0.010490234578452407,
+      "max_response_change": 0.010042419595185667,
+      "energy_fraction": 0.9873774427057537
+    },
+    {
+      "event": 10,
+      "tv": 0.010317970295872437,
+      "max_response_change": 0.010181194635829584,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 11,
+      "tv": 0.010699675125432295,
+      "max_response_change": 0.010209400364991943,
+      "energy_fraction": 0.9873774427057542
+    },
+    {
+      "event": 12,
+      "tv": 0.010609368834073435,
+      "max_response_change": 0.010399245174148511,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 13,
+      "tv": 0.0106000415667591,
+      "max_response_change": 0.010217041723104003,
+      "energy_fraction": 0.9873774427057534
+    },
+    {
+      "event": 14,
+      "tv": 0.010833150033553899,
+      "max_response_change": 0.010574148733599723,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 15,
+      "tv": 0.011211670673874453,
+      "max_response_change": 0.010684599584880012,
+      "energy_fraction": 0.987377442705754
+    },
+    {
+      "event": 16,
+      "tv": 0.011211135375623063,
+      "max_response_change": 0.010603338668016805,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 17,
+      "tv": 0.0111818818420147,
+      "max_response_change": 0.010835677129519243,
+      "energy_fraction": 0.9873774427057539
+    },
+    {
+      "event": 18,
+      "tv": 0.011238587380027113,
+      "max_response_change": 0.010904964711021125,
+      "energy_fraction": 0.9873774427057542
+    },
+    {
+      "event": 19,
+      "tv": 0.011380342747829427,
+      "max_response_change": 0.011092811126881853,
+      "energy_fraction": 0.9873774427057537
+    },
+    {
+      "event": 20,
+      "tv": 0.011318226061984096,
+      "max_response_change": 0.011007040938336623,
+      "energy_fraction": 0.9873774427057537
+    },
+    {
+      "event": 21,
+      "tv": 0.011504583858446469,
+      "max_response_change": 0.011190868094273018,
+      "energy_fraction": 0.9873774427057539
+    }
+  ],
+  "summary": {
+    "worst_class_error": 0.013453368787018194,
+    "mean_class_error": 0.009314554621132922,
+    "min_contrast": 6.90478623175489,
+    "mean_mae": 0.003479885830996509,
+    "meets": true,
+    "wrong_pixels": 0
+  },
+  "refined_event": 21,
+  "refinement": [
+    {
+      "side": 320,
+      "order": 3,
+      "rays": 36,
+      "energy_fraction": 0.9873774427057539,
+      "tv_vs_previous": null,
+      "tv_vs_compiler": 0.011504583858446469,
+      "max_response_change": 0.01119086809427302
+    },
+    {
+      "side": 320,
+      "order": 4,
+      "rays": 64,
+      "energy_fraction": 0.987377442705754,
+      "tv_vs_previous": 0.0003596721700013347,
+      "tv_vs_compiler": 0.011442393264829813,
+      "max_response_change": 0.011177287450712683
+    },
+    {
+      "side": 640,
+      "order": 4,
+      "rays": 64,
+      "energy_fraction": 0.9936777638100062,
+      "tv_vs_previous": 0.005576752416745711,
+      "tv_vs_compiler": 0.0061473919788276234,
+      "max_response_change": 0.00609920444830986
+    },
+    {
+      "side": 640,
+      "order": 5,
+      "rays": 100,
+      "energy_fraction": 0.9936777638100059,
+      "tv_vs_previous": 8.338435386431697e-05,
+      "tv_vs_compiler": 0.0061436478333762095,
+      "max_response_change": 0.0061004075179839565
+    }
+  ]
+}

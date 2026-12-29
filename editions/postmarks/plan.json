@@ -1,0 +1,676 @@
+{
+  "format": "sunpost/1",
+  "version": "0.1.0",
+  "job": {
+    "title": "Twenty-seven postmarks",
+    "size": [
+      48,
+      30
+    ],
+    "events": [
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:25:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 157.6298463838976,
+          "el": 47.937892946282126,
+          "radius": 0.26230754610705675,
+          "geometric_el": 47.92291354560694,
+          "distance_au": 1.016223147050472
+        },
+        "track": 0,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:34:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 160.676120002735,
+          "el": 48.286843431164044,
+          "radius": 0.26230743815147556,
+          "geometric_el": 48.27204601413016,
+          "distance_au": 1.0162235652885565
+        },
+        "track": 0,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:43:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 163.75365139324353,
+          "el": 48.5863516379122,
+          "radius": 0.2623073302428959,
+          "geometric_el": 48.57170887110681,
+          "distance_au": 1.0162239833448932
+        },
+        "track": 0,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:52:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 166.85823520342245,
+          "el": 48.835078634312055,
+          "radius": 0.2623072223813189,
+          "geometric_el": 48.82056323093725,
+          "distance_au": 1.016224401219477
+        },
+        "track": 0,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:01:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 169.98523689279256,
+          "el": 49.0318849797925,
+          "radius": 0.26230711456674544,
+          "geometric_el": 49.01746967881151,
+          "distance_au": 1.0162248189123044
+        },
+        "track": 0,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:10:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 173.12965294195362,
+          "el": 49.17585084246523,
+          "radius": 0.26230700679917673,
+          "geometric_el": 49.161508394826164,
+          "distance_au": 1.0162252364233704
+        },
+        "track": 0,
+        "frame": 5
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:19:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 176.28618476089744,
+          "el": 49.26629289796436,
+          "radius": 0.2623068990786137,
+          "geometric_el": 49.2519960586487,
+          "distance_au": 1.0162256537526706
+        },
+        "track": 0,
+        "frame": 6
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:28:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 179.44932407058337,
+          "el": 49.30277726950361,
+          "radius": 0.2623067914050573,
+          "geometric_el": 49.28849879396962,
+          "distance_au": 1.016226070900201
+        },
+        "track": 0,
+        "frame": 7
+      },
+      {
+        "site": {
+          "name": "Reykjavík",
+          "lat": 64.1466,
+          "lon": -21.9426,
+          "zone": "Atlantic/Reykjavik",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:37:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 182.6134467091712,
+          "el": 49.28512791630934,
+          "radius": 0.2623066837785087,
+          "geometric_el": 49.27084055975735,
+          "distance_au": 1.0162264878659566
+        },
+        "track": 0,
+        "frame": 8
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:25:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 168.5102835354481,
+          "el": 74.45771538434118,
+          "radius": 0.26230754610705675,
+          "geometric_el": 74.45310862979704,
+          "distance_au": 1.016223147050472
+        },
+        "track": 1,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:34:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 176.22409099853846,
+          "el": 74.69114694542736,
+          "radius": 0.26230743815147556,
+          "geometric_el": 74.68661324736314,
+          "distance_au": 1.0162235652885565
+        },
+        "track": 1,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:43:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 184.04439403385965,
+          "el": 74.68703171242844,
+          "radius": 0.2623073302428959,
+          "geometric_el": 74.68249672782896,
+          "distance_au": 1.0162239833448932
+        },
+        "track": 1,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:52:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 191.75073529052543,
+          "el": 74.44555995602427,
+          "radius": 0.2623072223813189,
+          "geometric_el": 74.44094939277421,
+          "distance_au": 1.016224401219477
+        },
+        "track": 1,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:01:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 199.14269157469838,
+          "el": 73.97755792508103,
+          "radius": 0.26230711456674544,
+          "geometric_el": 73.97280037959051,
+          "distance_au": 1.0162248189123044
+        },
+        "track": 1,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:10:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 206.0705009249132,
+          "el": 73.30224956174548,
+          "radius": 0.26230700679917673,
+          "geometric_el": 73.29727871851708,
+          "distance_au": 1.0162252364233704
+        },
+        "track": 1,
+        "frame": 5
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:19:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 212.44736890782045,
+          "el": 72.44380812222109,
+          "radius": 0.2623068990786137,
+          "geometric_el": 72.43856397213601,
+          "distance_au": 1.0162256537526706
+        },
+        "track": 1,
+        "frame": 6
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:28:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 218.24424645531226,
+          "el": 71.4279480388036,
+          "radius": 0.2623067914050573,
+          "geometric_el": 71.42237713073266,
+          "distance_au": 1.016226070900201
+        },
+        "track": 1,
+        "frame": 7
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:37:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 223.47491211581124,
+          "el": 70.27938002914442,
+          "radius": 0.2623066837785087,
+          "geometric_el": 70.27343500361918,
+          "distance_au": 1.0162264878659566
+        },
+        "track": 1,
+        "frame": 8
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:25:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 49.858182321945165,
+          "el": 75.96051965676398,
+          "radius": 0.26230754610705675,
+          "geometric_el": 75.95638049640516,
+          "distance_au": 1.016223147050472
+        },
+        "track": 2,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:34:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 44.12071071037085,
+          "el": 77.55363791932375,
+          "radius": 0.26230743815147556,
+          "geometric_el": 77.54998791068229,
+          "distance_au": 1.0162235652885565
+        },
+        "track": 2,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:43:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 36.715393724812735,
+          "el": 78.9675202413897,
+          "radius": 0.2623073302428959,
+          "geometric_el": 78.96429940381176,
+          "distance_au": 1.0162239833448932
+        },
+        "track": 2,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:52:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 27.274216090375845,
+          "el": 80.12458890378706,
+          "radius": 0.2623072223813189,
+          "geometric_el": 80.12171625138845,
+          "distance_au": 1.016224401219477
+        },
+        "track": 2,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:01:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 15.69285072220809,
+          "el": 80.92583523017605,
+          "radius": 0.26230711456674544,
+          "geometric_el": 80.92320226706416,
+          "distance_au": 1.0162248189123044
+        },
+        "track": 2,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:10:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 2.5148840637470142,
+          "el": 81.27255114919123,
+          "radius": 0.26230700679917673,
+          "geometric_el": 81.27002157409515,
+          "distance_au": 1.0162252364233704
+        },
+        "track": 2,
+        "frame": 5
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:19:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 349.04920148615616,
+          "el": 81.1113281786247,
+          "radius": 0.2623068990786137,
+          "geometric_el": 81.10875055195658,
+          "distance_au": 1.0162256537526706
+        },
+        "track": 2,
+        "frame": 6
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:28:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 336.76941405850204,
+          "el": 80.46793032295128,
+          "radius": 0.2623067914050573,
+          "geometric_el": 80.46516051429188,
+          "distance_au": 1.016226070900201
+        },
+        "track": 2,
+        "frame": 7
+      },
+      {
+        "site": {
+          "name": "Dakar",
+          "lat": 14.7167,
+          "lon": -17.4677,
+          "zone": "Africa/Dakar",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T13:37:00+00:00",
+        "label": "Local postmark",
+        "sun": {
+          "az": 326.5231168910202,
+          "el": 79.43013999041048,
+          "radius": 0.2623066837785087,
+          "geometric_el": 79.42705867146232,
+          "distance_au": 1.0162264878659566
+        },
+        "track": 2,
+        "frame": 8
+      }
+    ],
+    "light": {
+      "direct_lux": 80000,
+      "diffuse_lux": 12000,
+      "viewer_lux": 130,
+      "clear": 0.88,
+      "optical_density": 4.0,
+      "transmit": 0.48,
+      "reflect": 0.3
+    },
+    "tol": {
+      "aim_deg": 0.1,
+      "register_mm": 0.035,
+      "gap_mm": 0.06,
+      "aperture_mm": 0.012,
+      "roll_deg": 0.055,
+      "edge_mm": 0.008,
+      "scale_ppm": 120.0,
+      "twist_deg": 0.015
+    },
+    "search": {
+      "pitches": [
+        3.2
+      ],
+      "gaps": [
+        10.0
+      ],
+      "apertures": [
+        0.32
+      ],
+      "cells": 32,
+      "rolls": [
+        65
+      ],
+      "normals": [
+        [
+          174.9570750378289,
+          74.46435937503102
+        ]
+      ],
+      "min_feature_mm": 0.065,
+      "min_elevation_deg": 10.0,
+      "max_incidence_deg": 36.0,
+      "error": 0.1,
+      "contrast": 4.0,
+      "hold_seconds": 0,
+      "shortlist": 1,
+      "max_plate_mm": [
+        188.0,
+        250.0
+      ]
+    },
+    "inputs": {
+      "postmarks.json": "984e1a2d2edc1c9075de1702c3c6e210b040594ebb13001fe5337e2dcf6e4501",
+      "frames/rkv-1.png": "26207252a0ca8c2bc8a0a0e2cd326a5b4567ccabb3c23c2455f0cecc1d3a0a2b",
+      "frames/rkv-2.png": "2d1d115fb7480e9334bae473e5be06eea0eda9a874147ae60436b129dc083956",
+      "frames/rkv-3.png": "d63deeed3a67462cf0196eb0818045eff567e6e4a534346a1681a83ef2d4c84e",
+      "frames/rkv-4.png": "8ba50adff571c6f3b3ba05f61bba8d0289477f9a6283b49ddc5302de3fd6ec00",
+      "frames/rkv-5.png": "1aedc95bda6a2f7e10f77082e9c37ab80c34fe8496722a401614eecce2fdea5f",
+      "frames/rkv-6.png": "68bcaecacd203ed4b4d16f9d98e646692a037cfde22e1145006681abbcffe746",
+      "frames/rkv-7.png": "e5aee28cc2f7803d98b7d16188d7679b5de1323e577671079a2b38e7ac1a87a2",
+      "frames/rkv-8.png": "352080bf7d145121c74627f544fe193d8ba328efe1ca6e9819f5b219847e5c48",
+      "frames/rkv-9.png": "ac008348c95edf514bba8d009baca66cc74d5332c91a786d6467c049a38cdc36",
+      "frames/lis-1.png": "c1d0e942f064ec585850fc47f223bfd4c96d91e2840bcf259e6a845f7f49e95e",
+      "frames/lis-2.png": "4e9fc9bbb38386f550259d0c58f2c6153f972835ba1a06d316ce85c2c849ae57",
+      "frames/lis-3.png": "b32427b99db9b191249f816b1d299591b840879d999f9d13e51afd3c0d12a553",
+      "frames/lis-4.png": "b9d40a097a93c61328da6760f77b75ccb3de33f57c1ba2f8c1f5472d5c695b98",
+      "frames/lis-5.png": "80d1f67fed5fab19152087b3b709812361004bfea2f12b1769ad7ef47c8d1b70",
+      "frames/lis-6.png": "c8e54420416efe998457745a118e8b0ea5ccfd404cd243433a2b025f8d2653e9",
+      "frames/lis-7.png": "af946d98f0eb1f5712c65e342728c4f0ca8b37847382d48d5948db73ed49e43e",
+      "frames/lis-8.png": "99527e213b18558ae00af9cf07546aeeaf3507e67d3336606463240601176fca",
+      "frames/lis-9.png": "74c6a0b058f471f8a633e3edba8bb4e737955e0c1b9464e1e01f24be813f55dc",
+      "frames/dkr-1.png": "c99f16cafa8c75babee6e1c850ea1648a753ee7116664c250aa03c5f4bebbbc3",
+      "frames/dkr-2.png": "32a9443a12ee97daa600bcfc800f6caa9321ec9139dc859b98a216157bc8ceaa",
+      "frames/dkr-3.png": "27eb70f651e370e0a322f3bfb9fb3ab3980edaf7a76172a88ce21f0486f9726f",
+      "frames/dkr-4.png": "e757dd5688300ff89964be8dec47f2b9ef48f0360e16338dae00a6cec47f01c0",
+      "frames/dkr-5.png": "727ea2151d7be39365b614ab347ace79ed9edc26eaa32478b94e6aec70398fee",
+      "frames/dkr-6.png": "1dc18260fc9e2285369bee17acc6bdbea311d6903b9152f74e1510e1b4133686",
+      "frames/dkr-7.png": "66835e4d82302c7cc243500586974bb33dd89b68c6ec5fff928ca0c2975dcbdf",
+      "frames/dkr-8.png": "14a690ee2b028e5cdc1ead5044a39781c9937d6064b46d944875d3272b4ed7ba",
+      "frames/dkr-9.png": "14744e1088aefbe003f0b7e2b23e3e5b4269b462b161cf0b9c9ff53e23811035"
+    }
+  },
+  "plate": {
+    "pitch": 3.2,
+    "cells": 32,
+    "gap": 10.0,
+    "aperture": 0.32,
+    "mount": {
+      "az": 174.9570750378289,
+      "el": 74.46435937503102,
+      "roll": 65
+    },
+    "offset": [
+      1.234625801693905,
+      -1.0819257988309028
+    ]
+  }
+}

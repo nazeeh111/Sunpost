@@ -1,0 +1,76 @@
+{
+  "unchanged": {
+    "plan.json": "4abd081142c9a5480f67c653394b0b38d95b9428333b8398a27d5c54762e6488",
+    "fabrication/front.svg": "08bce680060738be643efc992bff08d70c8683b6d17e22399e99d4dcd220b168",
+    "fabrication/spacer.stl": "2a71f94f44cfb936f03d8caccbea63301a59181bd9f9df231214be3342c0656f",
+    "fabrication/spacer.dxf": "c926811dc39228fa1431bd5abf5dcfc473b81550cd6280604a13a5b52c03f398",
+    "fabrication/base.svg": "5a5c1e06c69d17dedfeae9e4553f387e5043246a52f6c508ded728f90af9829b",
+    "fabrication/seats.csv": "fd275ea5fc117975523bd0ff01f42767e4ff7ce0275cb6bac84e5ab8d9a83d95"
+  },
+  "rear_before": "f284b805b890b2ad6655419077bc4805ac21b1b10f4781f01e96780084ae95b6",
+  "rear_after": "a1d7b768175b3ac221176e0d6c302593acbdfed0454b398fbaa028df86cab919",
+  "changed_labels": 180,
+  "changed_physical_tiles": 149376,
+  "unchanged_image_schedule": true,
+  "unchanged_pixel_areas": true,
+  "verified": {
+    "files": 14,
+    "printed_tiles": 3893760,
+    "geometry": true,
+    "recomputed": true,
+    "nominal": {
+      "worst_class_error": 0.03664994204811925,
+      "mean_class_error": 0.03156905964545499,
+      "min_contrast": 8.370409774066097,
+      "mean_mae": 0.029736936462679206,
+      "meets": true
+    },
+    "expected": {
+      "worst_class_error": 0.06031531045553315,
+      "mean_class_error": 0.05162566640577017,
+      "min_contrast": 6.8517915556468365,
+      "mean_mae": 0.04852646185608316,
+      "meets": true
+    },
+    "rattle": {
+      "optimization": "duplex",
+      "printed_tiles": 3893760,
+      "unique_tiles": 1717040,
+      "area_tests": 635,
+      "direct_tests": 42,
+      "quantum": 1073741824,
+      "budget": 107374182,
+      "sky_tests": 1,
+      "cd_scale": 1048576,
+      "sky_low": 7794021,
+      "sky_required": 7273494,
+      "program_sha256": "e0be36bfecc17a72155ebdfb4e177968b3216a65df2061d19edb6ec15be0ac8c",
+      "expected_sha256": "53af84c4174426bf930fb13614c81e3a2f84e7d1d621e26a53b434ce136f3fef",
+      "output_sha256": "53af84c4174426bf930fb13614c81e3a2f84e7d1d621e26a53b434ce136f3fef",
+      "verified_records": 1717718
+    }
+  },
+  "print": {
+    "spacer": {
+      "triangles": 32,
+      "volume_mm3": 38608.977478742665,
+      "expected_mm3": 38608.97625
+    },
+    "width_mm": 272.6,
+    "height_mm": 184.4,
+    "pupil_centres": 1944,
+    "max_front_pdf_error_mm": 3.367386976549369e-05,
+    "rear_tiles": 3893760,
+    "max_rear_pdf_error_mm": 3.495876066850201e-05
+  },
+  "engine": {
+    "exposures": 21,
+    "max_luminance_delta_cd_m2": 3.872457909892546e-13,
+    "zoom_delta_cd_m2": 2.0605739337042905e-13,
+    "insert_delta_cd_m2": null,
+    "sky_delta_cd_m2": 1.7763568394002505e-15,
+    "max_tile_probability_delta": 1.1060596882828122e-14,
+    "max_luminance_change_at_report_cutoff_cd_m2": 0.0051208534299460595
+  },
+  "embedded_files": 9
+}

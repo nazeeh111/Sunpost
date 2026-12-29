@@ -1,0 +1,70 @@
+{
+  "title": "Air and water",
+  "size": [
+    16,
+    12
+  ],
+  "tracks": [
+    {
+      "site": {
+        "name": "Amman",
+        "lat": 31.95,
+        "lon": 35.93,
+        "zone": "Asia/Amman"
+      },
+      "label": "Lift",
+      "start": "2027-03-20T12:15:00",
+      "minutes": 24,
+      "frames": [
+        "frames/balloon-1.png",
+        "frames/balloon-2.png",
+        "frames/balloon-3.png"
+      ]
+    },
+    {
+      "site": {
+        "name": "Blacksburg",
+        "lat": 37.23,
+        "lon": -80.41,
+        "zone": "America/New_York"
+      },
+      "label": "Current",
+      "start": "2027-03-20T13:05:00",
+      "minutes": 24,
+      "frames": [
+        "frames/fish-1.png",
+        "frames/fish-2.png",
+        "frames/fish-3.png"
+      ]
+    }
+  ],
+  "search": {
+    "pitches": [
+      4
+    ],
+    "cells": 20,
+    "apertures": [
+      0.8
+    ],
+    "min_feature_mm": 0.2,
+    "gaps": [
+      15
+    ],
+    "hold_seconds": 360,
+    "shortlist": 1,
+    "rolls": [
+      45
+    ]
+  },
+  "tolerance": {
+    "register_mm": 0.09,
+    "aim_deg": 0.22,
+    "aperture_mm": 0.025,
+    "gap_mm": 0.1,
+    "edge_mm": 0.02
+  },
+  "lighting": {
+    "optical_density": 3.2,
+    "viewer_lux": 200
+  }
+}

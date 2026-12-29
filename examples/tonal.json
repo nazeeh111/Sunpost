@@ -1,0 +1,45 @@
+{
+  "title": "A waxing crescent",
+  "size": [
+    12,
+    8
+  ],
+  "mode": "gray",
+  "tracks": [
+    {
+      "site": {
+        "name": "Lisbon",
+        "lat": 38.7223,
+        "lon": -9.1393,
+        "zone": "Europe/Lisbon"
+      },
+      "start": "2027-08-01T12:25Z",
+      "minutes": 25,
+      "frames": [
+        "frames/crescent-1.png",
+        "frames/crescent-2.png",
+        "frames/crescent-3.png"
+      ]
+    }
+  ],
+  "search": {
+    "cells": 16,
+    "gaps": [
+      12,
+      16
+    ],
+    "apertures": [
+      0.3,
+      0.4
+    ],
+    "pitches": [
+      2.4
+    ],
+    "rolls": [
+      0,
+      30,
+      60
+    ],
+    "shortlist": 4
+  }
+}

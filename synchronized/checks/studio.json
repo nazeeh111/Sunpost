@@ -1,0 +1,68 @@
+{
+  "original": {
+    "files": 34,
+    "archive_sha256": "46d4a224f955b901da50bcd4c3abf0f65e9fe4ddc2d40145959ee303f9f9ff8e",
+    "pixels_per_frame": 1440,
+    "changed_source_bits": 0,
+    "rear_sha256": "a1d7b768175b3ac221176e0d6c302593acbdfed0454b398fbaa028df86cab919",
+    "changed_tiles": 0,
+    "readings": {
+      "exposures": 39,
+      "centers": 21,
+      "max_center_cd": 1.7763568394002505e-13,
+      "max_midpoint_cd": 1.2079226507921703e-13,
+      "max_overcast_cd": 1.9539925233402755e-14
+    },
+    "decisions": {
+      "optimization": "duplex",
+      "printed_tiles": 3893760,
+      "unique_tiles": 1717040,
+      "area_tests": 635,
+      "direct_tests": 42,
+      "quantum": 1073741824,
+      "budget": 107374182,
+      "sky_tests": 1,
+      "cd_scale": 1048576,
+      "sky_low": 7794021,
+      "sky_required": 7273494,
+      "program_sha256": "e0be36bfecc17a72155ebdfb4e177968b3216a65df2061d19edb6ec15be0ac8c",
+      "expected_sha256": "53af84c4174426bf930fb13614c81e3a2f84e7d1d621e26a53b434ce136f3fef",
+      "output_sha256": "53af84c4174426bf930fb13614c81e3a2f84e7d1d621e26a53b434ce136f3fef",
+      "verified_records": 1717718
+    }
+  },
+  "edited": {
+    "files": 34,
+    "archive_sha256": "f057af3da3fcefbb85d980b98e6adeae1972f6a97dd858c17db7d0b6096728da",
+    "pixels_per_frame": 1440,
+    "changed_source_bits": 7455,
+    "rear_sha256": "9be1278aa962041501cfd69001e3055964b6509fd2868e75adbb8c579f4e7adb",
+    "changed_tiles": 917650,
+    "readings": {
+      "exposures": 39,
+      "centers": 21,
+      "max_center_cd": 1.9184653865522705e-13,
+      "max_midpoint_cd": 1.2079226507921703e-13,
+      "max_overcast_cd": 1.9539925233402755e-14
+    },
+    "decisions": {
+      "optimization": "duplex",
+      "printed_tiles": 3893760,
+      "unique_tiles": 2879760,
+      "area_tests": 1065,
+      "direct_tests": 42,
+      "quantum": 1073741824,
+      "budget": 107374182,
+      "sky_tests": 1,
+      "cd_scale": 1048576,
+      "sky_low": 7794021,
+      "sky_required": 7273494,
+      "program_sha256": "0cf75c7430fd3e0660974ed96a386acec68aa357df368c97d0cd6b44ef891781",
+      "expected_sha256": "156e201a2fd6a22687ebd18dd55984ef35e98b10ca59266245e27f302dc6cddf",
+      "output_sha256": "156e201a2fd6a22687ebd18dd55984ef35e98b10ca59266245e27f302dc6cddf",
+      "verified_records": 2880868
+    }
+  },
+  "press_sha256": "2568ef280dc2bb12b5558dd0dec8c10ea18986ed33f444ede8efae31c0ae593a",
+  "page_sha256": "7793ac8706ee083eef23648b4a7a3fd36100a520fb45b38a99fe447c7c13e8f5"
+}

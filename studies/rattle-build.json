@@ -1,0 +1,81 @@
+{
+  "sources": {
+    ".bazelversion": "ea5c03ac72d50565d704d4bb619237f8cdbd0f1f72f91c49762e66521e9a6126",
+    "BUILD.bazel": "7066d93c17e98801e6ed0c5203cf05a0f2835472c9782952ab16b6ebb2642298",
+    "LICENSE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+    "MODULE.bazel": "e27db74e4cd4227a8656c84f71737ebe75c1f04d695e4326c4ecfe4d03de283c",
+    "NOTICE": "31872cc8caef100e8b5717d5cb220b81138e3ddbd117e3772d95e1fef6e3f168",
+    "proofs/Channels.antt": "6b074116733157a043be696bf8bc18809851a888468133f5dad7619c1c9075d8",
+    "proofs/Invariants.antt": "46553dd6cc0900c36bfa47b77effa2bffa572003c2e7d9620c724725e6e8e9ce",
+    "proofs/Lib.antt": "dbd1d2eb12890e714082add5ed71a0d5946024f577beb17887818b6f00419da2",
+    "specs/Lib.antt": "80ea46acf2c6670560cd93e26bf5b8da30cebf320a10cf502b72fe3f7711e258",
+    "src/main.rt": "9eae5970a329d2a2ecfd4321bab2b45e8da99e4d06abec6fc96110cde8c001c5"
+  },
+  "upstream": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "compiler": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0",
+  "runner": "42746d6870b3b451645d332172eb65c22d81d7971235c1ab3743f8688988c934",
+  "cached_library": "5e7eba556b6e8ea40790132df99c77328b25a58ea0beb02f2bbf1f9613d0f785",
+  "phases": [
+    {
+      "phase": "interface",
+      "name": "core",
+      "seconds": 259.02,
+      "sha256": "92d491b809f5edd1659909b0862469c425d34cd38e239e80346180b1e60fb72f",
+      "rtc": "8b9f12f552273e20905a72d6a8b59c8858a3cc97ea36010cb239e3426e61c99b"
+    },
+    {
+      "phase": "interface",
+      "name": "os",
+      "seconds": 33.37,
+      "sha256": "50ae54aba8a810ade5125b4b85cd0ac09496671e5d79880443ea09d1f66bd8df",
+      "rtc": "48528621ce0fe19663e1d2379e31639e97efab88dba97fad05de31278471b8e4"
+    },
+    {
+      "phase": "interface",
+      "name": "access",
+      "seconds": 21.1,
+      "sha256": "1584ca1c6de7de1bccef0cd4bfd41cda4051c36f8ea0ebb06565c4a0717cd6fb",
+      "rtc": "e717e390cd0a7f8154358cb2f3c501a21571704f02afa72df44abc6da01d98e9"
+    },
+    {
+      "phase": "interface",
+      "name": "global",
+      "seconds": 23.83,
+      "sha256": "a5251724ccdd1a58098d25a646e088dbe7c414be1c87106e2b4edc10ae83404c",
+      "rtc": "5f824c2d07739a399fa5a409a017c6e24b3fc16812e364af089ec9a7881f1f78"
+    },
+    {
+      "phase": "interface",
+      "name": "heap",
+      "seconds": 29.74,
+      "sha256": "b76e0a3f2737b2da54e5cb2a00e4273663532aa46b627bc363b20930ab7e688e",
+      "rtc": "7801466adcf7b558f4c21450c34e41c27876154b3596bc0b9ac3119686980f3d"
+    },
+    {
+      "phase": "interface",
+      "name": "alloc",
+      "seconds": 50.94,
+      "sha256": "122208a6946567c6c336074bb0f53074a051e9141d88cbbf887ab2505fb882be",
+      "rtc": "2dccdb17b9ee1486699635279892ec766c5774299ac57fecde4f99564cdc5b10"
+    },
+    {
+      "phase": "interface",
+      "name": "std",
+      "seconds": 179.02,
+      "sha256": "dfafd1846edf5a681edb5b5b4666ed3dd6dc5cb6e3bacf9b1bbd2df2f352d246",
+      "rtc": "b32af7b24f00ef4987db7a6d8aa2415c0a4fc381fe9b5d0acfd1fb76144354ee"
+    },
+    {
+      "phase": "theorem",
+      "name": "sunpost",
+      "seconds": 830.47,
+      "sha256": "6f10fab21810d2e4ae5b7d22a853e6b627d61010bc37b0e6f8a8ff3e97ff3adf"
+    },
+    {
+      "phase": "verdict",
+      "name": "sunpost",
+      "seconds": 856.47,
+      "sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259"
+    }
+  ]
+}

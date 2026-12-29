@@ -1,0 +1,240 @@
+{
+  "format": "sunpost/1",
+  "version": "0.1.0",
+  "job": {
+    "title": "Winter and summer",
+    "size": [
+      24,
+      20
+    ],
+    "events": [
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-12-21T12:20:00+00:00",
+        "label": "Snowfall",
+        "sun": {
+          "az": 176.23846934137183,
+          "el": 27.778219764583422,
+          "radius": 0.2709564099851956,
+          "geometric_el": 27.746882181776517,
+          "distance_au": 0.9837855469614628
+        },
+        "track": 0,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-12-21T12:38:00+00:00",
+        "label": "Snowfall",
+        "sun": {
+          "az": 180.90309320928563,
+          "el": 27.865617091861193,
+          "radius": 0.2709566494961602,
+          "geometric_el": 27.83439339333029,
+          "distance_au": 0.983784677348461
+        },
+        "track": 0,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-12-21T12:56:00+00:00",
+        "label": "Snowfall",
+        "sun": {
+          "az": 185.56102838226343,
+          "el": 27.66787426191668,
+          "radius": 0.2709568887943908,
+          "geometric_el": 27.63639197246116,
+          "distance_au": 0.9837838085093863
+        },
+        "track": 0,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:20:00+00:00",
+        "label": "Flowering",
+        "sun": {
+          "az": 164.34688623666565,
+          "el": 74.22886217103583,
+          "radius": 0.26230760610268866,
+          "geometric_el": 74.22418363419855,
+          "distance_au": 1.0162229146174488
+        },
+        "track": 1,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:38:00+00:00",
+        "label": "Flowering",
+        "sun": {
+          "az": 179.69974375242754,
+          "el": 74.71889163181633,
+          "radius": 0.262307390186304,
+          "geometric_el": 74.71436660620445,
+          "distance_au": 1.0162237511138112
+        },
+        "track": 1,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Lisbon",
+          "lat": 38.7223,
+          "lon": -9.1393,
+          "zone": "Europe/Lisbon",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-06-21T12:56:00+00:00",
+        "label": "Flowering",
+        "sun": {
+          "az": 195.08517207615964,
+          "el": 74.26454087900517,
+          "radius": 0.26230717445792767,
+          "geometric_el": 74.25987354363404,
+          "distance_au": 1.0162245868831732
+        },
+        "track": 1,
+        "frame": 2
+      }
+    ],
+    "light": {
+      "direct_lux": 80000,
+      "diffuse_lux": 12000,
+      "viewer_lux": 130,
+      "clear": 0.88,
+      "optical_density": 4.0,
+      "transmit": 0.48,
+      "reflect": 0.3
+    },
+    "tol": {
+      "aim_deg": 0.1,
+      "register_mm": 0.035,
+      "gap_mm": 0.06,
+      "aperture_mm": 0.012,
+      "roll_deg": 0.055,
+      "edge_mm": 0.008,
+      "scale_ppm": 120.0,
+      "twist_deg": 0.015
+    },
+    "search": {
+      "pitches": [
+        2.4,
+        2.8,
+        3.2,
+        3.6
+      ],
+      "gaps": [
+        8.0,
+        10.0,
+        12.0,
+        14.0,
+        16.0,
+        18.0,
+        20.0,
+        22.0
+      ],
+      "apertures": [
+        0.18,
+        0.25,
+        0.32,
+        0.4,
+        0.5
+      ],
+      "cells": 32,
+      "rolls": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50,
+        55,
+        60,
+        65,
+        70,
+        75,
+        80,
+        85
+      ],
+      "normals": [],
+      "min_feature_mm": 0.065,
+      "min_elevation_deg": 10.0,
+      "max_incidence_deg": 36.0,
+      "error": 0.12,
+      "contrast": 3.0,
+      "hold_seconds": 45.0,
+      "shortlist": 20,
+      "max_plate_mm": [
+        188.0,
+        250.0
+      ]
+    },
+    "inputs": {
+      "calendar.json": "bedd6c6829a64cfe3796512f02285211e47f713bf40f26b66dc56f7dc6ea1543",
+      "frames/snowfall-1.png": "80689f6affc6e0c4e78084ce0197f71ed33384555aa3c72f451ea2c384bd3dc2",
+      "frames/snowfall-2.png": "7a68b9744c61cfa2124be4f000658735aa5b29906db1bc818cc7a0dc9d2625c4",
+      "frames/snowfall-3.png": "2ab1bde38f23eddc2e3136534fdc62117dfd8a66e3ced8b04fe3d36c3bad33f2",
+      "frames/flowering-1.png": "3053a4d90701df76dd8c72e48ad8480fffb612bef2d42b83ed3abd809c425a84",
+      "frames/flowering-2.png": "aee882e4edf8e2e25457d7097514ab5b691a66122a17423407a1e3cec59e3e0f",
+      "frames/flowering-3.png": "bea12971653880a71d2c792af810b25d96fba04e1fa368dfb228c65ae7c88904"
+    }
+  },
+  "plate": {
+    "pitch": 2.4,
+    "cells": 32,
+    "gap": 10.0,
+    "aperture": 0.5,
+    "mount": {
+      "az": 180.62674285770947,
+      "el": 51.29342735202254,
+      "roll": 15
+    },
+    "offset": [
+      -1.1999262178821521,
+      1.1999702298450121
+    ]
+  }
+}

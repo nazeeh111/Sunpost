@@ -1,0 +1,67 @@
+-- Independent overcast and direct bits. Each entry is one OTHER bit and
+-- its two nonnegative group masses as seen from one observation. Grouping
+-- rows by source bit is external to the theorem.
+from Prim.Native.Nat use ℕ, zero, ◌+◌, ◌≤◌
+from native.Bool use leb
+from std.Bool use Bool, cond, false, true
+from std.Path use refl, ◌≡◌
+from std.List use List, [], ◌∷◌
+
+pub data Group : Type 0 where
+  useBit : ℕ → ℕ → Bool → Group
+
+abbrev pub lit : List Group → ℕ
+lit [] = 0
+lit (useBit a b v ∷ xs) = cond v a b + lit xs
+
+abbrev pub flipped : List Group → ℕ
+flipped [] = 0
+flipped (useBit a b v ∷ xs) = cond v b a + flipped xs
+
+abbrev pub total : List Group → ℕ
+total [] = 0
+total (useBit a b v ∷ xs) = a + b + total xs
+
+abbrev pub lower : List Group → ℕ
+lower [] = 0
+lower (useBit a b v ∷ xs) = cond (leb a b) a b + lower xs
+
+abbrev pub worst : List Group → List Group
+worst [] = []
+worst (useBit a b v ∷ xs) = useBit a b (leb a b) ∷ worst xs
+
+pub minimum : (xs : List Group) → lower xs ≤ lit xs
+minimum [] = omega
+minimum (useBit a b true ∷ xs) = grind (minimum xs)
+minimum (useBit a b false ∷ xs) = grind (minimum xs)
+
+pub attained : (xs : List Group) → lit (worst xs) ≡ lower xs
+attained [] = refl
+attained (useBit a b v ∷ xs) = omega (attained xs)
+
+pub complement : (xs : List Group) → lit xs + flipped xs ≡ total xs
+complement [] = refl
+complement (useBit a b true ∷ xs) = omega (complement xs)
+complement (useBit a b false ∷ xs) = omega (complement xs)
+
+-- a is the selected bit's direct mass. b is its complementary mass.
+-- Given the hit certificate, the on error and the off signal are bounded.
+pub both-errors : (a b e : ℕ) (xs : List Group) →
+  a + b + total xs ≤ a + lower xs + e →
+  (a + b + total xs ≤ a + lit xs + e) × (b + flipped xs ≤ e)
+both-errors a b e xs hit = (omega (minimum xs, hit), omega (minimum xs, complement xs, hit))
+
+-- On a phase-uniform sky equal counts on the two sides mean exactly
+-- invariant flux as the movie changes, at any fixed sky contribution s.
+abbrev pub equalSizes : List Group → Type 0
+equalSizes [] = zero ≡ zero
+equalSizes (useBit a b v ∷ xs) = (a ≡ b) × equalSizes xs
+
+abbrev pub plain : List Group → ℕ
+plain [] = 0
+plain (useBit a b v ∷ xs) = a + plain xs
+
+pub constant-area : (s : ℕ) (xs : List Group) → equalSizes xs → s + lit xs ≡ s + plain xs
+constant-area s [] h = refl
+constant-area s (useBit a b true ∷ xs) h = omega (constant-area s xs h.1)
+constant-area s (useBit a b false ∷ xs) h = omega (h.0, constant-area s xs h.1)

@@ -1,0 +1,207 @@
+{
+  "unit": 10000000,
+  "phase_denominator": 120,
+  "recipe": {
+    "values": [
+      0,
+      49,
+      278,
+      701,
+      948,
+      1000
+    ],
+    "scale": 1000,
+    "error": 998837,
+    "trials": [
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 100,
+        "error": 2345760
+      },
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 2345760
+      },
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 2345760
+      },
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 2345760
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 100,
+        "error": 2290918
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 2290918
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 2288481
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 2288241
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1133450
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1100975
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1097975
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1097750
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1094353
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1064353
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1061005
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1060788
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1282626
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1253966
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1253626
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1253576
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1198306
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1168306
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1165626
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1165491
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1097701
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1067701
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1064784
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1064701
+      },
+      {
+        "segments": 5,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1012810
+      },
+      {
+        "segments": 5,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 998837
+      }
+    ]
+  },
+  "rattle": {
+    "records": 13312,
+    "program_sha256": "bdd4ec652abb57b324c1c38a8e5651bbc046fcc2c0ff466c11322824b76e6973",
+    "expected_sha256": "4d64fb56dd1f913ac309d197d812cdf05a3c61ea4f1a8a21467aa597f83868cf",
+    "checker_sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259",
+    "received_sha256": "4d64fb56dd1f913ac309d197d812cdf05a3c61ea4f1a8a21467aa597f83868cf"
+  },
+  "source_sha256": "40f04ad8a724be9a162339b78e0eeca05b8709db4060cc6461d510788385eec3",
+  "refined_sha256": {}
+}

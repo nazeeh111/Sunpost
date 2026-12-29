@@ -1,0 +1,41 @@
+{
+  "title": "Winter and summer",
+  "size": [
+    24,
+    20
+  ],
+  "tracks": [
+    {
+      "site": {
+        "name": "Lisbon",
+        "lat": 38.7223,
+        "lon": -9.1393,
+        "zone": "Europe/Lisbon"
+      },
+      "label": "Snowfall",
+      "start": "2027-12-21T12:20:00Z",
+      "minutes": 18,
+      "frames": [
+        "frames/snowfall-1.png",
+        "frames/snowfall-2.png",
+        "frames/snowfall-3.png"
+      ]
+    },
+    {
+      "site": {
+        "name": "Lisbon",
+        "lat": 38.7223,
+        "lon": -9.1393,
+        "zone": "Europe/Lisbon"
+      },
+      "label": "Flowering",
+      "start": "2027-06-21T12:20:00Z",
+      "minutes": 18,
+      "frames": [
+        "frames/flowering-1.png",
+        "frames/flowering-2.png",
+        "frames/flowering-3.png"
+      ]
+    }
+  ]
+}

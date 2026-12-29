@@ -1,0 +1,62 @@
+{
+  "method": "coherent scalar angular spectrum, periodic square lattice",
+  "cases": [
+    {
+      "frame": 0,
+      "slope": [
+        -0.33149304584208034,
+        -0.4028929260600102
+      ],
+      "radius_deg": 0.26230754610705675,
+      "cutoff_tv": 0.0002042407128423484,
+      "projected_square_tv": 7.264698581411729e-05,
+      "geometric_vs_wave_tv": 0.08221230552637453,
+      "coherent_array_tv": 0.007756174251254303,
+      "wave_refinement_tv": 0.006155663639575313,
+      "coherent_energy_fraction": 0.9920994110540559,
+      "max_pattern_error": 0.007555136106594463,
+      "fine_refinement_tv": 0.00265962892372817,
+      "fine_array_tv": 0.005163122808643535,
+      "fine_energy_fraction": 0.9947048665038332,
+      "fine_max_pattern_error": 0.004961831441093194
+    },
+    {
+      "frame": 8,
+      "slope": [
+        -0.003012534861044302,
+        0.018243013109034156
+      ],
+      "radius_deg": 0.2623074021767265,
+      "cutoff_tv": 0.0002292092166801268,
+      "projected_square_tv": 7.84724512947591e-05,
+      "geometric_vs_wave_tv": 0.08099792113397769,
+      "coherent_array_tv": 0.0072726040038866005,
+      "wave_refinement_tv": 0.004766943293379045,
+      "coherent_energy_fraction": 0.9920994110540559,
+      "max_pattern_error": 0.007237639455435851,
+      "fine_refinement_tv": 0.0025528728991799335,
+      "fine_array_tv": 0.00481343767260216,
+      "fine_energy_fraction": 0.9947048665038326,
+      "fine_max_pattern_error": 0.0047689907833029
+    },
+    {
+      "frame": 20,
+      "slope": [
+        0.37897934940431366,
+        0.2833359425349641
+      ],
+      "radius_deg": 0.2623066837785087,
+      "cutoff_tv": 0.0001688478229373,
+      "projected_square_tv": 9.013122814557298e-05,
+      "geometric_vs_wave_tv": 0.05334377197714739,
+      "coherent_array_tv": 0.007729537603639133,
+      "wave_refinement_tv": 0.006046391296540477,
+      "coherent_energy_fraction": 0.9920994110540556,
+      "max_pattern_error": 0.007700950716398999,
+      "fine_refinement_tv": 0.0026684096425435445,
+      "fine_array_tv": 0.005127603828945603,
+      "fine_energy_fraction": 0.9947048665038328,
+      "fine_max_pattern_error": 0.005091704285369756
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "sources": {
+    "proofs/Channels.antt": "6b074116733157a043be696bf8bc18809851a888468133f5dad7619c1c9075d8",
+    "proofs/Invariants.antt": "46553dd6cc0900c36bfa47b77effa2bffa572003c2e7d9620c724725e6e8e9ce",
+    "proofs/Lib.antt": "dbd1d2eb12890e714082add5ed71a0d5946024f577beb17887818b6f00419da2",
+    "specs/Lib.antt": "80ea46acf2c6670560cd93e26bf5b8da30cebf320a10cf502b72fe3f7711e258",
+    "src/main.rt": "9eae5970a329d2a2ecfd4321bab2b45e8da99e4d06abec6fc96110cde8c001c5"
+  },
+  "compiler": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0",
+  "upstream": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "checked_library": "5e7eba556b6e8ea40790132df99c77328b25a58ea0beb02f2bbf1f9613d0f785",
+  "steps": [
+    {
+      "action": "interface",
+      "crate": "core",
+      "seconds": 115.44,
+      "output": "92d491b809f5edd1659909b0862469c425d34cd38e239e80346180b1e60fb72f"
+    },
+    {
+      "action": "interface",
+      "crate": "os",
+      "seconds": 25.59,
+      "output": "50ae54aba8a810ade5125b4b85cd0ac09496671e5d79880443ea09d1f66bd8df"
+    },
+    {
+      "action": "interface",
+      "crate": "access",
+      "seconds": 14.84,
+      "output": "1584ca1c6de7de1bccef0cd4bfd41cda4051c36f8ea0ebb06565c4a0717cd6fb"
+    },
+    {
+      "action": "interface",
+      "crate": "global",
+      "seconds": 15.58,
+      "output": "a5251724ccdd1a58098d25a646e088dbe7c414be1c87106e2b4edc10ae83404c"
+    },
+    {
+      "action": "interface",
+      "crate": "heap",
+      "seconds": 23.85,
+      "output": "b76e0a3f2737b2da54e5cb2a00e4273663532aa46b627bc363b20930ab7e688e"
+    },
+    {
+      "action": "interface",
+      "crate": "alloc",
+      "seconds": 29.04,
+      "output": "122208a6946567c6c336074bb0f53074a051e9141d88cbbf887ab2505fb882be"
+    },
+    {
+      "action": "interface",
+      "crate": "std",
+      "seconds": 95.89,
+      "output": "dfafd1846edf5a681edb5b5b4666ed3dd6dc5cb6e3bacf9b1bbd2df2f352d246"
+    },
+    {
+      "action": "theorem",
+      "crate": "sunpost",
+      "seconds": 447.52,
+      "output": "6f10fab21810d2e4ae5b7d22a853e6b627d61010bc37b0e6f8a8ff3e97ff3adf"
+    },
+    {
+      "action": "verdict",
+      "crate": "sunpost",
+      "seconds": 547.51,
+      "output": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259"
+    }
+  ]
+}

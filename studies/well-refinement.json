@@ -1,0 +1,808 @@
+[
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.68,
+      "aperture": 0.31,
+      "mount": {
+        "az": 154.14,
+        "el": 72.87,
+        "roll": 3.12
+      },
+      "offset": [
+        -1.3240423422482985,
+        -0.43866448277184267
+      ]
+    },
+    "proposal": 22,
+    "worst_bit": 0.09170346583804845,
+    "min_hit": 0.9231089475517679,
+    "contact": {
+      "worst_class_error": 0.04055890455353062,
+      "mean_class_error": 0.027982648199997597,
+      "min_contrast": 6.509541824395655,
+      "mean_mae": 0.012206951359234906,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.033787352934501,
+      "min_bright_cd": 53.32388327486154,
+      "worst_class_error": 0.023449446917428896,
+      "max_direct_error": 0.04959449062533616,
+      "min_direct_throughput": 0.5024200481867973,
+      "min_bright_signal_retained": 0.5035208970335225,
+      "max_viewer_lux": 131.55908682189514
+    },
+    "expected": {
+      "min_contrast": 3.944748140717515,
+      "min_bright_cd": 52.42490260558526,
+      "worst_class_error": 0.0401524398109846,
+      "max_direct_error": 0.09131604530820447,
+      "min_direct_throughput": 0.4918369774941541,
+      "min_bright_signal_retained": 0.4941250808348742,
+      "max_viewer_lux": 127.43319151907511
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.68,
+      "aperture": 0.32,
+      "mount": {
+        "az": 154.14,
+        "el": 72.87,
+        "roll": 3.12
+      },
+      "offset": [
+        -1.3240423422482985,
+        -0.43866448277184267
+      ]
+    },
+    "proposal": 22,
+    "worst_bit": 0.09988441154043903,
+    "min_hit": 0.9162127301693793,
+    "contact": {
+      "worst_class_error": 0.04294247989144295,
+      "mean_class_error": 0.028820869096947768,
+      "min_contrast": 6.789643490366673,
+      "mean_mae": 0.012806782396230842,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.212805387173765,
+      "min_bright_cd": 55.959353920423304,
+      "worst_class_error": 0.025146445890467883,
+      "max_direct_error": 0.055056688887591854,
+      "min_direct_throughput": 0.5016547194326687,
+      "min_bright_signal_retained": 0.5028138136819231,
+      "max_viewer_lux": 139.86713967123112
+    },
+    "expected": {
+      "min_contrast": 4.1098444095429585,
+      "min_bright_cd": 54.91467343745729,
+      "worst_class_error": 0.04254867896143866,
+      "max_direct_error": 0.09951201920478792,
+      "min_direct_throughput": 0.4902781275593606,
+      "min_bright_signal_retained": 0.492766424798423,
+      "max_viewer_lux": 135.13065528156238
+    },
+    "eligible": true,
+    "motion": {
+      "samples": 162,
+      "mean_fade_residual": 0.008020935671594962,
+      "max_fade_residual": 0.02367024906637369,
+      "mean_stable_mae": 0.006038908083835816,
+      "worst_stable_mae": 0.009905434464786684,
+      "largest_common_on_loss": 0.030002043848275164,
+      "largest_common_off_leak": 0.005798203026204342,
+      "greatest_fade_reversal": 0.0
+    }
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.68,
+      "aperture": 0.325,
+      "mount": {
+        "az": 154.14,
+        "el": 72.87,
+        "roll": 3.12
+      },
+      "offset": [
+        -1.3240423422482985,
+        -0.43866448277184267
+      ]
+    },
+    "proposal": 22,
+    "worst_bit": 0.1042548429354262,
+    "min_hit": 0.9125617227893126,
+    "contact": {
+      "worst_class_error": 0.0447397261181155,
+      "mean_class_error": 0.02910681327910893,
+      "min_contrast": 6.93050029346747,
+      "mean_mae": 0.013153221494179301,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.3022116646165465,
+      "min_bright_cd": 57.29421950083697,
+      "worst_class_error": 0.02636860374337191,
+      "max_direct_error": 0.05815393118497714,
+      "min_direct_throughput": 0.5012188991967882,
+      "min_bright_signal_retained": 0.5024079341182676,
+      "max_viewer_lux": 144.04874793489265
+    },
+    "expected": {
+      "min_contrast": 4.194586433001216,
+      "min_bright_cd": 56.171194501164905,
+      "worst_class_error": 0.044352347095857114,
+      "max_direct_error": 0.103889750923295,
+      "min_direct_throughput": 0.4894550516957719,
+      "min_bright_signal_retained": 0.49180747201116487,
+      "max_viewer_lux": 139.11319860979592
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.68,
+      "aperture": 0.33,
+      "mount": {
+        "az": 154.14,
+        "el": 72.87,
+        "roll": 3.12
+      },
+      "offset": [
+        -1.3240423422482985,
+        -0.43866448277184267
+      ]
+    },
+    "proposal": 22,
+    "worst_bit": 0.10881332422896839,
+    "min_hit": 0.9087658806708664,
+    "contact": {
+      "worst_class_error": 0.04544981318974983,
+      "mean_class_error": 0.029510572410112214,
+      "min_contrast": 7.066168381538732,
+      "mean_mae": 0.01351550461566944,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.392033693734936,
+      "min_bright_cd": 58.647534141495534,
+      "worst_class_error": 0.027160807665023934,
+      "max_direct_error": 0.061507702982670165,
+      "min_direct_throughput": 0.5007441550811449,
+      "min_bright_signal_retained": 0.5019752909616241,
+      "max_viewer_lux": 148.27321025590075
+    },
+    "expected": {
+      "min_contrast": 4.276728221486189,
+      "min_bright_cd": 57.44259514568447,
+      "worst_class_error": 0.04506809539746903,
+      "max_direct_error": 0.10845539926638847,
+      "min_direct_throughput": 0.48860274992085406,
+      "min_bright_signal_retained": 0.4910086404630961,
+      "max_viewer_lux": 142.97427846666463
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.31,
+      "mount": {
+        "az": 158.07,
+        "el": 71.79,
+        "roll": 7.4
+      },
+      "offset": [
+        -1.542744823496787,
+        -0.6223674770154437
+      ]
+    },
+    "proposal": 21,
+    "worst_bit": 0.08682886941657553,
+    "min_hit": 0.9213350704450811,
+    "contact": {
+      "worst_class_error": 0.040575637176796464,
+      "mean_class_error": 0.027721112144173225,
+      "min_contrast": 6.431884360573687,
+      "mean_mae": 0.012619447778104748,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.0306495370805795,
+      "min_bright_cd": 53.193378557430016,
+      "worst_class_error": 0.024866908065513837,
+      "max_direct_error": 0.05058607584532271,
+      "min_direct_throughput": 0.505109284819025,
+      "min_bright_signal_retained": 0.5061330433729916,
+      "max_viewer_lux": 131.41193212578193
+    },
+    "expected": {
+      "min_contrast": 3.971328324510065,
+      "min_bright_cd": 52.57949445397223,
+      "worst_class_error": 0.04001532244421746,
+      "max_direct_error": 0.08644006825783745,
+      "min_direct_throughput": 0.4981274542445482,
+      "min_bright_signal_retained": 0.4995452218945412,
+      "max_viewer_lux": 128.6749232047918
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.32,
+      "mount": {
+        "az": 158.07,
+        "el": 71.79,
+        "roll": 7.4
+      },
+      "offset": [
+        -1.542744823496787,
+        -0.6223674770154437
+      ]
+    },
+    "proposal": 21,
+    "worst_bit": 0.09403173493675088,
+    "min_hit": 0.9147374361743673,
+    "contact": {
+      "worst_class_error": 0.04299610306715995,
+      "mean_class_error": 0.02868732803894556,
+      "min_contrast": 6.687381998540017,
+      "mean_mae": 0.013308362436918015,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.213991595106256,
+      "min_bright_cd": 55.87049966622144,
+      "worst_class_error": 0.026983760509628696,
+      "max_direct_error": 0.05599647852371392,
+      "min_direct_throughput": 0.5047622083987323,
+      "min_bright_signal_retained": 0.5056895334629796,
+      "max_viewer_lux": 139.90359722805283
+    },
+    "expected": {
+      "min_contrast": 4.144162121531764,
+      "min_bright_cd": 55.157284384163425,
+      "worst_class_error": 0.04260736767156936,
+      "max_direct_error": 0.09365673939866492,
+      "min_direct_throughput": 0.49699485384707776,
+      "min_bright_signal_retained": 0.4985823339117302,
+      "max_viewer_lux": 136.69768421234036
+    },
+    "eligible": true,
+    "motion": {
+      "samples": 162,
+      "mean_fade_residual": 0.007092007351858735,
+      "max_fade_residual": 0.013269854047484783,
+      "mean_stable_mae": 0.006133211602454502,
+      "worst_stable_mae": 0.010615129079040338,
+      "largest_common_on_loss": 0.025447259518329726,
+      "largest_common_off_leak": 0.006317961257867604,
+      "greatest_fade_reversal": 0.0
+    }
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.325,
+      "mount": {
+        "az": 158.07,
+        "el": 71.79,
+        "roll": 7.4
+      },
+      "offset": [
+        -1.542744823496787,
+        -0.6223674770154437
+      ]
+    },
+    "proposal": 21,
+    "worst_bit": 0.09785514641174009,
+    "min_hit": 0.9112351535991821,
+    "contact": {
+      "worst_class_error": 0.04454409592626973,
+      "mean_class_error": 0.02934059690038253,
+      "min_contrast": 6.81661730804496,
+      "mean_mae": 0.013700439676095905,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.304894610512251,
+      "min_bright_cd": 57.221331055303956,
+      "worst_class_error": 0.028107217926770733,
+      "max_direct_error": 0.05902579401841623,
+      "min_direct_throughput": 0.5045608426663958,
+      "min_bright_signal_retained": 0.5055116009635033,
+      "max_viewer_lux": 144.1466152802796
+    },
+    "expected": {
+      "min_contrast": 4.228679450758148,
+      "min_bright_cd": 56.44558940692741,
+      "worst_class_error": 0.04416159807854403,
+      "max_direct_error": 0.09748681873147136,
+      "min_direct_throughput": 0.4963888354747137,
+      "min_bright_signal_retained": 0.49807537847842326,
+      "max_viewer_lux": 140.65515448417446
+    },
+    "eligible": true,
+    "motion": {
+      "samples": 162,
+      "mean_fade_residual": 0.0072177082079711305,
+      "max_fade_residual": 0.01328820140055462,
+      "mean_stable_mae": 0.006238347235312863,
+      "worst_stable_mae": 0.011050878434397794,
+      "largest_common_on_loss": 0.02651792058320924,
+      "largest_common_off_leak": 0.006697802089981177,
+      "greatest_fade_reversal": 0.0
+    }
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.33,
+      "mount": {
+        "az": 158.07,
+        "el": 71.79,
+        "roll": 7.4
+      },
+      "offset": [
+        -1.542744823496787,
+        -0.6223674770154437
+      ]
+    },
+    "proposal": 21,
+    "worst_bit": 0.10182736328062347,
+    "min_hit": 0.9074788749814131,
+    "contact": {
+      "worst_class_error": 0.045750562907923564,
+      "mean_class_error": 0.030012168316512294,
+      "min_contrast": 6.944546071340049,
+      "mean_mae": 0.014112260994276263,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.397072915300929,
+      "min_bright_cd": 58.59262154998421,
+      "worst_class_error": 0.029054078737244082,
+      "max_direct_error": 0.06228102385104828,
+      "min_direct_throughput": 0.5043383331212434,
+      "min_bright_signal_retained": 0.5053166715743073,
+      "max_viewer_lux": 148.46957448185015
+    },
+    "expected": {
+      "min_contrast": 4.314025204129121,
+      "min_bright_cd": 57.750345814857475,
+      "worst_class_error": 0.04537432085852733,
+      "max_direct_error": 0.10146555645901811,
+      "min_direct_throughput": 0.49575571738989144,
+      "min_bright_signal_retained": 0.49754756937676065,
+      "max_viewer_lux": 144.67384005447593
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.31,
+      "mount": {
+        "az": 158.19,
+        "el": 71.82,
+        "roll": 7.51
+      },
+      "offset": [
+        -1.5478413926024706,
+        -0.61633816012024
+      ]
+    },
+    "proposal": 17,
+    "worst_bit": 0.08660927747951264,
+    "min_hit": 0.9216355893655217,
+    "contact": {
+      "worst_class_error": 0.04024182144338173,
+      "mean_class_error": 0.027684999692777008,
+      "min_contrast": 6.440689505976595,
+      "mean_mae": 0.012588551490233621,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.031717768192753,
+      "min_bright_cd": 53.204896613434705,
+      "worst_class_error": 0.024763941402259015,
+      "max_direct_error": 0.05041297859426663,
+      "min_direct_throughput": 0.5050618935496882,
+      "min_bright_signal_retained": 0.5060891346277794,
+      "max_viewer_lux": 131.46107148525232
+    },
+    "expected": {
+      "min_contrast": 3.9722359114547303,
+      "min_bright_cd": 52.58602879591263,
+      "worst_class_error": 0.039681048589532586,
+      "max_direct_error": 0.08622047690579326,
+      "min_direct_throughput": 0.4981697963790093,
+      "min_bright_signal_retained": 0.4995844020792145,
+      "max_viewer_lux": 128.7170015681398
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.32,
+      "mount": {
+        "az": 158.19,
+        "el": 71.82,
+        "roll": 7.51
+      },
+      "offset": [
+        -1.5478413926024706,
+        -0.61633816012024
+      ]
+    },
+    "proposal": 17,
+    "worst_bit": 0.09379963111880119,
+    "min_hit": 0.9150595283505648,
+    "contact": {
+      "worst_class_error": 0.042842869131457184,
+      "mean_class_error": 0.028667345956951116,
+      "min_contrast": 6.691674646487302,
+      "mean_mae": 0.013279759430784785,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.215057486781646,
+      "min_bright_cd": 55.88009722833335,
+      "worst_class_error": 0.026855648409112032,
+      "max_direct_error": 0.055798867773566796,
+      "min_direct_throughput": 0.5047077338154667,
+      "min_bright_signal_retained": 0.5056436586296458,
+      "max_viewer_lux": 139.95211946105613
+    },
+    "expected": {
+      "min_contrast": 4.144998037255667,
+      "min_bright_cd": 55.16036172090036,
+      "worst_class_error": 0.042454101082897266,
+      "max_direct_error": 0.09342461734959606,
+      "min_direct_throughput": 0.4970402927307111,
+      "min_bright_signal_retained": 0.49862282643471206,
+      "max_viewer_lux": 136.73553757095246
+    },
+    "eligible": true,
+    "motion": {
+      "samples": 162,
+      "mean_fade_residual": 0.007055482699614765,
+      "max_fade_residual": 0.01326211173710139,
+      "mean_stable_mae": 0.006123373077101404,
+      "worst_stable_mae": 0.010101955775470009,
+      "largest_common_on_loss": 0.02546507461267781,
+      "largest_common_off_leak": 0.006213921411208696,
+      "greatest_fade_reversal": 0.0
+    }
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.325,
+      "mount": {
+        "az": 158.19,
+        "el": 71.82,
+        "roll": 7.51
+      },
+      "offset": [
+        -1.5478413926024706,
+        -0.61633816012024
+      ]
+    },
+    "proposal": 17,
+    "worst_bit": 0.09761723714710835,
+    "min_hit": 0.9115679606379403,
+    "contact": {
+      "worst_class_error": 0.044322717375389176,
+      "mean_class_error": 0.029253250915165528,
+      "min_contrast": 6.819507476390646,
+      "mean_mae": 0.013659099541774829,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.3056341017789705,
+      "min_bright_cd": 57.23159436695681,
+      "worst_class_error": 0.027927721091651314,
+      "max_direct_error": 0.058813314940256656,
+      "min_direct_throughput": 0.5045022237740563,
+      "min_bright_signal_retained": 0.5054622692688969,
+      "max_viewer_lux": 144.18103398314415
+    },
+    "expected": {
+      "min_contrast": 4.22923748345599,
+      "min_bright_cd": 56.44955073259823,
+      "worst_class_error": 0.043940199420172465,
+      "max_direct_error": 0.09724888150069033,
+      "min_direct_throughput": 0.4964358602332569,
+      "min_bright_signal_retained": 0.4981214058605318,
+      "max_viewer_lux": 140.68049577584082
+    },
+    "eligible": true,
+    "motion": {
+      "samples": 162,
+      "mean_fade_residual": 0.0071828048968853786,
+      "max_fade_residual": 0.013274260155335844,
+      "mean_stable_mae": 0.006213062042503084,
+      "worst_stable_mae": 0.011107909098084793,
+      "largest_common_on_loss": 0.02653273099657714,
+      "largest_common_off_leak": 0.006587649477028673,
+      "greatest_fade_reversal": 0.0
+    }
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.61,
+      "aperture": 0.33,
+      "mount": {
+        "az": 158.19,
+        "el": 71.82,
+        "roll": 7.51
+      },
+      "offset": [
+        -1.5478413926024706,
+        -0.61633816012024
+      ]
+    },
+    "proposal": 17,
+    "worst_bit": 0.10158400608974338,
+    "min_hit": 0.9078219063985433,
+    "contact": {
+      "worst_class_error": 0.04554736075003374,
+      "mean_class_error": 0.02999914860830776,
+      "min_contrast": 6.947470553087798,
+      "mean_mae": 0.014086019787078075,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.397861483937911,
+      "min_bright_cd": 58.59999134408408,
+      "worst_class_error": 0.028882245777850146,
+      "max_direct_error": 0.06205194718238827,
+      "min_direct_throughput": 0.5042751296565317,
+      "min_bright_signal_retained": 0.5052631214039898,
+      "max_viewer_lux": 148.50526320888233
+    },
+    "expected": {
+      "min_contrast": 4.314626285045518,
+      "min_bright_cd": 57.751042524055826,
+      "worst_class_error": 0.04517107057693903,
+      "max_direct_error": 0.10122216136340634,
+      "min_direct_throughput": 0.49580434960584635,
+      "min_bright_signal_retained": 0.49759227030678504,
+      "max_viewer_lux": 144.700056679058
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.57,
+      "aperture": 0.31,
+      "mount": {
+        "az": 160.43,
+        "el": 71.33,
+        "roll": 9.88
+      },
+      "offset": [
+        1.5239024087629165,
+        -0.6876740870671125
+      ]
+    },
+    "proposal": 20,
+    "worst_bit": 0.09233545207243099,
+    "min_hit": 0.9137305488025558,
+    "contact": {
+      "worst_class_error": 0.04458167914098643,
+      "mean_class_error": 0.02964506263906194,
+      "min_contrast": 6.4322171988084165,
+      "mean_mae": 0.013078857419499105,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.018803052947616,
+      "min_bright_cd": 53.01433875862477,
+      "worst_class_error": 0.028269153354289145,
+      "max_direct_error": 0.0549237985515626,
+      "min_direct_throughput": 0.5057964791290351,
+      "min_bright_signal_retained": 0.5068721046711533,
+      "max_viewer_lux": 130.86582945786333
+    },
+    "expected": {
+      "min_contrast": 3.9586931576255098,
+      "min_bright_cd": 52.386612705328005,
+      "worst_class_error": 0.04418919387548881,
+      "max_direct_error": 0.09195614128638308,
+      "min_direct_throughput": 0.5008704488140489,
+      "min_bright_signal_retained": 0.5028198491805795,
+      "max_viewer_lux": 128.09191446905754
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.57,
+      "aperture": 0.32,
+      "mount": {
+        "az": 160.43,
+        "el": 71.33,
+        "roll": 9.88
+      },
+      "offset": [
+        1.5239024087629165,
+        -0.6876740870671125
+      ]
+    },
+    "proposal": 20,
+    "worst_bit": 0.09995371821904975,
+    "min_hit": 0.9067247084991492,
+    "contact": {
+      "worst_class_error": 0.047962024955272575,
+      "mean_class_error": 0.030985191358877156,
+      "min_contrast": 6.708178488625411,
+      "mean_mae": 0.013819725901031699,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.200327373085234,
+      "min_bright_cd": 55.66071199635683,
+      "worst_class_error": 0.030905169995581128,
+      "max_direct_error": 0.061097914677260445,
+      "min_direct_throughput": 0.5055329432047402,
+      "min_bright_signal_retained": 0.506674826153393,
+      "max_viewer_lux": 139.26644764180242
+    },
+    "expected": {
+      "min_contrast": 4.128849690002624,
+      "min_bright_cd": 54.920027823607406,
+      "worst_class_error": 0.047582628171978225,
+      "max_direct_error": 0.09958853425509273,
+      "min_direct_throughput": 0.49995747933940315,
+      "min_bright_signal_retained": 0.5021749113223899,
+      "max_viewer_lux": 135.98263375648386
+    },
+    "eligible": true,
+    "motion": {
+      "samples": 162,
+      "mean_fade_residual": 0.008521980243553271,
+      "max_fade_residual": 0.018596662206758523,
+      "mean_stable_mae": 0.006292333732756297,
+      "worst_stable_mae": 0.012120062496844297,
+      "largest_common_on_loss": 0.02596220076600273,
+      "largest_common_off_leak": 0.007042567515120296,
+      "greatest_fade_reversal": 0.0
+    }
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.57,
+      "aperture": 0.325,
+      "mount": {
+        "az": 160.43,
+        "el": 71.33,
+        "roll": 9.88
+      },
+      "offset": [
+        1.5239024087629165,
+        -0.6876740870671125
+      ]
+    },
+    "proposal": 20,
+    "worst_bit": 0.10397603951497192,
+    "min_hit": 0.902950502673012,
+    "contact": {
+      "worst_class_error": 0.049745511157630484,
+      "mean_class_error": 0.03171463272959087,
+      "min_contrast": 6.8369268074486245,
+      "mean_mae": 0.014249293813508791,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.292664503163329,
+      "min_bright_cd": 57.01051261605219,
+      "worst_class_error": 0.03239457944596247,
+      "max_direct_error": 0.06458271333763166,
+      "min_direct_throughput": 0.5053816784699388,
+      "min_bright_signal_retained": 0.5065632381939558,
+      "max_viewer_lux": 143.56767440279495
+    },
+    "expected": {
+      "min_contrast": 4.214821809912787,
+      "min_bright_cd": 56.207024726115826,
+      "worst_class_error": 0.04937245370803789,
+      "max_direct_error": 0.103617693717451,
+      "min_direct_throughput": 0.4994650962015153,
+      "min_bright_signal_retained": 0.5018350036145902,
+      "max_viewer_lux": 139.9999335182337
+    },
+    "eligible": false,
+    "motion": null
+  },
+  {
+    "plate": {
+      "pitch": 3.2,
+      "cells": 32,
+      "gap": 8.57,
+      "aperture": 0.33,
+      "mount": {
+        "az": 160.43,
+        "el": 71.33,
+        "roll": 9.88
+      },
+      "offset": [
+        1.5239024087629165,
+        -0.6876740870671125
+      ]
+    },
+    "proposal": 20,
+    "worst_bit": 0.10813966840499867,
+    "min_hit": 0.8990186414175981,
+    "contact": {
+      "worst_class_error": 0.05160998370672387,
+      "mean_class_error": 0.03237659654594457,
+      "min_contrast": 6.934866597139421,
+      "mean_mae": 0.014685131994791899,
+      "meets": true
+    },
+    "nominal": {
+      "min_contrast": 4.384424617147428,
+      "min_bright_cd": 58.371046988130665,
+      "worst_class_error": 0.03401881072663748,
+      "max_direct_error": 0.06834087158516255,
+      "min_direct_throughput": 0.505215514385486,
+      "min_bright_signal_retained": 0.5064414083318645,
+      "max_viewer_lux": 147.8650168222769
+    },
+    "expected": {
+      "min_contrast": 4.299290307766941,
+      "min_bright_cd": 57.49394224798768,
+      "worst_class_error": 0.051243077049079155,
+      "max_direct_error": 0.1077880194991554,
+      "min_direct_throughput": 0.4989479695534643,
+      "min_bright_signal_retained": 0.5014829827824125,
+      "max_viewer_lux": 143.97093052041794
+    },
+    "eligible": false,
+    "motion": null
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "source": "https://github.com/anthropics/rattle.git",
+  "revision": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "bazel": "9.3.1",
+  "prebuilt": {
+    "url": "https://github.com/suryarajendhran/rattle-builds/releases/download/rattle-3237c1496/rattle-x86_64-unknown-linux-musl.tar.gz",
+    "archive_sha256": "509ed75e6e466a3a7220822d75ddd119bac5bd3feea1ca69dd84c620b00d9859",
+    "bytes": 74607111,
+    "sha256": {
+      "rattle": "f33002fbf311d44a0c1d4df229dbcbed5bdb06e401a992fb12f615fdc35747e0",
+      "antt": "d0c5009a2caf3a12c0257a93821281ee17e197efe77560d6b2658cbfbcccb6fe",
+      "antt-core": "7709d3742e266f46716e9cf932f2281bdfcc743c7c82d41d82c4ab55b2328a17"
+    }
+  },
+  "checked": {
+    "url": "https://github.com/suryarajendhran/rattle-builds/releases/download/rattle-3237c1496/checked.tar.gz",
+    "sha256": "5e7eba556b6e8ea40790132df99c77328b25a58ea0beb02f2bbf1f9613d0f785",
+    "bytes": 573782257,
+    "logic_count": 3134,
+    "logic_hash_files": {
+      "theorem": "594b7a278027d0b69d339ed250c1ccbd0c09dc88aaf6ab6019e3d89fc8e5963f",
+      "verdict": "7687711a4d6877d1e9086934145c6e92cda9b10fcd5c7fcdbdb13c5b9ca1f985"
+    }
+  }
+}

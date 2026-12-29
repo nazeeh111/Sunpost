@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sunpost-optics"
+version = "0.1.0"
+description = "Compile dated solar directions and original images into a passive two-mask display"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md"]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "Pillow>=10", "reportlab>=4", "tzdata>=2024.1; platform_system == 'Windows'"]
+[project.optional-dependencies]
+test = ["pytest>=8", "pypdf>=4", "pypdfium2>=4"]
+[project.scripts]
+sunpost = "sunpost.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+sunpost = ["*.html","*.js","*.woff2","*.txt","land.json"]
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+[tool.ruff]
+line-length = 100

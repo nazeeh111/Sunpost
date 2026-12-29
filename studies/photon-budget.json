@@ -1,0 +1,105 @@
+{
+  "gain_unit": "mean photoelectrons per cd/m² per pixel exposure",
+  "dark_electrons": 0.0,
+  "family_failure_budget": 0.05,
+  "rows": [
+    {
+      "gain": 0.001,
+      "all_count_information": 657.7149349200706,
+      "bit_bound": 657.7364399812004,
+      "sun_error": 0.48338353233742287,
+      "cloud_error": 0.4981685860971967
+    },
+    {
+      "gain": 0.01,
+      "all_count_information": 6577.149349200705,
+      "bit_bound": 6577.364399812003,
+      "sun_error": 0.3657665834624579,
+      "cloud_error": 0.4825836597622141
+    },
+    {
+      "gain": 0.025,
+      "all_count_information": 16442.873373001763,
+      "bit_bound": 16443.41099953001,
+      "sun_error": 0.2607699394671973,
+      "cloud_error": 0.45994999232601
+    },
+    {
+      "gain": 0.05,
+      "all_count_information": 32885.746746003526,
+      "bit_bound": 32886.82199906002,
+      "sun_error": 0.21500242873721326,
+      "cloud_error": 0.4302751720309358
+    },
+    {
+      "gain": 0.1,
+      "all_count_information": 65771.49349200705,
+      "bit_bound": 65773.64399812004,
+      "sun_error": 0.12308415176543927,
+      "cloud_error": 0.3941122970013101
+    },
+    {
+      "gain": 0.25,
+      "all_count_information": 156301.03514936412,
+      "bit_bound": 156306.14566630253,
+      "sun_error": 0.030273347648202956,
+      "cloud_error": 0.3434792515608699
+    },
+    {
+      "gain": 0.5,
+      "all_count_information": 187044.74373096394,
+      "bit_bound": 187050.85946353193,
+      "sun_error": 0.003769461338449613,
+      "cloud_error": 0.2860649487872375
+    },
+    {
+      "gain": 1.0,
+      "all_count_information": 219559.81001719992,
+      "bit_bound": 219566.988882823,
+      "sun_error": 7.737759458898257e-05,
+      "cloud_error": 0.212952924592542
+    },
+    {
+      "gain": 2.0,
+      "all_count_information": 252742.4698771637,
+      "bit_bound": 252750.73370390118,
+      "sun_error": 4.876184071307934e-08,
+      "cloud_error": 0.1314070440574498
+    },
+    {
+      "gain": 5.0,
+      "all_count_information": 294461.7213943708,
+      "bit_bound": 294471.34929999185,
+      "sun_error": 1.527588969580792e-17,
+      "cloud_error": 0.03866249411453143
+    },
+    {
+      "gain": 10.0,
+      "all_count_information": 326088.3520177489,
+      "bit_bound": 326099.01400757395,
+      "sun_error": 3.68994232856698e-33,
+      "cloud_error": 0.006181703871081148
+    },
+    {
+      "gain": 25.0,
+      "all_count_information": 367934.957572487,
+      "bit_bound": 367946.98780524335,
+      "sun_error": 8.964106603925658e-80,
+      "cloud_error": 3.788809553115127e-05
+    },
+    {
+      "gain": 35.0,
+      "all_count_information": 383307.16496268625,
+      "bit_bound": 383319.6978148025,
+      "sun_error": 8.301201791484936e-111,
+      "cloud_error": 1.4207283786754262e-06
+    },
+    {
+      "gain": 50.0,
+      "all_count_information": 399604.2562207115,
+      "bit_bound": 399617.32193277235,
+      "sun_error": 2.6312893994533452e-157,
+      "cloud_error": 1.1067283181729764e-08
+    }
+  ]
+}

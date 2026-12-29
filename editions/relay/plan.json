@@ -1,0 +1,751 @@
+{
+  "format": "sunpost/1",
+  "version": "0.1.0",
+  "job": {
+    "title": "Six stops to Blacksburg",
+    "size": [
+      32,
+      20
+    ],
+    "events": [
+      {
+        "site": {
+          "name": "Osaka",
+          "lat": 34.6937,
+          "lon": 135.5023,
+          "zone": "Asia/Tokyo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T02:33:00+00:00",
+        "label": "Heron",
+        "sun": {
+          "az": 165.96216239326856,
+          "el": 54.19967351568803,
+          "radius": 0.2677248084695195,
+          "geometric_el": 54.18769697781993,
+          "distance_au": 0.9956604377600973
+        },
+        "track": 0,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Osaka",
+          "lat": 34.6937,
+          "lon": 135.5023,
+          "zone": "Asia/Tokyo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T02:49:00+00:00",
+        "label": "Heron",
+        "sun": {
+          "az": 172.7726933347241,
+          "el": 54.81131706561871,
+          "radius": 0.2677239762044814,
+          "geometric_el": 54.79960782290472,
+          "distance_au": 0.9956635329381383
+        },
+        "track": 0,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Osaka",
+          "lat": 34.6937,
+          "lon": 135.5023,
+          "zone": "Asia/Tokyo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T03:05:00+00:00",
+        "label": "Heron",
+        "sun": {
+          "az": 179.72475197363704,
+          "el": 55.03106253493389,
+          "radius": 0.26772314390422763,
+          "geometric_el": 55.01944835198314,
+          "distance_au": 0.9956666282663906
+        },
+        "track": 0,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Osaka",
+          "lat": 34.6937,
+          "lon": 135.5023,
+          "zone": "Asia/Tokyo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T03:21:00+00:00",
+        "label": "Heron",
+        "sun": {
+          "az": 186.68377744144786,
+          "el": 54.85146684230024,
+          "radius": 0.26772231156878973,
+          "geometric_el": 54.83977500582571,
+          "distance_au": 0.9956697237447396
+        },
+        "track": 0,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Osaka",
+          "lat": 34.6937,
+          "lon": 135.5023,
+          "zone": "Asia/Tokyo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T03:37:00+00:00",
+        "label": "Heron",
+        "sun": {
+          "az": 193.51429422863436,
+          "el": 54.27866395906005,
+          "radius": 0.2677214791982001,
+          "geometric_el": 54.26672216810834,
+          "distance_au": 0.9956728193730677
+        },
+        "track": 0,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Hanoi",
+          "lat": 21.0278,
+          "lon": 105.8342,
+          "zone": "Asia/Ho_Chi_Minh",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T04:32:00+00:00",
+        "label": "Lotus",
+        "sun": {
+          "az": 158.66735552358054,
+          "el": 67.30244538688783,
+          "radius": 0.26771861765663557,
+          "geometric_el": 67.29550473717892,
+          "distance_au": 0.995683461737735
+        },
+        "track": 1,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Hanoi",
+          "lat": 21.0278,
+          "lon": 105.8342,
+          "zone": "Asia/Ho_Chi_Minh",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T04:48:00+00:00",
+        "label": "Lotus",
+        "sun": {
+          "az": 168.90838136730682,
+          "el": 68.35240720504308,
+          "radius": 0.26771778513044286,
+          "geometric_el": 68.34582228404336,
+          "distance_au": 0.9956865580302025
+        },
+        "track": 1,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Hanoi",
+          "lat": 21.0278,
+          "lon": 105.8342,
+          "zone": "Asia/Ho_Chi_Minh",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T05:04:00+00:00",
+        "label": "Lotus",
+        "sun": {
+          "az": 179.80763417586414,
+          "el": 68.72520005301001,
+          "radius": 0.2677169525692721,
+          "geometric_el": 68.71874019557707,
+          "distance_au": 0.9956896544720175
+        },
+        "track": 1,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Hanoi",
+          "lat": 21.0278,
+          "lon": 105.8342,
+          "zone": "Asia/Ho_Chi_Minh",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T05:20:00+00:00",
+        "label": "Lotus",
+        "sun": {
+          "az": 190.72308742254904,
+          "el": 68.38570732892876,
+          "radius": 0.2677161199731543,
+          "geometric_el": 68.3791336051679,
+          "distance_au": 0.9956927510630665
+        },
+        "track": 1,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Hanoi",
+          "lat": 21.0278,
+          "lon": 105.8342,
+          "zone": "Asia/Ho_Chi_Minh",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T05:36:00+00:00",
+        "label": "Lotus",
+        "sun": {
+          "az": 201.00695939308346,
+          "el": 67.36603782063071,
+          "radius": 0.26771528734212174,
+          "geometric_el": 67.3591188670132,
+          "distance_au": 0.9956958478032328
+        },
+        "track": 1,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Amman",
+          "lat": 31.95,
+          "lon": 35.93,
+          "zone": "Asia/Amman",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T09:12:00+00:00",
+        "label": "Departure",
+        "sun": {
+          "az": 165.26957514460213,
+          "el": 57.00464084101654,
+          "radius": 0.2677040434220127,
+          "geometric_el": 56.99385865962298,
+          "distance_au": 0.9957376683316883
+        },
+        "track": 2,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Amman",
+          "lat": 31.95,
+          "lon": 35.93,
+          "zone": "Asia/Amman",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T09:28:00+00:00",
+        "label": "Departure",
+        "sun": {
+          "az": 172.5831551866026,
+          "el": 57.66158188123615,
+          "radius": 0.2677032102882978,
+          "geometric_el": 57.651068449846534,
+          "distance_au": 0.9957407672210211
+        },
+        "track": 2,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Amman",
+          "lat": 31.95,
+          "lon": 35.93,
+          "zone": "Asia/Amman",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T09:44:00+00:00",
+        "label": "Departure",
+        "sun": {
+          "az": 180.0757877114749,
+          "el": 57.88351080525536,
+          "radius": 0.2677023771201622,
+          "geometric_el": 57.87308729050852,
+          "distance_au": 0.9957438662576732
+        },
+        "track": 2,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Amman",
+          "lat": 31.95,
+          "lon": 35.93,
+          "zone": "Asia/Amman",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T10:00:00+00:00",
+        "label": "Departure",
+        "sun": {
+          "az": 187.5683832386426,
+          "el": 57.66139484158405,
+          "radius": 0.267701543917638,
+          "geometric_el": 57.65088133423003,
+          "distance_au": 0.9957469654415281
+        },
+        "track": 2,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Amman",
+          "lat": 31.95,
+          "lon": 35.93,
+          "zone": "Asia/Amman",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T10:16:00+00:00",
+        "label": "Departure",
+        "sun": {
+          "az": 194.88187525005782,
+          "el": 57.00431542040473,
+          "radius": 0.2677007106807568,
+          "geometric_el": 56.993533104909524,
+          "distance_au": 0.9957500647724705
+        },
+        "track": 2,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187,
+          "zone": "Africa/Accra",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T11:36:00+00:00",
+        "label": "Kite",
+        "sun": {
+          "az": 125.2421680813056,
+          "el": 80.10380716233726,
+          "radius": 0.26769654398211495,
+          "geometric_el": 80.10092827833509,
+          "distance_au": 0.9957655636294256
+        },
+        "track": 3,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187,
+          "zone": "Africa/Accra",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T11:52:00+00:00",
+        "label": "Kite",
+        "sun": {
+          "az": 144.59053987340465,
+          "el": 82.96541392380165,
+          "radius": 0.2676957105397625,
+          "geometric_el": 82.96338659571636,
+          "distance_au": 0.9957686638404531
+        },
+        "track": 3,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187,
+          "zone": "Africa/Accra",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T12:08:00+00:00",
+        "label": "Kite",
+        "sun": {
+          "az": 179.30684901237493,
+          "el": 84.26123003574308,
+          "radius": 0.2676948770632764,
+          "geometric_el": 84.2595847023803,
+          "distance_au": 0.9957717641977556
+        },
+        "track": 3,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187,
+          "zone": "Africa/Accra",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T12:24:00+00:00",
+        "label": "Kite",
+        "sun": {
+          "az": 214.51514367273788,
+          "el": 83.05168354147035,
+          "radius": 0.2676940435526885,
+          "geometric_el": 83.04968170520822,
+          "distance_au": 0.9957748647012167
+        },
+        "track": 3,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Accra",
+          "lat": 5.6037,
+          "lon": -0.187,
+          "zone": "Africa/Accra",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T12:40:00+00:00",
+        "label": "Kite",
+        "sun": {
+          "az": 234.36626829514995,
+          "el": 80.22648421175496,
+          "radius": 0.26769321000803115,
+          "geometric_el": 80.22364210249297,
+          "distance_au": 0.9957779653507189
+        },
+        "track": 3,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Rio de Janeiro",
+          "lat": -22.9068,
+          "lon": -43.1729,
+          "zone": "America/Sao_Paulo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T14:27:00+00:00",
+        "label": "Cable car",
+        "sun": {
+          "az": 20.618788276900787,
+          "el": 65.81190084280132,
+          "radius": 0.26768763480474084,
+          "geometric_el": 65.80444577723371,
+          "distance_au": 0.9957987046896611
+        },
+        "track": 4,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Rio de Janeiro",
+          "lat": -22.9068,
+          "lon": -43.1729,
+          "zone": "America/Sao_Paulo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T14:43:00+00:00",
+        "label": "Cable car",
+        "sun": {
+          "az": 10.96816462414279,
+          "el": 66.81315908212333,
+          "radius": 0.2676868009992364,
+          "geometric_el": 66.8060508283427,
+          "distance_au": 0.9958018064579897
+        },
+        "track": 4,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Rio de Janeiro",
+          "lat": -22.9068,
+          "lon": -43.1729,
+          "zone": "America/Sao_Paulo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T14:59:00+00:00",
+        "label": "Cable car",
+        "sun": {
+          "az": 0.7644377178646429,
+          "el": 67.18651679386247,
+          "radius": 0.2676859671599396,
+          "geometric_el": 67.1795365410096,
+          "distance_au": 0.9958049083713506
+        },
+        "track": 4,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Rio de Janeiro",
+          "lat": -22.9068,
+          "lon": -43.1729,
+          "zone": "America/Sao_Paulo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T15:15:00+00:00",
+        "label": "Cable car",
+        "sun": {
+          "az": 350.5234922018398,
+          "el": 66.90139983274992,
+          "radius": 0.26768513328688165,
+          "geometric_el": 66.89432189447744,
+          "distance_au": 0.9958080104296303
+        },
+        "track": 4,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Rio de Janeiro",
+          "lat": -22.9068,
+          "lon": -43.1729,
+          "zone": "America/Sao_Paulo",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T15:31:00+00:00",
+        "label": "Cable car",
+        "sun": {
+          "az": 340.7729048659593,
+          "el": 65.9812878292881,
+          "radius": 0.26768429938009486,
+          "geometric_el": 65.97389180728734,
+          "distance_au": 0.9958111126327112
+        },
+        "track": 4,
+        "frame": 4
+      },
+      {
+        "site": {
+          "name": "Blacksburg",
+          "lat": 37.23,
+          "lon": -80.41,
+          "zone": "America/New_York",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T16:56:00+00:00",
+        "label": "Arrival",
+        "sun": {
+          "az": 166.49636055994102,
+          "el": 51.946901110905955,
+          "radius": 0.26767986868604005,
+          "geometric_el": 51.9339035037325,
+          "distance_au": 0.9958275955098064
+        },
+        "track": 5,
+        "frame": 0
+      },
+      {
+        "site": {
+          "name": "Blacksburg",
+          "lat": 37.23,
+          "lon": -80.41,
+          "zone": "America/New_York",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T17:12:00+00:00",
+        "label": "Arrival",
+        "sun": {
+          "az": 172.96221039006744,
+          "el": 52.5194341888978,
+          "radius": 0.26767903456707526,
+          "geometric_el": 52.506701798631354,
+          "distance_au": 0.9958306986242674
+        },
+        "track": 5,
+        "frame": 1
+      },
+      {
+        "site": {
+          "name": "Blacksburg",
+          "lat": 37.23,
+          "lon": -80.41,
+          "zone": "America/New_York",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T17:28:00+00:00",
+        "label": "Arrival",
+        "sun": {
+          "az": 179.5444496008602,
+          "el": 52.73206714822154,
+          "radius": 0.2676782004146147,
+          "geometric_el": 52.71943223451211,
+          "distance_au": 0.995833801882681
+        },
+        "track": 5,
+        "frame": 2
+      },
+      {
+        "site": {
+          "name": "Blacksburg",
+          "lat": 37.23,
+          "lon": -80.41,
+          "zone": "America/New_York",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T17:44:00+00:00",
+        "label": "Arrival",
+        "sun": {
+          "az": 186.13560522441168,
+          "el": 52.57855797938335,
+          "radius": 0.2676773662286902,
+          "geometric_el": 52.56585274786895,
+          "distance_au": 0.9958369052849312
+        },
+        "track": 5,
+        "frame": 3
+      },
+      {
+        "site": {
+          "name": "Blacksburg",
+          "lat": 37.23,
+          "lon": -80.41,
+          "zone": "America/New_York",
+          "pressure": 1010.0,
+          "temperature": 15.0
+        },
+        "utc": "2027-03-20T18:00:00+00:00",
+        "label": "Arrival",
+        "sun": {
+          "az": 192.62718280528568,
+          "el": 52.0634630504339,
+          "radius": 0.26767653200933367,
+          "geometric_el": 52.05051976874483,
+          "distance_au": 0.9958400088309017
+        },
+        "track": 5,
+        "frame": 4
+      }
+    ],
+    "light": {
+      "direct_lux": 80000,
+      "diffuse_lux": 12000,
+      "viewer_lux": 130,
+      "clear": 0.88,
+      "optical_density": 4.0,
+      "transmit": 0.48,
+      "reflect": 0.3
+    },
+    "tol": {
+      "aim_deg": 0.1,
+      "register_mm": 0.035,
+      "gap_mm": 0.06,
+      "aperture_mm": 0.012,
+      "roll_deg": 0.055,
+      "edge_mm": 0.008,
+      "scale_ppm": 120.0,
+      "twist_deg": 0.015
+    },
+    "search": {
+      "pitches": [
+        5.0
+      ],
+      "gaps": [
+        11.2,
+        11.25,
+        11.275,
+        11.3,
+        11.35
+      ],
+      "apertures": [
+        0.32,
+        0.36,
+        0.4,
+        0.44,
+        0.48,
+        0.52
+      ],
+      "cells": 40,
+      "rolls": [
+        0
+      ],
+      "normals": [
+        [
+          180,
+          90
+        ]
+      ],
+      "min_feature_mm": 0.065,
+      "min_elevation_deg": 10.0,
+      "max_incidence_deg": 42.0,
+      "error": 0.1,
+      "contrast": 4.0,
+      "hold_seconds": 225,
+      "shortlist": 18,
+      "max_plate_mm": [
+        188.0,
+        250.0
+      ]
+    },
+    "inputs": {
+      "relay.json": "e5fc78fbee3d9ad607a479d2c39caa97118933c2e70255164a7366fb84c83a78",
+      "frames/osaka-1.png": "b4ad7d9e9144d66e01a539ca8b638bdbe7bc14e2409dbe0a24b7a4fe0a8ac0cb",
+      "frames/osaka-2.png": "7d42aa05be1fc898e52a04e48874f227b0ebbf7465c554c589d8572f5c360b49",
+      "frames/osaka-3.png": "e53443afe8ed3b0a5a6263ee509035ddf533e5d23a55867b2c3e76774d247280",
+      "frames/osaka-4.png": "5a7dd6c246a0d2ed19daa1725e9fae45138266e0d20ea4a42f11a58140f051d6",
+      "frames/osaka-5.png": "ab7e002d67de8ca39ee11c07920860f998096ba88c35af1dce41cbf467b903b9",
+      "frames/hanoi-1.png": "709ac1aaa091b2e819413b6e1c981d214f8e3ec0e5a911b349d49eb4a0bfe024",
+      "frames/hanoi-2.png": "3e315d2128ba8d89f3ce5dabc8de1c0cafbe75df6e6f9ff0ce9a760d67b23398",
+      "frames/hanoi-3.png": "fd6cf205f1478b16dc4cc08264ed408e84bbdaab8f6a4a68fab5a9572883e7fe",
+      "frames/hanoi-4.png": "9188dea025e8beacd09f7195a7cc77ff30fb3b0333bf9d8e3f52b8f7e847a99f",
+      "frames/hanoi-5.png": "eb890f2bc7c2f81642853de817ac0efccb84ad2fe5a47bccc29a3d580a5ab430",
+      "frames/amman-1.png": "7cfde5f60002753e0d14f58315ec1d793fd226e7a3fe712da88ac6e4a9b91388",
+      "frames/amman-2.png": "a4059c17a0eeb9352cab475a47466d50680eb162b61e848b3e8e8e73a31b1e53",
+      "frames/amman-3.png": "45977d6d68f781c7c1fc303bded3739efc09379d27cc0d418d8eb1072738154a",
+      "frames/amman-4.png": "e55289c719a592266e0323832e2eab762226d440a7690edd7359c0c6e56d52ad",
+      "frames/amman-5.png": "852e0fc7bdba6cb56ca46d911cb0ffab346ff27b3d5e3ab9c53bacabae4c3ff3",
+      "frames/accra-1.png": "be90ab4cc7ab1a3aff86f756d3031f502438143255430da88d504efb10335372",
+      "frames/accra-2.png": "a0d1bd37f5ca57b0a31e245a7faacf64d3f79a8f40994fa73de3cb0af526b26c",
+      "frames/accra-3.png": "b12f46e2600bfac3e6ec51c4efd74600edbc1da801f09ace9ec25c189fe4eb20",
+      "frames/accra-4.png": "3e0aba259d0645b43d35fab2122a78c5144d57f23e271482b308030d60acb0d5",
+      "frames/accra-5.png": "f3946a4ddd8f0d083b546d8ce6690e7b6dff611be6d5934a9b61507248a45eae",
+      "frames/rio-1.png": "83bcfb3c99e23e19df70021ee08f699a638f59a18319427af3f1ee24d30a79d6",
+      "frames/rio-2.png": "4f75d2e2fdcf8918aeae52e791f002169d855286251ae5ef04911221c477cc22",
+      "frames/rio-3.png": "f13b19cba81333e1390f5e9af7b06b30d68b9918738c089fb9328c2afc19ccae",
+      "frames/rio-4.png": "7cf4f149928ab4c78bfaf1200af0d96eac51f1997dc6005688b814884a6aaef8",
+      "frames/rio-5.png": "ca4e6823a6bd40dbc763e6aeafaf4c1b13fc26f04d6c1b75d0a629e9a1d069bb",
+      "frames/blacksburg-1.png": "79390732bcd5402150762b50b7e0e00e6c68e562b4dbe97b8e9af23b307cddb7",
+      "frames/blacksburg-2.png": "9d9baeb7eb76ee2a18bfa91baa3d43832baaa7ced6691518bc9ffcc95c03668f",
+      "frames/blacksburg-3.png": "d4562cbdd3fa3f785c8a0c2b76205796f3c531586ca73b4c25cf4394f29e2980",
+      "frames/blacksburg-4.png": "83272912275d4fe4e40026b416a0d91a7df2dfda216af05db2c4b10df55323eb",
+      "frames/blacksburg-5.png": "79073d4537706ee9cd288cdd2ad64c98fbde8d76826823665908984c29526e9b"
+    }
+  },
+  "plate": {
+    "pitch": 5.0,
+    "cells": 40,
+    "gap": 11.275,
+    "aperture": 0.44,
+    "mount": {
+      "az": 180,
+      "el": 90,
+      "roll": 0
+    },
+    "offset": [
+      -0.06979347031898708,
+      -0.8948275368653533
+    ]
+  }
+}

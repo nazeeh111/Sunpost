@@ -1,0 +1,17 @@
+{
+  "source_sha256": "4a71bb7e11d9c21cd639ad6df363a17e4e86607a8da18bfed0e2b9c06ca7a157",
+  "checker": "46c1b25828eb2d09643bab32c779b337760c70de4d09ae9553b72efa208dcb94",
+  "mode": "no-cache",
+  "extension": "nat",
+  "axioms": [],
+  "holes": false,
+  "standalone": "c7c8e628373cb0877aa63f50e71c5e3bfe615955a4f35087f8e6be4310a46a70",
+  "kernels": "both",
+  "claims": [
+    "overlap",
+    "impossible",
+    "arbitrary",
+    "pointwise-optimal",
+    "quota-optimal"
+  ]
+}

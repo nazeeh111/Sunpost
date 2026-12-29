@@ -1,0 +1,20 @@
+Sunpost verification
+Copyright 2026 Sunpost contributors
+
+The executable and build script are distributed under the Apache License
+2.0 in LICENSE. See also proof/NOTICE and runtime-notices.zip.
+
+WireWitness
+Copyright 2026 WireWitness contributors
+
+Rattle
+Copyright 2026 Anthropic PBC
+This product includes software developed at Anthropic PBC.
+
+rebuild.py and toolchain.lock.json adapt WireWitness's tools/cache_build.py,
+tools/bootstrap.py and toolchain.lock.json. The build script has been changed
+to take local inputs, run without the original project, check the Sunpost
+crate and record hashes. Its call table construction follows
+rattle/logic/linux/table/call_table.bzl at
+3237c1496bb7566637d2bacf51c67d8c984d4e56 in https://github.com/anthropics/rattle.
+The compiler, standard library cache and upstream checkout are separate inputs.

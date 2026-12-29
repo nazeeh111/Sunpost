@@ -1,0 +1,467 @@
+{
+  "unit": 10000000,
+  "phase_denominator": 1440,
+  "recipe": {
+    "values": [
+      0,
+      0,
+      0,
+      0,
+      491,
+      1544,
+      2896,
+      4292,
+      5737,
+      7089,
+      8034,
+      8669,
+      8896,
+      10000,
+      10000,
+      10000
+    ],
+    "scale": 10000,
+    "error": 998328,
+    "trials": [
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 100,
+        "error": 2434213
+      },
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 2434213
+      },
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 2434213
+      },
+      {
+        "segments": 2,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 2434213
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 100,
+        "error": 2415420
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 2396858
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 2394129
+      },
+      {
+        "segments": 2,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 2393960
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1060194
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1056086
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1055194
+      },
+      {
+        "segments": 3,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1054736
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1060194
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1056086
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1054194
+      },
+      {
+        "segments": 3,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1054001
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1195145
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1187812
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1187445
+      },
+      {
+        "segments": 4,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1187373
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1189851
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1151600
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1150173
+      },
+      {
+        "segments": 4,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1149800
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1040261
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1028612
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1026612
+      },
+      {
+        "segments": 5,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1026312
+      },
+      {
+        "segments": 5,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1040745
+      },
+      {
+        "segments": 5,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1023086
+      },
+      {
+        "segments": 5,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1020612
+      },
+      {
+        "segments": 5,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1020495
+      },
+      {
+        "segments": 6,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1063372
+      },
+      {
+        "segments": 6,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1056573
+      },
+      {
+        "segments": 6,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1055194
+      },
+      {
+        "segments": 6,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1054768
+      },
+      {
+        "segments": 6,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1060194
+      },
+      {
+        "segments": 6,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1040194
+      },
+      {
+        "segments": 6,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1036134
+      },
+      {
+        "segments": 6,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1035734
+      },
+      {
+        "segments": 8,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1033086
+      },
+      {
+        "segments": 8,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1033086
+      },
+      {
+        "segments": 8,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1033086
+      },
+      {
+        "segments": 8,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1033115
+      },
+      {
+        "segments": 8,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1059612
+      },
+      {
+        "segments": 8,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1023018
+      },
+      {
+        "segments": 8,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1019612
+      },
+      {
+        "segments": 8,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1019252
+      },
+      {
+        "segments": 10,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1024599
+      },
+      {
+        "segments": 10,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1020039
+      },
+      {
+        "segments": 10,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1018612
+      },
+      {
+        "segments": 10,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1018286
+      },
+      {
+        "segments": 10,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1023086
+      },
+      {
+        "segments": 10,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1013086
+      },
+      {
+        "segments": 10,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1011612
+      },
+      {
+        "segments": 10,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1011239
+      },
+      {
+        "segments": 12,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1025455
+      },
+      {
+        "segments": 12,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1010194
+      },
+      {
+        "segments": 12,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1005588
+      },
+      {
+        "segments": 12,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1005255
+      },
+      {
+        "segments": 12,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1025455
+      },
+      {
+        "segments": 12,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1005455
+      },
+      {
+        "segments": 12,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 1001288
+      },
+      {
+        "segments": 12,
+        "symmetric": false,
+        "scale": 100000,
+        "error": 1000928
+      },
+      {
+        "segments": 15,
+        "symmetric": true,
+        "scale": 100,
+        "error": 1028651
+      },
+      {
+        "segments": 15,
+        "symmetric": true,
+        "scale": 1000,
+        "error": 1009551
+      },
+      {
+        "segments": 15,
+        "symmetric": true,
+        "scale": 10000,
+        "error": 1008836
+      },
+      {
+        "segments": 15,
+        "symmetric": true,
+        "scale": 100000,
+        "error": 1008751
+      },
+      {
+        "segments": 15,
+        "symmetric": false,
+        "scale": 100,
+        "error": 1042134
+      },
+      {
+        "segments": 15,
+        "symmetric": false,
+        "scale": 1000,
+        "error": 1002134
+      },
+      {
+        "segments": 15,
+        "symmetric": false,
+        "scale": 10000,
+        "error": 998328
+      }
+    ]
+  },
+  "rattle": {
+    "records": 33882,
+    "program_sha256": "6a0678b97343532d86b1ecd6eedc9baf4e08b35236d6a30115e71e888533532f",
+    "expected_sha256": "dfeff3109bf6ae4be2867bf2ee5ebbbbcc81b89aacd78f308dceda836c626f07",
+    "checker_sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259",
+    "received_sha256": "dfeff3109bf6ae4be2867bf2ee5ebbbbcc81b89aacd78f308dceda836c626f07"
+  },
+  "source_sha256": "ae5f7c48a81228580b18aeccf51459524d9f20fa2a080b7b55e3884324420969",
+  "refined_sha256": {
+    "event-20.json": "a7e36b6b7b2937c4f2e38671084870471b5a63ae29a01e8a653e08632a3c0bf4",
+    "event-5.json": "846f00bdbda8345d5d58501d68a58d932fce6cae6082508b65193876bb674252",
+    "event-9.json": "796197141d015026c945c05b25597af6a91ba1b6c67de430a2a2b4e6c37c3c41"
+  }
+}

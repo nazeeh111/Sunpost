@@ -1,0 +1,19 @@
+{
+  "quantum": 67108864,
+  "budget": 8053063,
+  "price": 39733,
+  "unique_tiles": 18432,
+  "optimization": "independent",
+  "printed_tiles": 491520,
+  "pair_tests": 15,
+  "pair_obstructions": 0,
+  "partition_passes": 6,
+  "partition_tests": 6,
+  "response_passes": 108,
+  "response_tests": 108,
+  "program_sha256": "f72547727fdb1f29efbb27dadf978bcd0d381be1d25c9e684fafeada17675f2f",
+  "expected_sha256": "9863a09a3ef74cf9bcf0fef8c194f8e367e4af9a17e9e7f37f24500ba8333722",
+  "max_quantization_tv": 1.9302129911199453e-06,
+  "output_sha256": "9863a09a3ef74cf9bcf0fef8c194f8e367e4af9a17e9e7f37f24500ba8333722",
+  "verified_records": 18561
+}

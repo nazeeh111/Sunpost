@@ -1,0 +1,52 @@
+{
+  "origin": "Simulated only, unrelated to a physical gauge",
+  "new_windows": 16,
+  "active_tiles_unchanged": 3893760,
+  "max_svg_delta_mm": 2.9835248938070436e-07,
+  "max_pdf_delta_mm": 4.836666667884515e-05,
+  "pdf_sha256": "140b3e30b5cbba6e16bbf40fc1a9e2d2f5cc21104e40c743b1536af1f028e281",
+  "center_mm": [
+    0.043,
+    -0.034
+  ],
+  "twist_deg": 0.013,
+  "scale_ppm": 85.0,
+  "fit": {
+    "response": [
+      0.30311626785519513,
+      0.09025509404713536,
+      0.4164731421231337,
+      0.19543971085104606,
+      -0.40309401491942676,
+      -0.06809497958555652,
+      -0.33576324448514283,
+      -0.0049841367880909156
+    ],
+    "split_displacements_mm": [
+      0.052138713385193616,
+      0.015488926746748883,
+      0.07043658957692288,
+      0.03378874837746027,
+      -0.06830391275562545,
+      -0.011664749337317457,
+      -0.05749159320815424,
+      -0.0008514496545474785
+    ],
+    "radius_deg": 0.25,
+    "center_mm": [
+      0.042950511932565064,
+      -0.03396068786094644
+    ],
+    "twist_deg": 0.012986007738836687,
+    "scale_ppm": 84.8737695789335,
+    "rms_mm": 4.032169275871724e-07,
+    "front_translation_mm": [
+      -0.042950511932565064,
+      0.03396068786094644
+    ],
+    "front_rotation_deg": -0.012986007738836687,
+    "data_sha256": "a95185bc594b82a48b7514afd55fce580177212394b2311f68b8968619709671",
+    "origin": "supplied readings, acquisition unverified",
+    "axes": "screen right, down, clockwise about plate center"
+  }
+}

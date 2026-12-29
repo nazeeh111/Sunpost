@@ -1,0 +1,22 @@
+# The optical receipts compare files byte for byte on all platforms.
+* -text
+*.py linguist-language=Python
+*.npz binary
+*.woff2 binary
+*.gif binary
+*.pdf binary
+*.png binary
+*.zip binary
+*.stl binary
+verification/sunpost-check binary
+editions/** linguist-generated
+studies/** linguist-generated
+synchronized/checks/** linguist-generated
+synchronized/alignment/** linguist-generated
+synchronized/plate/** linguist-generated
+alignment/** linguist-generated
+calibration/*.svg linguist-generated
+Sunpost.html linguist-generated
+Tour.html linguist-generated
+Studio.html linguist-generated
+synchronized/Studio.html linguist-generated

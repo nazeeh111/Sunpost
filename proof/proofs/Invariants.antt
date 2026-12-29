@@ -1,0 +1,29 @@
+-- Copyright 2026 WireWitness contributors and Sunpost contributors
+-- SPDX-License-Identifier: Apache-2.0
+-- Modified for Sunpost. The I/O protocol transports independent optical decisions.
+from RattleGenerated.Prelude use ThisTarget
+mod invariants ⦃this_target : ThisTarget⦄ where
+
+from Rattle.sunpost.crate.given use compile-given, rows-given, encode-given, receive-given
+from Rattle.sunpost.specs use fold, rows as decode_frames, encode as write_words, Gathered
+from RattleGenerated.Prelude use [], ◌≡◌, length
+
+abbrev pub compile {𝓁} : compile-given {𝓁, _}
+compile = record {
+  loop-row = λ now. fold now.row-iterator now.bank ≡ fold now.program.now [];
+}
+
+abbrev pub rows {𝓁} : rows-given {𝓁, _}
+rows = record {
+  loop-frame = λ now. decode_frames now.frame-iterator now.program ≡ decode_frames now.frames.now [];
+}
+
+abbrev pub encode {𝓁} : encode-given {𝓁, _}
+encode = record {
+  loop-word = λ now. write_words now.word-iterator now.output ≡ write_words now.words.now [];
+}
+
+abbrev pub receive {𝓁} : receive-given {𝓁, _}
+receive = record {
+  loop-buffer = λ now. Gathered now.io.now now.input × (length now.buffer ≡ 8192);
+}

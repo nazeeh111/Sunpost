@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data: blob:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src data:; base-uri 'none'; form-action 'none'">
+<title>Sunpost · Studio</title>
+<style>
+/* %%OFL%% */
+@font-face{font-family:Inter;src:url(data:font/woff2;base64,%%FONT%%) format('woff2');font-style:normal;font-weight:100 900;font-display:swap}
+:root{--pad:clamp(16px,4vw,62px);--text:#f6f6f4;--soft:#b5b5b4;--quiet:#a2a2a0;--line:#2b2b2a;--warm:#f9c55f;--track:#1a1a19}
+*{box-sizing:border-box}body{background:#050505;color:var(--text);font:14px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;margin:0;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer;font-weight:530;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:36px;font-size:13px;border:0;background:#20201f;padding:7px 12px;border-radius:8px;white-space:nowrap}
+button:hover{background:#333331}button:disabled{opacity:.4;cursor:default}
+button:focus-visible,input:focus-visible,summary:focus-visible,canvas:focus-visible{outline:2px solid var(--warm);outline-offset:3px}
+button[aria-pressed=true]{background:#ededeb;color:#151514}
+button svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6;flex-shrink:0}
+[hidden]{display:none!important}h1,h2,h3,p,figure{margin:0}
+header,main{width:min(100%,1480px);margin:auto;padding:0 var(--pad)}
+header,.brand,.row,.actions,.bar,.summary,.foot,.modes,.editorTitle,.tray{display:flex;align-items:center;gap:10px}
+header,.row,.bar,.editorTitle{justify-content:space-between}header{height:68px;border-bottom:1px solid var(--line)}
+.brand{font-weight:650;font-size:20px;letter-spacing:-.048em}.brand svg{width:29px;height:29px}
+.brand span{font-size:14px;font-weight:500;color:var(--quiet);letter-spacing:-.02em}
+.actions{gap:6px}.plain{background:none;color:var(--soft)}.plain:hover{background:#20201f;color:white}
+#export{color:#191308;background:var(--warm);font-weight:620;padding-inline:16px;margin-left:10px}#export:hover{background:#ffda8a}
+main{padding-bottom:48px}.intro{margin:26px 0;flex-wrap:wrap;align-items:end}.intro p{color:var(--soft);margin-top:5px;font-size:13px}
+h1{font-size:clamp(24px,2.4vw,34px);line-height:1.2;font-weight:545;letter-spacing:-.05em}
+h2{font-size:17px;font-weight:560;letter-spacing:-.025em}h3{font-size:14px;font-weight:550;letter-spacing:-.02em}
+.modes{gap:2px;padding:4px;background:#171716;border-radius:10px;max-width:100%;overflow-x:auto;scrollbar-width:thin}
+.modes button{background:none;min-height:32px;padding:6px 14px;color:#c9c9c7}
+.modes button:hover{color:white}.modes button[aria-pressed=true]{background:#373735;color:white}
+.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3vw,54px);align-items:start}
+.editorTitle{min-height:40px;margin-bottom:10px;flex-wrap:wrap}.tray{gap:4px}.tray button{min-height:32px;padding:6px 9px;border-radius:7px}
+.tray .icon{padding-inline:8px}.tray .gap{width:1px;height:22px;background:var(--line);margin:0 4px}
+#input{display:block;touch-action:none;cursor:crosshair;width:100%;border-radius:6px;box-shadow:0 0 0 1px #323232}
+canvas{display:block;image-rendering:pixelated;max-width:100%;width:100%;background:#101010}
+.caption{color:var(--quiet);font-size:12px;margin-top:10px}.caption b{color:var(--text);font-weight:500}
+.operations{gap:4px;margin-top:8px;flex-wrap:wrap}.operations button{font-size:12px;padding:6px 8px;min-height:30px}
+.row.actions{justify-content:start}.outputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px 16px}
+.channel{display:block;text-align:left;min-width:0;padding:0;background:none;border-radius:4px;color:var(--soft);font-size:12px}
+.channel:hover{background:none;color:white}.channel canvas{border-radius:5px;box-shadow:0 0 0 1px #35322d}
+.channel.selected canvas{box-shadow:0 0 0 1.5px var(--warm)}
+.channel .row{margin-top:7px;gap:5px}.channel strong{font-weight:550;color:#eee;overflow:hidden;text-overflow:ellipsis}
+.channel output{color:var(--quiet);font-weight:450}.channel.selected strong{color:var(--warm)}
+.lightmix{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:10px;margin:6px 0}
+.lightmix button{font-size:12px;padding:3px 6px;min-height:28px}.lightmix output{font-size:12px;color:var(--warm);min-width:72px;text-align:right}
+.lightmix .inline{display:flex;align-items:center;gap:2px}
+.scrub{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px;margin-top:15px}
+input[type=range]{accent-color:var(--warm);width:100%;margin:0;cursor:pointer;height:22px}
+#clock{font-size:13px;white-space:nowrap}.muted{color:var(--quiet);font-size:12px}
+.reel{margin:24px 0 0;padding:19px 0 20px;border-top:1px solid var(--line)}
+.reel .row{flex-wrap:wrap}.reel .actions{flex-wrap:nowrap;gap:4px}.reel button{min-height:32px;padding:6px 10px;font-size:12px}
+#strip{display:grid;grid-template-columns:repeat(var(--cols),minmax(86px,1fr));gap:12px;padding:5px 2px;margin-top:10px;overflow:auto;scrollbar-width:thin}
+#strip button{text-align:left;padding:0;background:none;color:var(--quiet);display:block;min-width:0}
+#strip canvas{border-radius:4px;margin-bottom:7px;box-shadow:0 0 0 1px var(--line)}
+#strip button[aria-pressed=true] canvas{box-shadow:0 0 0 1.5px var(--warm)}
+#strip button[aria-pressed=true]{color:var(--warm)}
+#strip button:hover{color:white}
+#strip button span{display:flex;justify-content:space-between;gap:4px;font-size:11px;overflow:hidden}
+.summary{display:grid;padding:24px 0;grid-template-columns:minmax(94px,136px) 1.05fr 1fr;gap:28px;border-top:1px solid var(--line)}
+.summary canvas{border:1px solid #353535;border-radius:4px}.summary p{max-width:54ch;margin-top:8px;line-height:1.62;color:var(--soft);font-size:13px}
+.summary strong{font-size:22px;letter-spacing:-.04em;font-weight:510}
+.foot{border-top:1px solid var(--line);padding:16px 0;color:var(--soft);font-size:12px;align-items:start}
+details{flex:1}summary{cursor:pointer;font-size:13px;color:white;min-height:32px}
+details p{max-width:96ch;margin:10px 0 0}#message{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);z-index:10;background:#f6f6f3;color:#151515;border-radius:9px;font-size:13px;font-weight:530;padding:11px 16px;box-shadow:0 4px 30px #0009;max-width:90vw;min-width:min(300px,90vw);text-align:center}
+#message:empty{display:none}
+@media(max-width:1120px){.intro{margin:20px 0}.editorTitle h2{font-size:16px}.desk{gap:26px}.tray .tooltext{display:none}.tray button{padding:7px}.intro p{font-size:12px}.outputs{gap:14px}}
+@media(max-width:870px){.desk{grid-template-columns:minmax(0,1fr);gap:22px}.reel{margin-top:19px}.summary{grid-template-columns:96px 1fr;gap:20px}.summary div:last-child{grid-column:1/-1}.brand span{display:none}.intro{align-items:start}.modes{margin-top:5px}.tray .tooltext{display:initial}}
+@media(max-width:580px){header{height:auto;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;gap:8px}.brand{font-size:18px}.brand svg{width:24px;height:24px}.brand span{display:inline}
+header .actions{width:100%;justify-content:space-between}header button{font-size:12px;padding:7px}#export{margin-left:auto;padding-inline:12px}
+h1{font-size:24px}.intro{margin:16px 0}.modes{width:100%}.modes button{font-size:12px;padding:6px 9px;flex:1}
+.tray .tooltext{display:none}.tray{gap:3px}.editorTitle{gap:5px}.editorTitle h2{font-size:14px}
+.operations{gap:2px}.outputs{gap:14px 12px}.channel{font-size:11px}.channel output{font-size:10px}.foot{display:block}.summary strong{font-size:20px}.summary p{font-size:12px}#strip{gap:9px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11 16 4l13 7-13 7zM3 16l13 7 13-7M3 21l13 7 13-7"/></g><circle cx="16" cy="11" r="2.6" fill="currentColor"/></svg>Sunpost <span>Studio</span></div>
+<div class="actions"><button class="plain" id="open">Open draft</button><button class="plain" id="save">Save draft</button>
+<button id="export"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 12v5h14v-5"/></svg>Export print kit</button></div>
+</header>
+<main>
+<noscript>Enable JavaScript in a local browser to draw and compile the film.</noscript>
+<div class="intro row"><div><h1 id="title">The lighthouse</h1><p id="subtitle">One plate, three cities and a picture for cloudy skies.</p></div>
+<div class="modes" id="cities" role="group" aria-label="Choose a reel or the shared image"></div></div>
+<div class="desk">
+<section>
+<div class="editorTitle"><h2 id="editTitle">Source frame</h2>
+<div class="tray" role="group" aria-label="Drawing tools">
+<button aria-pressed="true" id="draw" title="Draw [B]" aria-label="Draw"><svg viewBox="0 0 20 20"><path d="m4 12 9-9 4 4-9 9-5 1 1-5m7-7 4 4"/></svg><span class="tooltext">Draw</span></button>
+<button aria-pressed="false" id="erase" title="Erase [E]" aria-label="Erase"><svg viewBox="0 0 20 20"><path d="M9 16H6l-4-4 9-10 6 5-8 9M6 8l6 5m-3 3h9"/></svg><span class="tooltext">Erase</span></button>
+<span class="gap"></span>
+<button class="icon" id="undo" title="Undo" aria-label="Undo" disabled><svg viewBox="0 0 20 20"><path d="m8 4-5 5 5 5M4 9h8q5 0 5 6"/></svg></button>
+<button class="icon" id="redo" title="Redo" aria-label="Redo" disabled><svg viewBox="0 0 20 20"><path d="m12 4 5 5-5 5m4-5H8q-5 0-5 6"/></svg></button>
+<button id="image" title="Import one or more images"><svg viewBox="0 0 20 20"><rect x="2.5" y="3" width="15" height="14" rx="2"/><path d="M3 14l4-4 3 3 3-4 4 5"/><circle cx="7" cy="7" r="1"/></svg>Import</button>
+</div></div>
+<canvas id="input" tabindex="0" role="img" aria-label="Editable source pixels. Use the arrow keys to move and Space to toggle."></canvas>
+<div class="row caption"><span id="where"></span><span id="count"></span></div>
+<div class="operations actions"><button class="plain" id="copy">Copy frame</button><button class="plain" id="paste" disabled>Paste</button><button class="plain" id="invert">Invert</button><button class="plain" id="empty">Clear</button><button class="plain" id="restore">Restore frame</button></div>
+</section>
+<section><div class="editorTitle"><h2>Through the film</h2><div class="tray">
+<button id="play"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4v12l10-6z"/></svg><span>Play</span></button></div></div>
+<div id="outputs" class="outputs"></div>
+<div class="scrub"><input id="time" type="range" value="0" step="1" aria-label="Playback time"><output id="clock"></output></div>
+<div class="lightmix">
+<button id="noBeam" class="plain" title="Use the overcast field">Overcast</button>
+<input id="mix" type="range" min="0" max="1000" step="1" value="1000" aria-label="Weight of the clear sun preset">
+<div class="inline"><button class="plain" id="fullBeam" title="Use the full direct field">Clear sun</button><output id="sunWeight">100% sun</output></div>
+</div>
+<p class="muted" id="readout"></p></section>
+</div>
+<section class="reel"><div class="row"><h2 id="reelTitle">Frames</h2><span class="muted" id="frameNote"></span></div>
+<div id="strip"></div></section>
+<section class="summary">
+<canvas id="pixel" aria-label="Transmitting tiles for the selected pixel" role="img"></canvas>
+<div><h3 id="address">One pixel</h3><strong id="holes"></strong><p id="pairNote"></p></div>
+<div><h3>Lighting assumptions</h3><p id="conditions"></p><p>The overcast view has its own exposure. Each picture is a simulation of the unbuilt plate.</p></div>
+</section>
+<div class="foot">
+<details><summary>How to edit and print</summary>
+<p>Select a city or Overcast. Draw with a pointer or touch. Shift reverses the tool. On the canvas, use arrows and Space to toggle a pixel. Use [ and ] to change frames. Undo works across frames.</p>
+<p>Import still PNG, JPEG or WebP files to replace frames starting at the selected one. Images fit within the grid. Transparent areas become black. Multiple files are placed in filename order. The simulator shows a separately computed light response for every screen. Edits stay in this tab until you save a draft.</p>
+<p>The ZIP includes matched SVG positives, alignment marks, spacer files, support dimensions, a schedule and the edited artwork. Read BUILD.md before printing. All copies need the same local orientation, air gap and diffusing screen. Never look or aim a camera through the films at the Sun.</p>
+<p>The lower slider mixes the two modeled light fields for every city. Near Overcast it moves in very small steps so you can test weak direct light. The overcast reference always shows the shared diffuse picture. The display scale adapts with the light. These preview controls leave the exported film unchanged.</p>
+<p>The plate geometry and schedule stay fixed in Studio. Use the Python compiler to change locations or dates, generate PDF positives, and run independent checks on your new film.</p>
+</details>
+<span>Sunpost Studio · Research edition</span></div>
+</main>
+<input hidden type="file" accept=".json,application/json" id="file">
+<input hidden type="file" accept="image/png,image/jpeg,image/webp" multiple id="images">
+<div role="status" id="message" aria-live="polite"></div>
+<script id="edition" type="application/json">%%DATA%%</script>
+<script>
+%%PRESS%%
+</script>
+<script>
+%%CONTROL%%
+</script>
+</body></html>

@@ -1,0 +1,16 @@
+{
+  "fabrication/BUILD.md": "cf285aa088ec676972c6ddbcb009f256d65ea89f36b4f5979049ff19081620a2",
+  "fabrication/base.svg": "406dd78c6804c041491dd23769774237e4cfbaa9b87a48bc1f8fbb416e29c38f",
+  "fabrication/film-pair.pdf": "0a87d5a4cf72ea82e1acfcfca6e2962daf20227a752d6ec1b6f783902dd436d1",
+  "fabrication/front.svg": "bcfc23e0fd2baf7bca360977be35a1a3229dca62978af5078bc18d2ce1fe6381",
+  "fabrication/rear.svg": "6e088e3ecc5ef9b7cfbbed5722e66f6584098cd178cc917bc939862111e1e858",
+  "fabrication/seats.csv": "20fd7d3f14622b18667afa09405e18062fb45f891d8f51bc3b9a6bed449845d6",
+  "fabrication/spacer.dxf": "e93e29ea4354ccea6f228fd14ce8c4a8730efbe8ef4fa4b42200ffad8988d3b0",
+  "fabrication/spacer.stl": "19958f974893d4413e45d66cd3cf8106a768885ad5ddbbd7a23f7d93abc0e6fc",
+  "plan.json": "ca4a89c1ef3ea3bcc0b54509013fabaf93f4ebb796a89a26b75be18a85bc0803",
+  "plate.npz": "7b9c24ece185253e74bfd61c4d18d26394f6e106c27032ef0341edf3258cd582",
+  "rattle.json": "ef48833adfc3c5f039d29af1b6b5a9759c949f963d48c1a9268e7763b7dce7eb",
+  "report.json": "50a730f1550a62aff94e618981b4d7336db0101bbfd25f62cf75533bc1c8579b",
+  "schedule.csv": "020963992bb2e2ce58b279d9efeded0e97dec5b8ec2bdfaabf10280a17ccd6ae",
+  "viewer.html": "87ff52e16473abdfd3aa36e8b61f5145f7c5644ddaeca90da44ff1cee4baa2aa"
+}

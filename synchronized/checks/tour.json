@@ -1,0 +1,213 @@
+{
+  "scope": "Numeric engine and mocked events, no browser",
+  "handlers": [
+    "startup",
+    "longitude slider",
+    "fixed UTC",
+    "season",
+    "reset",
+    "typed coordinate",
+    "map drag",
+    "keyboard",
+    "fractional minute",
+    "playback",
+    "CSV"
+  ],
+  "csv_rows": 21,
+  "cases": [
+    {
+      "config": {
+        "turn": 0,
+        "day": 0,
+        "track": true,
+        "minute": 36
+      },
+      "worst_time_s": 0.0,
+      "worst_angle_deg": 1.7053025658242404e-13,
+      "worst_luminance_cd": 4.192202140984591e-13,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": 149.1393,
+        "day": 0,
+        "track": true,
+        "minute": 12
+      },
+      "worst_time_s": 0.000338,
+      "worst_angle_deg": 2.842170943040401e-14,
+      "worst_luminance_cd": 3.765876499528531e-13,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": 105,
+        "day": 0,
+        "track": false,
+        "minute": 36
+      },
+      "worst_time_s": 0.0,
+      "worst_angle_deg": 5.684341886080802e-14,
+      "worst_luminance_cd": null,
+      "states": [
+        "outside",
+        "behind",
+        "night"
+      ]
+    },
+    {
+      "config": {
+        "turn": -179.998,
+        "day": 0,
+        "track": true,
+        "minute": 72
+      },
+      "worst_time_s": 6e-05,
+      "worst_angle_deg": 1.7053025658242404e-13,
+      "worst_luminance_cd": 2.886579864025407e-13,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": 180,
+        "day": 0,
+        "track": true,
+        "minute": 0
+      },
+      "worst_time_s": 0.000133,
+      "worst_angle_deg": 1.4210854715202004e-13,
+      "worst_luminance_cd": 3.836930773104541e-13,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": -180,
+        "day": 0,
+        "track": true,
+        "minute": 48
+      },
+      "worst_time_s": 0.000133,
+      "worst_angle_deg": 5.6168119044741616e-09,
+      "worst_luminance_cd": 2.1918040715718234e-09,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": -80,
+        "day": 7,
+        "track": true,
+        "minute": 16.5
+      },
+      "worst_time_s": 0.000351,
+      "worst_angle_deg": 1.7053025658242404e-13,
+      "worst_luminance_cd": 3.609557097661309e-12,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": 40,
+        "day": 182,
+        "track": true,
+        "minute": 31
+      },
+      "worst_time_s": 0.000163,
+      "worst_angle_deg": 2.842170943040401e-14,
+      "worst_luminance_cd": 5.400124791776761e-13,
+      "states": [
+        "outside",
+        "grazing",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": 12.81,
+        "day": 0,
+        "track": false,
+        "minute": 55
+      },
+      "worst_time_s": 0.0,
+      "worst_angle_deg": 5.684341886080802e-14,
+      "worst_luminance_cd": 9.485745522397337e-13,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": 10,
+        "day": -30,
+        "track": true,
+        "minute": 36
+      },
+      "worst_time_s": 0.000448,
+      "worst_angle_deg": 3.6494718358426326e-09,
+      "worst_luminance_cd": 7.097945342593448e-09,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": -110,
+        "day": -1,
+        "track": true,
+        "minute": 6.25
+      },
+      "worst_time_s": 9.1e-05,
+      "worst_angle_deg": 1.7763568394002505e-13,
+      "worst_luminance_cd": 2.3518964553659316e-12,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    },
+    {
+      "config": {
+        "turn": 50,
+        "day": 1,
+        "track": true,
+        "minute": 72
+      },
+      "worst_time_s": 0.000183,
+      "worst_angle_deg": 1.7053025658242404e-13,
+      "worst_luminance_cd": 3.410605131648481e-13,
+      "states": [
+        "modeled",
+        "modeled",
+        "modeled"
+      ]
+    }
+  ],
+  "html_hash": "ec7f900c5056e0239b02a52a9b820c8954f023db14054518de29620477673a4a",
+  "plate": "1f4012f6862776b71389e99b38b2a81512e454efee6baef26f39bdf6e5a61602"
+}
