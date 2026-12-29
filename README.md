@@ -5,13 +5,13 @@ relative to local true north and level. In Reykjavík a whale dives, in Lisbon
 a sailboat crosses the river, in Dakar a bird comes home. With a fully diffuse
 sky all three can show the same lighthouse.
 
-**[Download the complete kit](https://github.com/nazeeh111/Sunpost/releases/download/v0.1.0/Sunpost-0.1.0.zip)** · [Illustrated field guide](Sunpost.pdf) · [Results and assumptions](docs/validation.md)
+**[Download the complete kit](https://github.com/nazeeh111/Sunpost/archive/refs/tags/v0.1.0.zip)** · [Illustrated field guide](Sunpost.pdf) · [Results and assumptions](docs/validation.md)
 
-For an instant demo, download [Tour.html](https://github.com/nazeeh111/Sunpost/releases/download/v0.1.0/Tour.html),
-[the editor](https://github.com/nazeeh111/Sunpost/releases/download/v0.1.0/Studio-synchronized.html)
-or [the ten-design simulator](https://github.com/nazeeh111/Sunpost/releases/download/v0.1.0/Sunpost.html)
-and open the saved file in a browser. Each works offline. The GitHub file
-view displays the source code.
+Extract the ZIP and open [Tour.html](Tour.html) in a browser. Press **Play**.
+Try [the editor](synchronized/Studio.html) to draw your own story or
+[the simulator](Sunpost.html) to compare ten designs. Each page works
+offline. For a single page, open the file on GitHub and use **Download raw
+file**. Save it with the `.html` extension before opening it.
 
 ![Computed screen readings in three cities as the light changes](docs/media/Lighthouse.gif)
 
@@ -103,7 +103,7 @@ sunpost tour synchronized/plate --track 2 --longitude 140 --zone Asia/Tokyo
 python -m pytest -q
 ```
 
-The second install adds test tools. In a Git checkout, use
+The second install adds test tools. To develop from source, use
 `python -m pip install ".[test]"` in place of both installs. The JavaScript
 pages and guide can be used without Python.
 

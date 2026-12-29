@@ -6,8 +6,8 @@
    follows the synchronized film, [Studio](../synchronized/Studio.html) edits it,
    and [Sunpost](../Sunpost.html) compares the ten main runs. No service or
    account is required. A Git-hosted HTML source page cannot run the simulator
-   inline. Download the release assets first.
-2. Extract the [complete kit](https://github.com/nazeeh111/Sunpost/releases/download/v0.1.0/Sunpost-0.1.0.zip).
+   inline. Save the raw file locally or extract it from the ZIP.
+2. Extract the [complete kit](https://github.com/nazeeh111/Sunpost/archive/refs/tags/v0.1.0.zip).
    It contains source, tests, artwork, fabrication and experiment files,
    the guide, the optional Linux verification program and a pure Python
    wheel inside `downloads`. Start with [the command guide](usage.md).
@@ -33,22 +33,20 @@ library and the Rattle build environment are not bundled.
 
 ## Integrity
 
-Use SHA-256 on the downloaded products and on the files inside a kit.
-On macOS replace `sha256sum` by `shasum -a 256`. Run the outer check
-in the directory containing all eight assets. For a single product,
-compare its digest with the corresponding entry.
+Choose **Source code (zip)** on the [release page](https://github.com/nazeeh111/Sunpost/releases/tag/v0.1.0).
+This is the complete kit. Extract it and open a terminal in the folder
+with `README.md`. Check the files before installing or running anything.
+On macOS replace `sha256sum` with `shasum -a 256`.
 
 ```sh
-sha256sum -c SHA256SUMS
-unzip Sunpost-0.1.0.zip
-cd Sunpost
 sha256sum -c FILES.sha256
 ```
 
-The internal file list covers every other member, including the wheel.
-A checksum detects a changed download relative to its list. For a trust
-decision compare with an independently obtained release or a reviewed
-source checkout. Review the [proof guide](proof.md) and the
+The internal file list covers every other file, including the Python
+wheel. [GitHub generates the archive](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives)
+and may change its compression. Compare the extracted files. For independent
+verification compare the commit ID, then check `FILES.sha256` against the
+digest in the release notes. A checksum detects changes relative to its list. Review the [proof guide](proof.md) and the
 [notices](../NOTICE.md) before using the optional executable.
 
 ## Which test supports which result?
@@ -95,15 +93,20 @@ to emit the flat pure-Python wheel, with an integrity RECORD and an entry
 point. Standard source installation uses the separate setuptools backend.
 
 ```sh
-python -m pip install wheel packaging
+python -m pip install wheel packaging pypdf Pillow
 python tools/release.py --work package-work --out package-drop
 python tools/validate_release.py package-drop
+(cd package-drop && sha256sum -c SHA256SUMS)
 ```
 
 The distribution validator checks the hashes of the products and every
 archive member against its source. It also verifies wheel metadata,
 resources and RECORD, links in Markdown, experiment identities, PDF
 structure and frame counts. It never publishes or installs the products.
+`SHA256SUMS` covers the seven local products in `package-drop`. The local
+ZIP contains the same files as the tagged GitHub ZIP in a folder named
+`Sunpost`. Use `python tools/validate_release.py package-drop --compare-zip
+path/to/tagged.zip` to compare contents across the two container formats.
 
 The release wheel was installed in a fresh environment with the listed
 scientific libraries already available and no package downloads. The

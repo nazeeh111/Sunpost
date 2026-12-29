@@ -16,7 +16,7 @@ dist/
 /reviews/replay.md
 /studies/relay-hold.json
 /tools/hood-build.md
-/downloads/
-/FILES.sha256
+/downloads/*
+!/downloads/sunpost_optics-0.1.0-py3-none-any.whl
 .env
 .env.*

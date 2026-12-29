@@ -136,9 +136,11 @@ def links(files):
             url = urlsplit(href)
             if url.scheme:
                 assert url.scheme in ("http", "https") and url.netloc
-                if url.path.startswith("/nazeeh111/Sunpost/releases/download/"):
-                    assert url.path.split("/")[-1] in {*PAGES, GUIDE, WHEEL, SOURCE, "SHA256SUMS"}
-                    assert f"/v{VERSION}/" in url.path
+                if url.netloc == "github.com" and url.path.startswith("/nazeeh111/Sunpost/"):
+                    assert url.path in {
+                        f"/nazeeh111/Sunpost/archive/refs/tags/v{VERSION}.zip",
+                        f"/nazeeh111/Sunpost/releases/tag/v{VERSION}",
+                    }, href
                 external += 1
                 continue
             target = (f.parent / unquote(url.path)).resolve() if url.path else f
@@ -254,6 +256,39 @@ def media(files):
     return dict(guide_pages=len(pdf.pages), source_links=len(links), gif_frames=frames)
 
 
+def compare_zip(reference, other):
+    """Check a tagged ZIP against an already validated local release.
+
+    Accept a different containing folder, order, timestamps, permissions and
+    compression. Inspect every file in memory, without extracting anything.
+    """
+    with ZipFile(reference) as local, ZipFile(other) as remote:
+        expected = {info.filename.removeprefix(SUNPOST): info for info in local.infolist()}
+        roots, names, seen = set(), set(), set()
+        directories = set()
+        for name in expected:
+            directories.update(str(p) for p in PurePosixPath(name).parents if str(p) != ".")
+        for info in remote.infolist():
+            path = valid_name(info.filename.removesuffix("/"))
+            if path in names or (info.external_attr >> 16) & 0o170000 == 0o120000:
+                raise ValueError(f"Duplicate path or symlink {path}")
+            names.add(path)
+            root, _, name = path.partition("/")
+            roots.add(root)
+            if info.is_dir():
+                if name and name not in directories:
+                    raise ValueError(f"Unexpected directory {name}")
+                continue
+            if name not in expected or name in seen or info.file_size != expected[name].file_size:
+                raise ValueError(f"Unexpected, duplicated or resized file {path}")
+            if remote.read(info) != local.read(expected[name]):
+                raise ValueError(f"Content mismatch {name}")
+            seen.add(name)
+        if len(roots) != 1 or seen != set(expected):
+            raise ValueError("A single complete project folder is required")
+        return len(seen)
+
+
 def verify(folder):
     if not __debug__:
         raise ValueError("Run Python with assertions enabled")
@@ -291,5 +326,9 @@ def verify(folder):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("folder", type=Path)
+    p.add_argument("--compare-zip", type=Path, help="Also compare a downloaded source ZIP")
     args = p.parse_args()
-    print(json.dumps(verify(args.folder), indent=2))
+    result = verify(args.folder)
+    if args.compare_zip:
+        result["matching_files"] = compare_zip(args.folder / SOURCE, args.compare_zip)
+    print(json.dumps(result, indent=2))
