@@ -1,0 +1,35 @@
+{
+  "title": "Meridian / Bloom and passage",
+  "size": [
+    18,
+    10
+  ],
+  "config": {
+    "latitude_mdeg": [
+      31500,
+      37500
+    ],
+    "minutes": [
+      -120,
+      -60,
+      0,
+      60,
+      120
+    ]
+  },
+  "north": [
+    "frames/meridian-north-1.png",
+    "frames/meridian-north-2.png",
+    "frames/meridian-north-3.png",
+    "frames/meridian-north-4.png",
+    "frames/meridian-north-5.png"
+  ],
+  "south": [
+    "frames/meridian-south-1.png",
+    "frames/meridian-south-2.png",
+    "frames/meridian-south-3.png",
+    "frames/meridian-south-4.png",
+    "frames/meridian-south-5.png"
+  ],
+  "strip": true
+}

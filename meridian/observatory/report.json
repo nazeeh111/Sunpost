@@ -1,0 +1,121 @@
+{
+  "geometric": {
+    "interval_mdeg": 1000,
+    "north_boxes": 4230,
+    "reflected_boxes": 4230,
+    "min_cos_ppb": 366683989,
+    "minimum_required_elevation_deg": 20,
+    "limits_um": [
+      [
+        -4357,
+        4357
+      ],
+      [
+        391,
+        7594
+      ]
+    ],
+    "minimum_excess_nm": [
+      1000,
+      1000,
+      2000,
+      1000
+    ],
+    "nearest_foreign_ray_margin_um": [
+      5,
+      8
+    ],
+    "isolated": true,
+    "boxes_sha256": "8b15014d94d59a0171ba86e98d736588fa6195540add234f6eb987d45129e8b4",
+    "geometry": {
+      "half_um": [
+        340,
+        310
+      ],
+      "extent_um": [
+        4777,
+        7984
+      ],
+      "pitch_um": [
+        14440,
+        17620
+      ],
+      "cuts": [
+        [
+          -2336668,
+          -96
+        ],
+        [
+          -785133,
+          -9
+        ],
+        [
+          785128,
+          9
+        ],
+        [
+          2336476,
+          96
+        ]
+      ]
+    },
+    "open_fraction": 0.001657019063579853
+  },
+  "spill": {
+    "wavelength_nm": [
+      430,
+      700
+    ],
+    "axis": [
+      {
+        "fresnel_ppb": 31109263,
+        "obliquity_ppb": 7273777,
+        "D_upper_ppb": 16993138
+      },
+      {
+        "fresnel_ppb": 40131820,
+        "obliquity_ppb": 7083449,
+        "D_upper_ppb": 27371096
+      }
+    ],
+    "miss_ppb": 85598309,
+    "minimum_hit_ppb": 914401691,
+    "arbitrary_binary_frames": 10
+  },
+  "ten_percent": true,
+  "nominal_sky": {
+    "slot_weights": [
+      0.06439996195096469,
+      0.06786225361059005,
+      0.06355651551181027,
+      0.06785583376166994,
+      0.06440657263897646,
+      0.06439996195096469,
+      0.06786225361059005,
+      0.06355651551181027,
+      0.06785583376166994,
+      0.06440657263897646
+    ],
+    "transmitted": 0.9092975638948448
+  },
+  "lighting": {
+    "direct_lux": 85000,
+    "diffuse_lux": 9000,
+    "viewer_lux": 10,
+    "clear": 0.88,
+    "optical_density": 4.2,
+    "transmit": 0.48,
+    "reflect": 0.3
+  },
+  "sufficient": {
+    "contrast": 3.0,
+    "normal_direct_lux": 85000,
+    "min_incidence_cos": 0.366683989,
+    "minimum_entry": 0.7225217932944463,
+    "minimum_fill": 0.001536657223439745,
+    "max_diffuse_lux_with_zero_viewer": 3710.4207106429703,
+    "max_viewer_lux_at_given_diffuse": -10.54044967793307,
+    "diffuse_lux": 9000,
+    "passes": false
+  }
+}

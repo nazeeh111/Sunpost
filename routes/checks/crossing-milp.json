@@ -1,0 +1,304 @@
+{
+  "scipy": "1.18.1",
+  "method": "HiGHS MILP with dense tile occupancy",
+  "step_min": 5,
+  "best": [
+    60,
+    175,
+    23
+  ],
+  "profiles": [
+    {
+      "profile": 0,
+      "variables": 328,
+      "distinct_tile_constraints": 650,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 1,
+      "variables": 328,
+      "distinct_tile_constraints": 1171,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 2,
+      "variables": 328,
+      "distinct_tile_constraints": 848,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 3,
+      "variables": 328,
+      "distinct_tile_constraints": 572,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 4,
+      "variables": 328,
+      "distinct_tile_constraints": 1220,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 5,
+      "variables": 328,
+      "distinct_tile_constraints": 1043,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 6,
+      "variables": 328,
+      "distinct_tile_constraints": 767,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 7,
+      "variables": 328,
+      "distinct_tile_constraints": 1512,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 8,
+      "variables": 328,
+      "distinct_tile_constraints": 524,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 9,
+      "variables": 328,
+      "distinct_tile_constraints": 1093,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 10,
+      "variables": 328,
+      "distinct_tile_constraints": 909,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 11,
+      "variables": 328,
+      "distinct_tile_constraints": 679,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 12,
+      "variables": 328,
+      "distinct_tile_constraints": 1330,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 13,
+      "variables": 328,
+      "distinct_tile_constraints": 502,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 14,
+      "variables": 328,
+      "distinct_tile_constraints": 1001,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 15,
+      "variables": 328,
+      "distinct_tile_constraints": 803,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 16,
+      "variables": 328,
+      "distinct_tile_constraints": 652,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 17,
+      "variables": 328,
+      "distinct_tile_constraints": 1151,
+      "status": 0,
+      "feasible": true,
+      "objective": [
+        80,
+        250,
+        17
+      ],
+      "shifts": [
+        -80,
+        25,
+        80,
+        -20,
+        -25,
+        20,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "profile": 18,
+      "variables": 328,
+      "distinct_tile_constraints": 823,
+      "status": 0,
+      "feasible": true,
+      "objective": [
+        90,
+        280,
+        18
+      ],
+      "shifts": [
+        -90,
+        -25,
+        90,
+        -25,
+        25,
+        25,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "profile": 19,
+      "variables": 328,
+      "distinct_tile_constraints": 491,
+      "status": 2,
+      "feasible": false
+    },
+    {
+      "profile": 20,
+      "variables": 328,
+      "distinct_tile_constraints": 980,
+      "status": 0,
+      "feasible": true,
+      "objective": [
+        80,
+        250,
+        20
+      ],
+      "shifts": [
+        -80,
+        25,
+        80,
+        -20,
+        -25,
+        20,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "profile": 21,
+      "variables": 328,
+      "distinct_tile_constraints": 654,
+      "status": 0,
+      "feasible": true,
+      "objective": [
+        90,
+        280,
+        21
+      ],
+      "shifts": [
+        -90,
+        -25,
+        90,
+        -25,
+        25,
+        25,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "profile": 22,
+      "variables": 318,
+      "distinct_tile_constraints": 648,
+      "status": 0,
+      "feasible": true,
+      "objective": [
+        75,
+        230,
+        22
+      ],
+      "shifts": [
+        -75,
+        -25,
+        75,
+        -15,
+        25,
+        15,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "profile": 23,
+      "variables": 328,
+      "distinct_tile_constraints": 1049,
+      "status": 0,
+      "feasible": true,
+      "objective": [
+        60,
+        175,
+        23
+      ],
+      "shifts": [
+        -5,
+        20,
+        60,
+        -60,
+        -20,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "profile": 24,
+      "variables": 292,
+      "distinct_tile_constraints": 543,
+      "status": 0,
+      "feasible": true,
+      "objective": [
+        65,
+        190,
+        24
+      ],
+      "shifts": [
+        -65,
+        20,
+        65,
+        -10,
+        -20,
+        10,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "profile": 25,
+      "feasible": false,
+      "empty_frame": 4
+    }
+  ]
+}

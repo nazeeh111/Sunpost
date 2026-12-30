@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>Sunpost · Fieldbook</title>
+<style>
+@font-face{font-family:Inter;src:url(data:font/woff2;base64,%%FONT%%) format("woff2");font-weight:100 900;font-display:swap}
+:root{--paper:#f5f4ee;--white:#fffefa;--ink:#162d30;--dim:#506364;--teal:#08685b;--teal2:#ddefe7;--line:#d8dbd2;--rule:#e7e7df;--sun:#ffbb4f;--rust:#a04320;--night:#102828;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;font-size:14px;line-height:1.48;min-width:288px}main,.bar{max-width:1460px;margin:auto;padding:0 clamp(16px,4vw,66px)}main{padding-bottom:40px}
+h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(1.45rem,2.2vw,2.05rem);line-height:1.18;font-weight:630;letter-spacing:-.05em}h2{font-size:1.12rem;line-height:1.25;letter-spacing:-.035em;font-weight:650}h3{font-size:.96rem;line-height:1.3;font-weight:630;letter-spacing:-.018em}
+small,.quiet,.hint{font-size:.8rem;line-height:1.5;color:var(--dim)}.hint{margin-top:7px}strong{font-weight:640}code,.numbers,time{font-variant-numeric:tabular-nums}code{font-family:var(--mono);background:#eeefe8;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}label{display:block}button,input,select,textarea{font:inherit;color:inherit;max-width:100%}button,select,input[type=range],input[type=checkbox],summary{cursor:pointer;touch-action:manipulation}
+button,.file-button{display:inline-flex;align-items:center;justify-content:center;gap:.5em;border:1px solid var(--line);background:var(--white);font-weight:550;font-size:.82rem;letter-spacing:-.01em;line-height:1.25;padding:10px 14px;border-radius:9px;min-height:38px;transition:background .13s,border-color .13s}
+button:hover:not(:disabled),.file-button:hover{background:#ebeee7;border-color:#adb7aa}button:active:not(:disabled){transform:translateY(1px)}button:disabled{opacity:.45;cursor:default}
+button.primary{background:var(--teal);border-color:var(--teal);color:white}button.primary:hover:not(:disabled){background:#075245;border-color:#075245}
+button.text{border-color:transparent;background:transparent;color:var(--teal);padding:6px 5px;min-height:32px}button.text:hover:not(:disabled){background:var(--teal2);border-color:transparent}
+button.danger{color:#9b3416}button.icon{min-width:35px;padding:7px;min-height:35px}button.small{padding:7px 10px;min-height:32px;font-size:.78rem}
+input:not([type=checkbox],[type=range],[type=file]),select,textarea{border:1px solid #c9d2c8;border-radius:7px;background:#fff;padding:9px 10px;min-height:38px;line-height:1.3;width:100%;min-width:0;font-variant-numeric:tabular-nums}
+input[type=checkbox],input[type=range]{accent-color:var(--teal);vertical-align:middle}input[type=checkbox]{width:16px;height:16px;margin:0 6px 0 0}input[type=range]{margin:0;width:100%;height:26px}textarea{resize:vertical;min-height:85px;font-family:var(--mono);font-size:.84rem}
+:focus-visible{outline:3px solid #c97910;outline-offset:3px}
+svg{vertical-align:middle;flex:none}canvas{display:block;max-width:100%}
+[hidden]{display:none!important}.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+header{border-bottom:1px solid var(--line);background:#fafaf5}.bar,.tools,.spread,.row,.segments,.brand{display:flex;align-items:center}.bar,.spread{justify-content:space-between;gap:12px}.bar{min-height:70px}.brand{gap:10px;font-size:1.3rem;letter-spacing:-.06em;font-weight:670}.brand small{padding-left:10px;margin-left:1px;border-left:1px solid var(--line);letter-spacing:-.01em;font-weight:470}.logo{color:var(--teal);width:37px;height:37px}
+nav{display:flex;align-self:stretch;gap:clamp(12px,2vw,30px)}nav button,nav button:hover:not(:disabled){border:none;border-radius:0;background:none;padding:0 1px;color:var(--dim);font-size:.86rem;min-height:48px;box-shadow:inset 0 -3px transparent}
+nav button[aria-current],nav button:hover:not(:disabled){color:var(--teal);box-shadow:inset 0 -3px var(--teal)}.tools{gap:8px;flex-wrap:wrap}.row{gap:12px}.row>*{min-width:0}.wrap{flex-wrap:wrap}.end{justify-content:flex-end}.grow{flex:1;min-width:0}.full{width:100%}
+.topline{padding:28px 0 21px}.topline p{margin-top:5px}.topline .tools{justify-content:flex-end}.topline h1{overflow-wrap:anywhere}
+.kicker{display:block;color:var(--dim);font-family:var(--mono);letter-spacing:.09em;font-size:.7rem;font-weight:500;text-transform:uppercase}.kicker+.label,.kicker+h2{margin-top:7px}.label{font-size:.8rem;font-weight:580}.form label,.form .item{font-size:.78rem;color:var(--dim);font-weight:550;min-width:0}.form label :is(input,select,textarea){margin-top:6px;font-size:.87rem;color:var(--ink);font-weight:450}.check{display:flex;align-items:center;gap:3px;font-size:.82rem;font-weight:470!important}.form .check input{margin-top:0}
+.split{display:grid;grid-template-columns:minmax(272px,325px) minmax(0,1fr);align-items:start;gap:20px}.stack{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}.panel{background:var(--white);border:1px solid var(--line);border-radius:15px;min-width:0;overflow:hidden}
+.pad{padding:20px}.pad+.pad,.seam{border-top:1px solid var(--rule)}.inset{padding:16px 20px}.inset+.inset{border-top:1px solid var(--rule)}.pair,.third{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}.third{grid-template-columns:repeat(3,minmax(0,1fr))}.spaced{margin-top:15px}.compact{gap:10px}.col{display:flex;flex-direction:column;gap:7px}.vspace{margin-top:8px}
+.stations{display:grid;gap:8px;margin:13px 0 6px}.station{justify-content:flex-start;gap:11px;text-align:left;min-height:65px;font-weight:500;padding:10px;border-radius:10px}.station canvas{border-radius:4px;width:50px;height:40px;background:#163333}.station b{display:block;overflow-wrap:anywhere}.station small{display:block;font-size:.715rem;line-height:1.6;font-weight:450}.dot{display:inline-block;width:.65em;height:.65em;border-radius:50%;background:var(--teal);margin-right:6px}
+.keyvals{display:grid;grid-template-columns:1fr auto;row-gap:8px;column-gap:9px;color:var(--dim);font-size:.81rem;margin:12px 0 4px}.keyvals b{font-weight:530;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}.segments{gap:3px;padding:3px;border:1px solid var(--line);border-radius:9px;background:#eeeee7}
+.segments button{border:0;color:var(--dim);background:transparent;font-size:.78rem;padding:7px 11px;border-radius:6px;min-height:29px}.segments button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 4px #142d3012}
+.stage{position:relative;isolation:isolate;background:var(--night);color:#faf8ed;border-radius:16px;overflow:hidden;min-width:0}
+.stage .quiet,.stage small,.stage .kicker{color:#afc5bf}.stage .kicker{font-size:.685rem}.stage .segments{border-color:#45625f;background:#173332}.stage .segments button{color:#bfceca}.stage .segments button[aria-pressed=true],.stage .segments button:hover:not(:disabled){background:#355452;color:white}
+.stage-head,.stage-foot{padding:17px 23px}.stage-head{border-bottom:1px solid #ffffff1f}.stage-foot{border-top:1px solid #ffffff1f;background:#0d2425}
+.screens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#2d4945}.screens.single{grid-template-columns:minmax(0,1fr)}.view{padding:20px min(2vw,30px);background:radial-gradient(ellipse at 52% 52%,#21403c 0%,#102828 74%);min-width:0}.view h3{margin-top:3px;font-weight:550;font-size:1.07rem;overflow-wrap:anywhere}
+.view canvas{width:100%;max-height:clamp(225px,27vw,345px);object-fit:contain;margin:12px auto}.viewtime{color:#ffcf80;font-size:1rem;font-weight:490;letter-spacing:-.025em;text-align:right}.sunline{font-size:.78rem;font-variant-numeric:tabular-nums;gap:8px}.sunline span{color:#c0d2cc}.sunline strong{font-weight:520}
+.sunread{min-width:92px;display:block;text-align:center;color:#ffcf80;font-variant-numeric:tabular-nums;font-weight:590;font-size:1.1rem;letter-spacing:-.03em}.sunread small{display:block;font: .64rem var(--mono);letter-spacing:.04em;text-transform:uppercase}
+.stage button.round{border-radius:50%;background:#ffcb78;border:none;color:#193331;height:41px;width:41px;flex:none;padding:0}
+.stage button.round:hover:not(:disabled){background:#ffdb9e}.stage input[type=range]{accent-color:#ffc46a;display:block}
+.timeline{position:relative;height:46px;min-width:100px}.timeline .marks{position:absolute;inset:0 9px;pointer-events:none}.mark{position:absolute;transform:translateX(-50%);top:26px;border:0;background:transparent;color:#cad8cf;font-size:.72rem;padding:2px;min-height:20px;white-space:nowrap;pointer-events:auto;font-variant-numeric:tabular-nums}
+.mark:hover:not(:disabled){border:none;background:#31524e;color:#fff}.stage .progress{padding:2px 0}.stage .progress:disabled{opacity:.45}
+.stage .jump{display:inline-flex;gap:4px}.stage .jump button{background:none;color:#cde3db;border:1px solid #385651;padding:5px 9px;font-size:.75rem;min-height:31px}
+.stage .jump button:hover:not(:disabled){background:#2b4b48}.stage input[type=date]{width:auto!important;color:white;background:#183534!important;border-color:#486362!important;color-scheme:dark;font-size:.79rem;min-height:33px!important;padding:6px 9px!important}
+.status{display:flex;align-items:baseline;gap:8px;font-size:.86rem;line-height:1.45;font-weight:530}.status:before{content:"";background:currentColor;width:8px;height:8px;border-radius:50%;flex:none}.ok{color:var(--teal)}.warn{color:var(--rust)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:17px}.metric{padding-left:15px;border-left:1px solid var(--line);min-width:0}.metric:first-child{padding:0;border:0}.metric b{display:block;font-size:clamp(1.22rem,2vw,1.65rem);font-weight:570;letter-spacing:-.046em;font-variant-numeric:tabular-nums;margin:4px 0 3px}.metric .hint{font-size:.73rem;margin:0}.eyeline{margin-top:15px;padding-top:14px;border-top:1px solid var(--rule)}.banner{border-radius:10px;padding:12px 15px;background:#edf4ed;color:#164d40;font-size:.83rem}.banner.warn{background:#fbebdd;color:#7a341b}
+table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap;font-size:.82rem;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid var(--rule);padding:10px 8px}th{font-weight:550;color:var(--dim);font-size:.73rem}tr:last-child td{border:0}td:first-child,th:first-child{padding-left:0}.scroll{overflow-x:auto}.tables{max-height:340px}
+details summary{font-weight:570;font-size:.89rem}details[open] summary{margin-bottom:12px}details+details{margin-top:14px}
+.loading{min-height:325px;display:grid;place-content:center;text-align:center;gap:16px}.loading svg{margin:auto;animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+dialog{background:var(--white);border:1px solid #c9d0c4;border-radius:17px;color:var(--ink);padding:0;width:min(740px,calc(100% - 26px));max-height:92vh;box-shadow:0 30px 110px #001e2433}dialog::backdrop{background:#142e3290;backdrop-filter:blur(3px)}.dialoghead,.dialogfoot{padding:16px 22px;display:flex;gap:10px;align-items:center;justify-content:space-between;position:sticky;z-index:3;background:var(--white)}.dialoghead{top:0;border-bottom:1px solid var(--line)}.dialogfoot{bottom:0;border-top:1px solid var(--line)}.dialogbody{padding:21px 22px;display:grid;gap:18px}.dialogbody p{line-height:1.65}.dialogbody ul{padding-left:20px;margin:0}.dialogbody .form{display:grid;gap:12px}.dialogbody h3{margin-bottom:6px}
+#drawCanvas{width:100%;height:auto;aspect-ratio:1060 / 480;touch-action:none;cursor:crosshair;outline-offset:4px;background:#102a29;border-radius:10px}
+.thumbs{display:flex;gap:7px;overflow:auto;padding:4px 2px 8px}.thumb{min-width:70px;display:flex;flex-direction:column;padding:5px;border:2px solid var(--line);font-size:.7rem}.thumb[aria-pressed=true]{border-color:var(--teal);background:var(--teal2)}.thumb canvas{width:62px;height:46px;border-radius:4px}
+#photoCanvas,#plot{background:#eef1e8;max-height:465px;max-width:100%;margin:auto;border-radius:10px}#photoCanvas{cursor:crosshair;touch-action:none}.guide-line{margin:6px 0 12px;line-height:1.6}.strip{display:flex;gap:3px;align-items:stretch;margin:12px 0}.strip i{flex:1;min-height:34px;border-radius:3px;border:1px solid #16302f38}.error{color:var(--rust);font-size:.86rem}.no-solution{display:grid;gap:16px}.no-solution h2{font-size:1.45rem}
+footer{font-size:.76rem;color:var(--dim);margin-top:25px;border-top:1px solid var(--line);padding-top:17px}
+@media(min-width:1450px){.split{grid-template-columns:350px minmax(0,1fr)}}
+@media(max-width:1030px){.split{grid-template-columns:270px minmax(0,1fr);gap:14px}.pad{padding:16px}.stage-head,.stage-foot{padding:14px}.stage-head{flex-wrap:wrap}.stage .jump{display:none}.brand small{display:none}.topline{flex-wrap:wrap}.stage small{font-size:.71rem}.view{padding:15px}.cards{gap:10px}.metric{padding-left:10px}}
+@media(max-width:820px){.split{display:flex;flex-direction:column;align-items:stretch}.plan-aside{order:2}.screen-area{order:1}.bar{flex-wrap:wrap;padding-top:12px;gap:3px}.bar nav{order:3;width:100%;overflow:auto;justify-content:space-between;gap:20px}.bar nav button{white-space:nowrap}.topline{padding:18px 0 14px}.view canvas{max-height:295px}.row{gap:8px}.sunread{min-width:75px}.plan-aside{display:grid;grid-template-columns:1fr 1fr;align-items:start}.plan-aside>.pad+.pad{border-top:none;border-left:1px solid var(--rule)}.stage .jump{display:flex}.bar .tools{margin:0}.cards{gap:13px}}
+@media(max-width:540px){.plan-aside{display:block}.plan-aside>.pad+.pad{border-top:1px solid var(--rule);border-left:none}.topline .tools{justify-content:flex-start}.topline button{font-size:.78rem;padding:8px 10px}
+.screens{gap:0}.view{padding:12px 10px}.view:first-child{border-right:1px solid #38514d}.view .spread{align-items:flex-start;flex-direction:column;gap:3px}.view h3{font-size:.93rem}.view .kicker{font-size:.64rem}.viewtime{text-align:left;font-size:.92rem}.viewtime small{display:inline}.sunline{font-size:.72rem}.stage .jump{display:none}.stage-foot .row{flex-wrap:wrap}.stage-head{gap:10px}.metric b{font-size:1.09rem}.metric .kicker{font-size:.58rem}.metric .hint{font-size:.7rem}.cards{gap:8px}.metric{padding-left:8px}.dialogbody{padding:16px}.third{grid-template-columns:1fr 1fr}.topline h1{font-size:1.35rem}.pair{gap:10px}.brand small{display:block}.segments button{font-size:.73rem;padding:6px 8px}.mark{font-size:.65rem}.tools{gap:6px}.topline .hint{font-size:.78rem}.timeline{min-width:128px}.spread.wrap small{font-size:.75rem}.stage small{font-size:.68rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg class="logo" viewBox="0 0 40 40" role="img" aria-label=""><circle fill="#eda442" cx="20" cy="14.25" r="8.5"/><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 21h34M6 26h28M10 31h20M15 36h10M3 11l3 1M8 3l2 2M32 3l-2 2M37 11l-3 1"/></g></svg>Sunpost<small>Fieldbook</small></div>
+<nav id="nav" aria-label="Tools"><button data-tab="plan" aria-current="page">Design</button><button data-tab="clock">Annual clock</button><button data-tab="read">Read a plate</button><button data-tab="survey">Shadow tools</button></nav>
+<div class="tools"><button id="guide" class="text">Quick guide ↗</button></div></div></header>
+<main><div id="notice" role="status" class="sr"></div>
+<section id="plan">
+<div class="spread topline"><div class="grow"><h1 id="projectName">Design a solar display</h1><p class="quiet" id="projectSummary">One pair of masks can play a different movie at each site.</p></div>
+<div class="tools"><button id="open">Open file</button><button id="save">Save project</button><button id="undoProject" hidden>Undo</button><button id="download" class="primary" disabled>↓ Print kit</button></div></div>
+<div class="split">
+<aside class="panel plan-aside">
+<div class="pad">
+<div class="spread"><label class="kicker" for="recipe">Starting point</label><button class="text" id="new">New project</button></div>
+<select id="recipe" class="vspace" aria-label="Load an example"><option value="daylight">Daylight · two films and fins</option><option value="solstice">Solstice · two films</option><option value="crossing">Crossing · all year</option><option value="voyage">Voyage · three dates</option><option value="conflict">What collides at noon?</option><option value="custom" disabled>Custom project</option></select>
+<div class="spread spaced"><h2>Sites &amp; films</h2><button class="text" id="addSite">＋ Add</button></div>
+<div class="stations" id="sites"></div>
+<p class="quiet">Choose a site to edit its frames, dates and screening times.</p>
+</div>
+<div class="pad">
+<div class="spread"><h2>Design limits</h2><button id="settings" class="small">Adjust</button></div>
+<div id="limits" class="keyvals"></div>
+<button id="solve" class="primary spaced full">Find a plate</button>
+<button id="yearSearch" class="vspace full">Find the longest season</button>
+<p id="solveHint" class="hint"></p>
+</div>
+</aside>
+<div class="stack screen-area">
+<div id="pending" class="panel loading" aria-live="polite"><h2>Checking the light paths…</h2><p class="quiet">This calculation runs on your device.</p></div>
+<div class="panel pad no-solution" id="rejected" hidden></div>
+<div class="stage" id="theatre" hidden>
+<div class="stage-head spread">
+<div class="segments" id="views"><button data-view="image" aria-pressed="true">Screen</button><button data-view="cell" aria-pressed="false">Inside a pixel</button><button data-view="dots" aria-pressed="false">Raw spots</button></div>
+<div class="tools"><button class="small" id="pagePair" hidden>More sites</button><input type="date" aria-label="Preview date for the first site" id="previewDate"><button class="small" id="homeDay">Reset date</button></div>
+</div>
+<div class="screens" id="screens"></div>
+<div class="stage-foot"><div class="row progress"><button id="play" class="round" aria-label="Play" title="Play an accelerated day">▶</button>
+<div class="sunread"><time id="dialTime">12:00</time><small>solar time</small></div>
+<div class="timeline grow"><input type="range" id="dial" aria-label="Apparent solar time" min="615" max="825" value="720"><div class="marks" id="marks"></div></div>
+<div class="jump"><button id="prev" aria-label="Previous screening">←</button><button id="next" aria-label="Next screening">→</button></div>
+</div><div class="spread wrap vspace"><small id="legend">Simulated diffuser · shared exposure</small><button id="wide" class="small">Full day</button></div></div></div>
+<div id="outcome" class="panel pad" hidden></div>
+<div id="otherTimes" class="panel pad" hidden></div>
+</div>
+</div>
+<input type="file" accept=".json,application/json" id="requestFile" hidden>
+</section>
+
+<section id="clock" hidden>
+<div class="spread topline"><div><h1>Meridian annual clock</h1><p class="quiet">A separate plate for two latitude bands. Every marked hour repeats through the year.</p></div>
+<div class="tools"><button id="drawAnnual">Edit the films</button><button class="primary" id="clockKit">↓ Annual kit</button></div></div>
+<div class="split"><aside class="stack">
+<div class="panel pad"><h2>Compare two copies</h2><div class="form stack spaced" id="clockSites"></div></div>
+<div class="panel pad form stack"><label>Viewing date<input type="date" id="clockDate" value="2027-03-20"></label>
+<label>Read the dial in<select id="timeBasis"><option value="solar">Apparent solar time</option><option value="wall">Local clock time</option></select></label>
+<label>Illumination<select id="exposureMode"><option value="sun">Sun and shaded screen</option><option value="cloud">No direct sunlight</option><option value="room">Exposed viewer</option></select></label>
+</div></aside>
+<div class="stack"><div class="stage"><div class="stage-head spread"><h2>Through the film</h2><span class="kicker">Optical simulation</span></div>
+<div id="clockScreens" class="screens"></div>
+<div class="stage-foot"><div class="row"><button id="clockPlay" class="round" aria-label="Play the annual clock">▶</button><div class="sunread"><time id="clockTime">12:00</time><small id="clockBasis">solar time</small></div><div class="timeline grow"><input type="range" id="clockDial" min="540" max="900" value="720" aria-label="Time"><div id="clockMarks" class="marks"></div></div></div></div></div>
+<div class="panel pad" id="clockDetail"></div><div id="schedulePanel" class="panel pad"></div>
+</div></div></section>
+
+<section id="read" hidden>
+<div class="topline"><h1>Read the witness strip</h1><p class="quiet">Infer the active movie frame from a row of light measurements on the instrumented Meridian plate.</p></div>
+<div class="split"><aside class="panel pad form stack">
+<label>Input<select id="readerMode"><option value="normal">Simulated reading</option><option value="fault">One damaged cell</option><option value="even">No direct sunlight</option><option value="manual">My linear readings</option><option value="photo">Photograph of the screen</option></select></label>
+<label id="readerNoise">Absolute error per cell<input id="eps" type="number" step="any" value="0.02" min="0"></label>
+<div id="photoControls" class="stack" hidden>
+<label>Screen photograph<input type="file" id="photoFile" accept="image/png,image/jpeg,image/webp"></label>
+<label class="check"><input type="checkbox" id="photoLinear">Treat image as linear</label>
+<button id="photoReset">Restart four corners</button>
+</div>
+<label>18 readings, left to right<textarea id="measurements" rows="6" spellcheck="false"></textarea></label>
+<button class="primary" id="decode">Test the readings</button>
+<p class="quiet">Use a linear response and the same exposure for all cells. One bad reading is allowed. Saturation or uneven light can invalidate the fit.</p>
+</aside><div class="stack">
+<div class="panel pad" id="photoArea" hidden><h2>Mark the active rectangle</h2><p id="photoNext" class="hint">Select top left, top right, bottom right, then bottom left. Exclude the margin. Include the reference row.</p><canvas id="photoCanvas" width="720" height="396" class="spaced" aria-label="Photograph and marked corners"></canvas></div>
+<div class="panel pad" id="diagnosis"></div><div class="panel pad"><h2>What the strip measures</h2><p class="hint">The middle 16 cells carry ten independent on/off patterns. The two ends measure black and white. Their brightness lets the decoder estimate how much light came from each frame. A frame is reported only when every surviving fault hypothesis separates the two levels. A photograph also tests the artwork outside the strip.</p></div>
+</div></div></section>
+
+<section id="survey" hidden>
+<div class="topline"><h1>Find north with a shadow</h1><p class="quiet">Print a solar clock, align it from a single known observation, or infer your latitude from a day’s marks.</p></div>
+<div class="split"><aside class="panel pad form stack">
+<label>Instrument<select id="paperMode"><option value="clock">Paper solar clock</option><option value="survey">Unknown site · shadow arc</option><option value="aim">Known site · one mark</option></select></label>
+<div id="paperSite"></div>
+<label id="paperDay">Local transit date<input type="date" value="2027-06-21" id="paperDate"></label>
+<label>Post height, mm<input type="number" id="height" min="1" step=".1" value="40"></label>
+<label id="paperWhen" hidden>Observation with UTC offset · replace the simulated mark<input id="aimTime" value="2027-06-21T12:00:00+03:00"></label>
+<label id="paperMarks" hidden>Shadow tips in mm, right and up<textarea id="points" spellcheck="false" rows="7"></textarea></label>
+<label id="paperError" hidden>Tip error radius, mm<input type="number" min="0" step="any" id="markError" value="0.401"></label>
+<button class="primary" id="calculate">Calculate</button>
+<button id="paperPrint">↓ Print SVG at 100%</button>
+</aside><div class="stack"><div class="panel pad"><div id="paperResult"></div><canvas id="plot" width="960" height="590" class="spaced" aria-label="Shadow-tip plot"></canvas></div>
+<p class="quiet">Read only the shadow. Never look through a plate or directly at the Sun. Use a vertical post on a horizontal board. One short arc can admit many orientations.</p></div></div></section>
+
+<footer class="spread wrap"><span>Sunpost Fieldbook · Runs locally · Simulations only</span><span>Watch the diffuser from below. Never look through a mask at the Sun.</span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialoghead"><h2 id="dialogTitle"></h2><button id="close" class="icon" aria-label="Close">✕</button></div><div class="dialogbody" id="body"></div><div class="dialogfoot"><div role="alert" id="dialogError" class="error"></div><div class="tools end" id="actions"></div></div></dialog>
+<script type="text/plain" id="inter-license">%%LICENSE%%</script>
+<script type="application/json" id="job-data">%%INPUT%%</script>
+<script>%%MODEL%%</script>
+<script>%%CONTROLS%%</script>
+</body></html>

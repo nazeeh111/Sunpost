@@ -1,0 +1,677 @@
+{
+  "simulated": true,
+  "reference": "d4181aaa490f90bd6da2df6c435fefd849008ae7",
+  "year": 2027,
+  "pdf": "fb5e9139171af3402a82482862ae488734a6f7e00c391c7cc02f77a301d2d58c",
+  "assumed_aim_deg": 0.35,
+  "sites": [
+    {
+      "name": "Amman",
+      "wall_checks": [
+        {
+          "minutes": 44640,
+          "outside_guard_daylight": 22933,
+          "scheduled": 465,
+          "min_clear_um": 484.1310831201463,
+          "min_cutoff_um": 519.4406507459216,
+          "ratio_lower": 4.411028774270332,
+          "controls": {
+            "twice_height_clips": 310,
+            "quarter_height_leaks": 7664,
+            "bright_viewer_fails": 465
+          }
+        }
+      ],
+      "minutes": 3503,
+      "exposures": 465,
+      "max_time_difference_s": 1.393570899963379,
+      "year": 2027,
+      "site": {
+        "latitude": 31.95,
+        "longitude": 35.93,
+        "zone": "Asia/Amman"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 305,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 31,
+          "windows": [
+            {
+              "start": "2027-06-06",
+              "end": "2027-07-06",
+              "days": 31
+            }
+          ]
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        }
+      ]
+    },
+    {
+      "name": "Blacksburg",
+      "wall_checks": [
+        {
+          "minutes": 44640,
+          "outside_guard_daylight": 23819,
+          "scheduled": 465,
+          "min_clear_um": 393.84130655111403,
+          "min_cutoff_um": 651.9167720007326,
+          "ratio_lower": 4.3693549841142545,
+          "controls": {
+            "twice_height_clips": 310,
+            "quarter_height_leaks": 7610,
+            "bright_viewer_fails": 465
+          }
+        }
+      ],
+      "minutes": 3503,
+      "exposures": 465,
+      "max_time_difference_s": 1.393385887145996,
+      "year": 2027,
+      "site": {
+        "latitude": 37.23,
+        "longitude": -80.41,
+        "zone": "America/New_York"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 306,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 31,
+          "windows": [
+            {
+              "start": "2027-06-06",
+              "end": "2027-07-06",
+              "days": 31
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Austin",
+      "wall_checks": [
+        {
+          "minutes": 17280,
+          "outside_guard_daylight": 8656,
+          "scheduled": 180,
+          "min_clear_um": 433.1839493574953,
+          "min_cutoff_um": 619.7618985279378,
+          "ratio_lower": 4.410600012896759,
+          "controls": {
+            "twice_height_clips": 120,
+            "quarter_height_leaks": 2895,
+            "bright_viewer_fails": 180
+          }
+        }
+      ],
+      "minutes": 1356,
+      "exposures": 180,
+      "max_time_difference_s": 1.2226996421813965,
+      "year": 2027,
+      "site": {
+        "latitude": 30.2672,
+        "longitude": -97.7431,
+        "zone": "America/Chicago"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 314,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 12,
+          "windows": [
+            {
+              "start": "2027-05-25",
+              "end": "2027-05-30",
+              "days": 6
+            },
+            {
+              "start": "2027-07-13",
+              "end": "2027-07-18",
+              "days": 6
+            }
+          ]
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        }
+      ]
+    },
+    {
+      "name": "Kathmandu",
+      "wall_checks": [
+        {
+          "minutes": 11520,
+          "outside_guard_daylight": 5585,
+          "scheduled": 120,
+          "min_clear_um": 367.8742159849935,
+          "min_cutoff_um": 765.2307502805916,
+          "ratio_lower": 4.410849028272696,
+          "controls": {
+            "twice_height_clips": 80,
+            "quarter_height_leaks": 1876,
+            "bright_viewer_fails": 120
+          }
+        }
+      ],
+      "minutes": 904,
+      "exposures": 120,
+      "max_time_difference_s": 1.3661441802978516,
+      "year": 2027,
+      "site": {
+        "latitude": 27.7172,
+        "longitude": 85.324,
+        "zone": "Asia/Kathmandu"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 306,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 8,
+          "windows": [
+            {
+              "start": "2027-05-14",
+              "end": "2027-05-17",
+              "days": 4
+            },
+            {
+              "start": "2027-07-27",
+              "end": "2027-07-30",
+              "days": 4
+            }
+          ]
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        }
+      ]
+    },
+    {
+      "name": "Casablanca",
+      "wall_checks": [
+        {
+          "minutes": 8640,
+          "outside_guard_daylight": 4350,
+          "scheduled": 90,
+          "min_clear_um": 300.6491336249719,
+          "min_cutoff_um": 873.0650128907128,
+          "ratio_lower": 4.371787440494577,
+          "controls": {
+            "twice_height_clips": 60,
+            "quarter_height_leaks": 1405,
+            "bright_viewer_fails": 90
+          }
+        }
+      ],
+      "minutes": 678,
+      "exposures": 90,
+      "max_time_difference_s": 1.3761165142059326,
+      "year": 2027,
+      "site": {
+        "latitude": 33.57,
+        "longitude": -7.59,
+        "zone": "Africa/Casablanca"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 307,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 6,
+          "windows": [
+            {
+              "start": "2027-05-17",
+              "end": "2027-05-19",
+              "days": 3
+            },
+            {
+              "start": "2027-07-24",
+              "end": "2027-07-26",
+              "days": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Osaka",
+      "wall_checks": [
+        {
+          "minutes": 14400,
+          "outside_guard_daylight": 7361,
+          "scheduled": 150,
+          "min_clear_um": 315.20767715475813,
+          "min_cutoff_um": 812.2167701237422,
+          "ratio_lower": 4.368647749045147,
+          "controls": {
+            "twice_height_clips": 100,
+            "quarter_height_leaks": 2368,
+            "bright_viewer_fails": 150
+          }
+        }
+      ],
+      "minutes": 1130,
+      "exposures": 150,
+      "max_time_difference_s": 1.2914648056030273,
+      "year": 2027,
+      "site": {
+        "latitude": 34.69,
+        "longitude": 135.5,
+        "zone": "Asia/Tokyo"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 297,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 10,
+          "windows": [
+            {
+              "start": "2027-05-21",
+              "end": "2027-05-25",
+              "days": 5
+            },
+            {
+              "start": "2027-07-19",
+              "end": "2027-07-23",
+              "days": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tucson",
+      "wall_checks": [
+        {
+          "minutes": 37440,
+          "outside_guard_daylight": 19276,
+          "scheduled": 390,
+          "min_clear_um": 490.9254052936694,
+          "min_cutoff_um": 524.5950513466414,
+          "ratio_lower": 4.410830567983897,
+          "controls": {
+            "twice_height_clips": 260,
+            "quarter_height_leaks": 6434,
+            "bright_viewer_fails": 390
+          }
+        }
+      ],
+      "minutes": 2938,
+      "exposures": 390,
+      "max_time_difference_s": 1.3938920497894287,
+      "year": 2027,
+      "site": {
+        "latitude": 32.2226,
+        "longitude": -110.9747,
+        "zone": "America/Phoenix"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 314,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 26,
+          "windows": [
+            {
+              "start": "2027-06-08",
+              "end": "2027-07-03",
+              "days": 26
+            }
+          ]
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        }
+      ]
+    },
+    {
+      "name": "Singapore",
+      "wall_checks": [],
+      "minutes": 0,
+      "exposures": 0,
+      "max_time_difference_s": null,
+      "year": 2027,
+      "site": {
+        "latitude": 1.35,
+        "longitude": 103.85,
+        "zone": "Asia/Singapore"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 300,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        }
+      ]
+    },
+    {
+      "name": "Cairo",
+      "wall_checks": [
+        {
+          "minutes": 14400,
+          "outside_guard_daylight": 7189,
+          "scheduled": 150,
+          "min_clear_um": 426.7180893642835,
+          "min_cutoff_um": 640.570937450354,
+          "ratio_lower": 4.4106596509818825,
+          "controls": {
+            "twice_height_clips": 100,
+            "quarter_height_leaks": 2407,
+            "bright_viewer_fails": 150
+          }
+        }
+      ],
+      "minutes": 1130,
+      "exposures": 150,
+      "max_time_difference_s": 1.2205884456634521,
+      "year": 2027,
+      "site": {
+        "latitude": 30.044,
+        "longitude": 31.236,
+        "zone": "Africa/Cairo"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 303,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 10,
+          "windows": [
+            {
+              "start": "2027-05-24",
+              "end": "2027-05-28",
+              "days": 5
+            },
+            {
+              "start": "2027-07-15",
+              "end": "2027-07-19",
+              "days": 5
+            }
+          ]
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        }
+      ]
+    },
+    {
+      "name": "Mexico City",
+      "wall_checks": [],
+      "minutes": 0,
+      "exposures": 0,
+      "max_time_difference_s": null,
+      "year": 2027,
+      "site": {
+        "latitude": 19.4326,
+        "longitude": -99.1332,
+        "zone": "America/Mexico_City"
+      },
+      "calendar_days": 365,
+      "unavailable_dates": [],
+      "latitude_radius_deg": 0,
+      "hold_minutes": 2,
+      "model": "full-window containment on a fixed print",
+      "guard": [
+        "11:04",
+        "12:56"
+      ],
+      "stop": true,
+      "declination_tests": 316,
+      "tracks": [
+        {
+          "track": 1,
+          "original": "Amman",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        },
+        {
+          "track": 2,
+          "original": "Blacksburg",
+          "solar": [
+            "11:33",
+            "12:00",
+            "12:27"
+          ],
+          "dates": 0,
+          "windows": []
+        }
+      ]
+    }
+  ],
+  "declared_days": 134,
+  "minutes": 15142,
+  "exposures": 2010
+}

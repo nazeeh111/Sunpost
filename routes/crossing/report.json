@@ -1,0 +1,333 @@
+{
+  "format": "sunpost-route-report/1",
+  "title": "Flight, bridge and dive",
+  "appointments": 9,
+  "profiles_in_size": 26,
+  "clock_step_min": 5,
+  "light_budget": [
+    85000,
+    2000,
+    1,
+    3
+  ],
+  "light_limits": {
+    "minimum_direct_normal_lux": 85000,
+    "maximum_diffuse_horizontal_lux": 2000,
+    "maximum_viewer_lux": 1,
+    "minimum_ratio": 3
+  },
+  "calendar_limits": [],
+  "annual_equal_directions": [
+    {
+      "slots": [
+        1,
+        4
+      ],
+      "solar_minute": 660.0,
+      "differing_pixel_xy": [
+        1,
+        2
+      ],
+      "contradicts_current_art": true,
+      "minutes": -60.0,
+      "declinations_deg": [
+        -2.5501650279182,
+        2.5501650279182
+      ],
+      "common_enu": [
+        0.25856272312536854,
+        -0.5483951308058569,
+        0.7952409060897341
+      ],
+      "elevation_deg": 52.67801575449687
+    },
+    {
+      "slots": [
+        2,
+        5
+      ],
+      "solar_minute": 720.0,
+      "differing_pixel_xy": [
+        3,
+        1
+      ],
+      "contradicts_current_art": true,
+      "minutes": 0.0,
+      "declinations_deg": [
+        -2.639999999999999,
+        2.639999999999999
+      ],
+      "common_enu": [
+        -0.0,
+        -0.5677000720068375,
+        0.8232354634267353
+      ],
+      "elevation_deg": 55.41000000000001
+    },
+    {
+      "slots": [
+        3,
+        6
+      ],
+      "solar_minute": 780.0,
+      "differing_pixel_xy": [
+        6,
+        0
+      ],
+      "contradicts_current_art": true,
+      "minutes": 60.0,
+      "declinations_deg": [
+        -2.5501650279182,
+        2.5501650279182
+      ],
+      "common_enu": [
+        -0.25856272312536854,
+        -0.5483951308058569,
+        0.7952409060897341
+      ],
+      "elevation_deg": 52.67801575449687
+    }
+  ],
+  "annual_uniform_disk_lower_bound": {
+    "continuous_strict_min": 3.5,
+    "grid_min": 5,
+    "slots": [
+      1,
+      4
+    ],
+    "spacing_strict_min": 7,
+    "integer_spacing_min": 10,
+    "requested_span_min": 0
+  },
+  "search": "complete in the specified finite catalogue",
+  "family": "isolated",
+  "season_tests": [],
+  "status": "retimed",
+  "solution": {
+    "max_move_min": 60,
+    "sum_move_min": 175,
+    "profile": 23,
+    "stock_mm": 16.0,
+    "aperture_mm": [
+      0.96,
+      0.96
+    ],
+    "size_mm": [
+      363.2,
+      269.6
+    ],
+    "season_radius_days": 0,
+    "dated_run_days": null,
+    "direct_error_upper": 0.076469076,
+    "minimum_cos_ppm": 373421,
+    "viewer_headroom_lux": 0.470316,
+    "shifts_min": [
+      -5,
+      20,
+      60,
+      -60,
+      -20,
+      10,
+      0,
+      0,
+      0
+    ],
+    "scheduled": [
+      "10:55",
+      "12:20",
+      "14:00",
+      "10:00",
+      "11:40",
+      "13:10",
+      "11:00",
+      "12:00",
+      "13:00"
+    ]
+  },
+  "apron_clearance_um": 302,
+  "optical_bound": {
+    "wavelength_nm": [
+      430,
+      700
+    ],
+    "axis": [
+      {
+        "fresnel_ppb": 32847625,
+        "obliquity_ppb": 5386913,
+        "D_upper_ppb": 18826254
+      },
+      {
+        "fresnel_ppb": 32847625,
+        "obliquity_ppb": 5386913,
+        "D_upper_ppb": 18826254
+      }
+    ],
+    "miss_ppb": 76469076,
+    "minimum_hit_ppb": 923530924,
+    "arbitrary_binary_frames": 9
+  },
+  "schedule": [
+    {
+      "track": 1,
+      "frame": 1,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "11:00",
+      "scheduled": "10:55",
+      "shift_min": -5,
+      "solar_minute": 655,
+      "start_utc": "2027-03-20T08:35:52+00:00",
+      "center_utc": "2027-03-20T08:38:51.127453+00:00",
+      "end_utc": "2027-03-20T08:41:51+00:00",
+      "start_local": "2027-03-20T11:35:52+03:00",
+      "center_local": "2027-03-20T11:38:51.127453+03:00",
+      "end_local": "2027-03-20T11:41:51+03:00",
+      "zone": "Asia/Amman"
+    },
+    {
+      "track": 1,
+      "frame": 2,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "12:00",
+      "scheduled": "12:20",
+      "shift_min": 20,
+      "solar_minute": 740,
+      "start_utc": "2027-03-20T10:00:51+00:00",
+      "center_utc": "2027-03-20T10:03:50.083810+00:00",
+      "end_utc": "2027-03-20T10:06:50+00:00",
+      "start_local": "2027-03-20T13:00:51+03:00",
+      "center_local": "2027-03-20T13:03:50.083810+03:00",
+      "end_local": "2027-03-20T13:06:50+03:00",
+      "zone": "Asia/Amman"
+    },
+    {
+      "track": 1,
+      "frame": 3,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "13:00",
+      "scheduled": "14:00",
+      "shift_min": 60,
+      "solar_minute": 840,
+      "start_utc": "2027-03-20T11:40:49+00:00",
+      "center_utc": "2027-03-20T11:43:48.855410+00:00",
+      "end_utc": "2027-03-20T11:46:48+00:00",
+      "start_local": "2027-03-20T14:40:49+03:00",
+      "center_local": "2027-03-20T14:43:48.855410+03:00",
+      "end_local": "2027-03-20T14:46:48+03:00",
+      "zone": "Asia/Amman"
+    },
+    {
+      "track": 2,
+      "frame": 1,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "11:00",
+      "scheduled": "10:00",
+      "shift_min": -60,
+      "solar_minute": 600,
+      "start_utc": "2027-03-20T15:26:08+00:00",
+      "center_utc": "2027-03-20T15:29:07.684795+00:00",
+      "end_utc": "2027-03-20T15:32:07+00:00",
+      "start_local": "2027-03-20T11:26:08-04:00",
+      "center_local": "2027-03-20T11:29:07.684795-04:00",
+      "end_local": "2027-03-20T11:32:07-04:00",
+      "zone": "America/New_York"
+    },
+    {
+      "track": 2,
+      "frame": 2,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "12:00",
+      "scheduled": "11:40",
+      "shift_min": -20,
+      "solar_minute": 700,
+      "start_utc": "2027-03-20T17:06:07+00:00",
+      "center_utc": "2027-03-20T17:09:06.454378+00:00",
+      "end_utc": "2027-03-20T17:12:06+00:00",
+      "start_local": "2027-03-20T13:06:07-04:00",
+      "center_local": "2027-03-20T13:09:06.454378-04:00",
+      "end_local": "2027-03-20T13:12:06-04:00",
+      "zone": "America/New_York"
+    },
+    {
+      "track": 2,
+      "frame": 3,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "13:00",
+      "scheduled": "13:10",
+      "shift_min": 10,
+      "solar_minute": 790,
+      "start_utc": "2027-03-20T18:36:06+00:00",
+      "center_utc": "2027-03-20T18:39:05.346486+00:00",
+      "end_utc": "2027-03-20T18:42:05+00:00",
+      "start_local": "2027-03-20T14:36:06-04:00",
+      "center_local": "2027-03-20T14:39:05.346486-04:00",
+      "end_local": "2027-03-20T14:42:05-04:00",
+      "zone": "America/New_York"
+    },
+    {
+      "track": 3,
+      "frame": 1,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "11:00",
+      "scheduled": "11:00",
+      "shift_min": 0,
+      "solar_minute": 660,
+      "start_utc": "2027-03-20T09:50:53+00:00",
+      "center_utc": "2027-03-20T09:53:52.606125+00:00",
+      "end_utc": "2027-03-20T09:56:52+00:00",
+      "start_local": "2027-03-20T11:50:53+02:00",
+      "center_local": "2027-03-20T11:53:52.606125+02:00",
+      "end_local": "2027-03-20T11:56:52+02:00",
+      "zone": "Africa/Johannesburg"
+    },
+    {
+      "track": 3,
+      "frame": 2,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "12:00",
+      "scheduled": "12:00",
+      "shift_min": 0,
+      "solar_minute": 720,
+      "start_utc": "2027-03-20T10:50:52+00:00",
+      "center_utc": "2027-03-20T10:53:51.869197+00:00",
+      "end_utc": "2027-03-20T10:56:51+00:00",
+      "start_local": "2027-03-20T12:50:52+02:00",
+      "center_local": "2027-03-20T12:53:51.869197+02:00",
+      "end_local": "2027-03-20T12:56:51+02:00",
+      "zone": "Africa/Johannesburg"
+    },
+    {
+      "track": 3,
+      "frame": 3,
+      "date": "2027-03-20",
+      "repeats": true,
+      "basis": "solar",
+      "requested": "13:00",
+      "scheduled": "13:00",
+      "shift_min": 0,
+      "solar_minute": 780,
+      "start_utc": "2027-03-20T11:50:52+00:00",
+      "center_utc": "2027-03-20T11:53:51.132043+00:00",
+      "end_utc": "2027-03-20T11:56:51+00:00",
+      "start_local": "2027-03-20T13:50:52+02:00",
+      "center_local": "2027-03-20T13:53:51.132043+02:00",
+      "end_local": "2027-03-20T13:56:51+02:00",
+      "zone": "Africa/Johannesburg"
+    }
+  ]
+}

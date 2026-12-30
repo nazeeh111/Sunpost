@@ -28,6 +28,7 @@ from release import ROOT, VERSION, inputs
 
 GUIDE = "Sunpost.pdf"
 PAGES = {
+    "Fieldbook.html": "Fieldbook.html",
     "Tour.html": "Tour.html",
     "Studio.html": "Studio.html",
     "Studio-synchronized.html": "synchronized/Studio.html",
@@ -226,7 +227,72 @@ def evidence(files):
         assert j["curves_sha256"] == checksum(files[curve])
         assert j["rattle"]["checker_sha256"] == checksum(files[CHECKER])
         assert j["rattle"]["received_sha256"] == j["rattle"]["expected_sha256"]
+    # Keep the earlier optical families and their checks independent.
+    records_02 = 0
+    optics_checks = 0
+    browser = read("routes/checks/browser.json")
+    assert {v["name"] for v in browser["examples"]} == {
+        "daylight",
+        "solstice",
+        "crossing",
+        "voyage",
+    }
+    for item in browser["examples"]:
+        name = item["name"]
+        root = f"routes/{name}/"
+        rec = read(root + "decisions.json")
+        assert rec["executed"] and rec["negative_controls"] == 6
+        assert rec["output_sha256"] == rec["expected_sha256"]
+        assert rec["checker_sha256"] == checksum(files[CHECKER])
+        records_02 += rec["records"]
+        ref = read(f"routes/checks/{name}.json")
+        assert ref["print_check"]["pdf_sha256"] == checksum(files[root + "film-pair.pdf"])
+        assert item["profile"] == read(root + "layout.json")["profile"]
+        assert (
+            len(files[root + "schedule.csv"].read_text().splitlines()) - 1 == item["appointments"]
+        )
+        assert len([k for k in files if k.startswith(root) and k.endswith(".svg")]) == item["art"]
+        assert rec["printed_bits"] == ref["print_check"]["decoded_bits"]
+        assert all(v["aperture_support_failures"] == 0 for v in ref["sites"])
+        optics_checks += sum(v["samples"] for v in ref["sites"])
+    for name in ("wave", "stop", "transfer"):
+        assert read(f"routes/checks/{name}.json")["pdf"] == checksum(
+            files["routes/daylight/film-pair.pdf"]
+        )
+    assert (
+        read("routes/checks/seasons.json")["daylight"]["result"]["longest_days"]
+        == browser["year_window"]
+    )
+    assert read("routes/checks/crossing-milp.json")["best"] == [60, 175, 23]
+    loop = read("routes/checks/loop.json")
+    assert loop["gif_sha256"] == checksum(files["docs/media/Daylight.gif"])
+    for side in ["code", "entrance"]:
+        assert loop[side + "_sha256"] == checksum(files[f"routes/daylight/{side}.svg"])
+    for name in ("plate", "observatory"):
+        folder = "meridian/" + name + "/"
+        rec = read(folder + "decisions.json")
+        assert rec["checker_sha256"] == checksum(files[CHECKER])
+        assert (
+            rec["executed"]
+            and rec["expected_sha256"] == rec["output_sha256"]
+            and rec["negative_controls"] == 6
+        )
+        proof = read("meridian/checks/print-" + name + ".json")
+        assert proof["film_sha256"] == checksum(files[folder + "film-pair.pdf"])
+        assert rec["printed_bits"] == proof["decoded_bits"]
+        records_02 += rec["records"]
+    strip = read("meridian/readback/readback.json")
+    assert strip["proof"]["checker_sha256"] == checksum(files[CHECKER])
+    assert strip["proof"]["output_sha256"] == strip["proof"]["expected_sha256"]
+    records_02 += strip["proof"]["records"]
+    for stem, entry in strip["camera"]["tests"].items():
+        assert entry["sha256"] == checksum(files["meridian/readback/" + stem + ".png"])
+    theory = read("meridian/checks/counts.json")
+    assert theory["source_sha256"] == checksum(files["theory/annual/Lib.antt"])
+    assert not theory["holes"] and not theory["axioms"] and theory["kernels"] == "both"
     return dict(
+        route_reference_minutes=optics_checks,
+        additional_rattle=records_02,
         bundled_hashes=hashes,
         main_exposures=count,
         main_binary_pixels=pixels,
@@ -252,6 +318,12 @@ def media(files):
         "Sunpost.gif": 146,
         "Six-stops.gif": 65,
         "Tour.gif": 111,
+        "Daylight.gif": 55,
+        "sloop.gif": 3,
+        "pulse.gif": 3,
+        "crossing.gif": 3,
+        "flight.gif": 3,
+        "dive.gif": 3,
     }, frames
     return dict(guide_pages=len(pdf.pages), source_links=len(links), gif_frames=frames)
 

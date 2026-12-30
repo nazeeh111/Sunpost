@@ -1,0 +1,42 @@
+{
+  "title": "Solstice / Two cities, one clock",
+  "size": [
+    11,
+    8
+  ],
+  "max_mm": [
+    285,
+    198
+  ],
+  "family": "periodic",
+  "guard": [
+    "11:14",
+    "12:46"
+  ],
+  "extend": 60,
+  "hold": 3,
+  "move": 0,
+  "tracks": [
+    {
+      "name": "Amman",
+      "lat": 31.95,
+      "lon": 35.93,
+      "zone": "Asia/Amman",
+      "date": "2027-06-21",
+      "start": "11:20",
+      "every": 40,
+      "frames": "frames/flight.gif"
+    },
+    {
+      "name": "Blacksburg",
+      "lat": 37.23,
+      "lon": -80.41,
+      "zone": "America/New_York",
+      "date": "2027-06-21",
+      "start": "11:20",
+      "every": 40,
+      "frames": "frames/crossing.gif"
+    }
+  ],
+  "light": "booth"
+}

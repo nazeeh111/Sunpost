@@ -1,0 +1,26 @@
+{
+  "film_sha256": "48fdbe10ed163b43059bdffef941d59e9be75e5fb6c631d4affdcc57156060db",
+  "size_mm": [
+    279.92,
+    196.20000000000002
+  ],
+  "entrance": {
+    "page_mm": [
+      297.0000127777777,
+      210.00000333333332
+    ],
+    "windows": 180,
+    "register_marks": 10,
+    "max_svg_delta_um": 0.02333333333126575
+  },
+  "decoded_bits": 1800,
+  "code": {
+    "page_mm": [
+      297.0000127777777,
+      210.00000333333332
+    ],
+    "windows": 193,
+    "register_marks": 10,
+    "max_svg_delta_um": 0.023833333315792515
+  }
+}

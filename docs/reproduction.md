@@ -2,12 +2,13 @@
 
 ## Three ways to run Sunpost
 
-1. Open any of the self-contained HTML files locally. The [tour](../Tour.html)
+1. Open [Fieldbook](../Fieldbook.html) locally to design a plate, test a
+   date or compare two locations. The [tour](../Tour.html)
    follows the synchronized film, [Studio](../synchronized/Studio.html) edits it,
    and [Sunpost](../Sunpost.html) compares the ten main runs. No service or
    account is required. A Git-hosted HTML source page cannot run the simulator
    inline. Save the raw file locally or extract it from the ZIP.
-2. Extract the [complete kit](https://github.com/nazeeh111/Sunpost/archive/refs/tags/v0.1.0.zip).
+2. Extract the [complete kit](https://github.com/nazeeh111/Sunpost/archive/refs/tags/v0.2.0.zip).
    It contains source, tests, artwork, fabrication and experiment files,
    the guide, the optional Linux verification program and a pure Python
    wheel inside `downloads`. Start with [the command guide](usage.md).
@@ -33,7 +34,7 @@ library and the Rattle build environment are not bundled.
 
 ## Integrity
 
-Choose **Source code (zip)** on the [release page](https://github.com/nazeeh111/Sunpost/releases/tag/v0.1.0).
+Choose **Source code (zip)** on the [release page](https://github.com/nazeeh111/Sunpost/releases/tag/v0.2.0).
 This is the complete kit. Extract it and open a terminal in the folder
 with `README.md`. Check the files before installing or running anything.
 On macOS replace `sha256sum` with `shasum -a 256`.
@@ -53,6 +54,7 @@ digest in the release notes. A checksum detects changes relative to its list. Re
 
 | Question | Reproduction path |
 |---|---|
+| Can the new films and calendars be reproduced? | [Version 0.2 checks](verification-02.md) include independent PDF decoding, a second optimizer, plate transfer, calendar search, wall clearance, weather and a camera control. |
 | Can the historical result be checked? | [SVG capture, union integration and edge waves](original.md) require the separately obtained, digest-matched input. |
 | Did the printed rectangles encode the intended signals? | [Film reconstruction and coherent-wave tests](validation.md) cover the ten main editions. [The extra rear print](synchrony.md) has separate evidence. |
 | How much can any image carry? | [Capacity](capacity.md), [one-minute theorem](grid-proof.md) and [alternate solar models](solar-shape.md). |
@@ -103,7 +105,7 @@ The distribution validator checks the hashes of the products and every
 archive member against its source. It also verifies wheel metadata,
 resources and RECORD, links in Markdown, experiment identities, PDF
 structure and frame counts. It never publishes or installs the products.
-`SHA256SUMS` covers the seven local products in `package-drop`. The local
+`SHA256SUMS` covers the eight local products in `package-drop`. The local
 ZIP contains the same files as the tagged GitHub ZIP in a folder named
 `Sunpost`. Use `python tools/validate_release.py package-drop --compare-zip
 path/to/tagged.zip` to compare contents across the two container formats.

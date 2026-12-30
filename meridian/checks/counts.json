@@ -1,0 +1,21 @@
+{
+  "source_sha256": "180420cb2487f36214eeae22b558a630e7a862d5f1a74a7619c96ce9e7f1e2db",
+  "checker": "46c1b25828eb2d09643bab32c779b337760c70de4d09ae9553b72efa208dcb94",
+  "mode": "no-cache",
+  "extension": "nat",
+  "axioms": [],
+  "holes": false,
+  "standalone": "c7c8e628373cb0877aa63f50e71c5e3bfe615955a4f35087f8e6be4310a46a70",
+  "kernels": "both",
+  "claims": [
+    "no-three",
+    "count",
+    "cap",
+    "ceiling",
+    "required-length",
+    "triangle",
+    "decode-three",
+    "uncertainty",
+    "forecast"
+  ]
+}

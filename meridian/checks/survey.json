@@ -1,0 +1,210 @@
+{
+  "simulated": true,
+  "reference": "d4181aaa490f90bd6da2df6c435fefd849008ae7",
+  "samples_per_site_date": 40,
+  "seed": 13975,
+  "trial_error": {
+    "height_mm": 0.15,
+    "tip_radius_mm": 0.4
+  },
+  "groups": [
+    {
+      "height_mm": 40,
+      "span_min": 60,
+      "total": 1280,
+      "fit_on_sheet": 1280,
+      "unresolved": 1190,
+      "rejected": 90,
+      "resolved": 0,
+      "latitude_error_deg": null,
+      "north_error_deg": null,
+      "time_error_min": null,
+      "pole_cap_deg": null,
+      "bearing_limit_deg": null,
+      "known_site_single_mark": {
+        "tests": 32,
+        "north_error_deg": {
+          "median": 0.2797347138216395,
+          "p95": 1.318417808306836,
+          "largest": 1.3751122805791738
+        }
+      }
+    },
+    {
+      "height_mm": 40,
+      "span_min": 360,
+      "total": 1280,
+      "fit_on_sheet": 963,
+      "unresolved": 0,
+      "rejected": 0,
+      "resolved": 1280,
+      "latitude_error_deg": {
+        "median": 0.3148738914255169,
+        "p95": 1.1395301658641297,
+        "largest": 1.9211132111494749
+      },
+      "north_error_deg": {
+        "median": 0.09487099833101809,
+        "p95": 0.35250921440203337,
+        "largest": 0.620623656441694
+      },
+      "time_error_min": {
+        "median": 0.5927512570930276,
+        "p95": 1.809438372117276,
+        "largest": 3.5362335451127365
+      },
+      "pole_cap_deg": {
+        "median": 4.124515070843287,
+        "p95": 5.454326724703735,
+        "largest": 5.826100806369749
+      },
+      "bearing_limit_deg": {
+        "median": 1.048874819593975,
+        "p95": 1.441372979559772,
+        "largest": 1.6118290101286934
+      },
+      "known_site_single_mark": {
+        "tests": 32,
+        "north_error_deg": {
+          "median": 0.16091623888974027,
+          "p95": 0.4274258972969732,
+          "largest": 0.6430849453974474
+        }
+      }
+    },
+    {
+      "height_mm": 100,
+      "span_min": 360,
+      "total": 1280,
+      "fit_on_sheet": 237,
+      "unresolved": 0,
+      "rejected": 0,
+      "resolved": 1280,
+      "latitude_error_deg": {
+        "median": 0.12793795555161225,
+        "p95": 0.46839815058125284,
+        "largest": 0.8918987583298836
+      },
+      "north_error_deg": {
+        "median": 0.05052680004600063,
+        "p95": 0.16148919727049102,
+        "largest": 0.24004638289082436
+      },
+      "time_error_min": {
+        "median": 0.25810703193644713,
+        "p95": 0.7631645073114554,
+        "largest": 1.696640648335915
+      },
+      "pole_cap_deg": {
+        "median": 2.5516430372875405,
+        "p95": 3.158092590162809,
+        "largest": 3.3033176169531293
+      },
+      "bearing_limit_deg": {
+        "median": 0.625743255579557,
+        "p95": 0.8099594309654967,
+        "largest": 0.9013548144646707
+      },
+      "known_site_single_mark": {
+        "tests": 32,
+        "north_error_deg": {
+          "median": 0.05982407118212052,
+          "p95": 0.21034723172784878,
+          "largest": 0.2369646412697648
+        }
+      }
+    }
+  ],
+  "example": {
+    "simulated": true,
+    "site": {
+      "name": "Cape Town",
+      "lat": -33.9249,
+      "lon": 18.4241,
+      "zone": "Africa/Johannesburg",
+      "pressure": 1010.0,
+      "temperature": 15.0
+    },
+    "day": "2027-03-20",
+    "actual_top_heading_deg": 28.155076549799695,
+    "actual_height_mm": 39.85385317643559,
+    "solar_minutes": [
+      540.0,
+      600.0,
+      660.0,
+      720.0,
+      780.0,
+      840.0,
+      900.0
+    ],
+    "observations": {
+      "points": [
+        [
+          -54.745,
+          -0.449
+        ],
+        [
+          -36.613,
+          -10.499
+        ],
+        [
+          -24.17,
+          -17.368
+        ],
+        [
+          -12.395,
+          -23.61
+        ],
+        [
+          -1.527,
+          -29.836
+        ],
+        [
+          11.627,
+          -36.262
+        ],
+        [
+          29.609,
+          -45.761
+        ]
+      ],
+      "height_mm": 40,
+      "height_error_mm": 0.15,
+      "mark_mm": 0.401,
+      "ray_error_deg": 0.1,
+      "declination_span_deg": 0.2
+    },
+    "inferred": {
+      "latitude_deg": -35.06359824422996,
+      "north_clockwise_from_top_deg": 28.247722993195918,
+      "estimated_declination_deg": -1.2563840254436305,
+      "max_declination_residual_deg": 0.25216256521866454,
+      "solar_minutes": [
+        539.6170838966315,
+        601.5603772851002,
+        659.1883366739557,
+        721.2178257865859,
+        779.3166774988717,
+        839.036478109676,
+        899.7423202858096
+      ],
+      "sweep_deg": 90.03130909729452,
+      "condition": 4.286405821526477,
+      "pole_angle_limit_deg": 3.9692291419838353,
+      "north_error_limit_deg": 0.9990946892382967,
+      "latitude_interval_deg": [
+        -39.0042904395885,
+        -31.094369102246123
+      ],
+      "valid_orientation": true,
+      "warnings": [],
+      "assumptions": {
+        "height_mm": 40,
+        "mark_mm": 0.401,
+        "height_error_mm": 0.15,
+        "ray_error_deg": 0.1,
+        "declination_span_deg": 0.2
+      }
+    }
+  }
+}

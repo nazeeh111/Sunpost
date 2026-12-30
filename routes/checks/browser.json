@@ -1,0 +1,45 @@
+{
+  "method": "Node VM, standalone Fieldbook models",
+  "examples": [
+    {
+      "name": "daylight",
+      "art": 7,
+      "spans": 70,
+      "profile": 55,
+      "appointments": 186,
+      "clock_difference_ms": 1,
+      "frames": 6
+    },
+    {
+      "name": "solstice",
+      "art": 4,
+      "spans": 64,
+      "profile": 39,
+      "appointments": 186,
+      "clock_difference_ms": 1,
+      "frames": 6
+    },
+    {
+      "name": "crossing",
+      "art": 4,
+      "spans": 494,
+      "profile": 23,
+      "appointments": 9,
+      "clock_difference_ms": 1,
+      "frames": 9
+    },
+    {
+      "name": "voyage",
+      "art": 4,
+      "spans": 123,
+      "profile": 12,
+      "appointments": 9,
+      "clock_difference_ms": 1,
+      "frames": 9
+    }
+  ],
+  "polar_0550": true,
+  "apia_skipped_date": true,
+  "compared_stations": 10,
+  "year_window": 31
+}

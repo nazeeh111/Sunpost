@@ -1,0 +1,212 @@
+{
+  "invariants": {
+    "columns": 10,
+    "balanced_rows": 16,
+    "checks": 2,
+    "minimum_distance": 8,
+    "maximum_distance": 8,
+    "gain_error_factor": 2.0,
+    "history_error_factor": 5.0,
+    "no_drop_factor": 2.875,
+    "words": 1024,
+    "inverse_checks": 17,
+    "minimum_balanced_length": 16
+  },
+  "proof": {
+    "checker_sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259",
+    "records": 19785,
+    "groups": {
+      "balance": 10,
+      "pair_distance": 45,
+      "parity": 55,
+      "identity": 2057,
+      "row_norm": 187,
+      "history_upper": 17408,
+      "attained": 17,
+      "six_rejections": 6
+    },
+    "input_sha256": "6d7f9aa116a239088637e3697a6bb50d4bac9e4e4fafb158ab880722ec9e4a3d",
+    "expected_sha256": "5f88a7970a70eca448ef6dc0263007a9d7d4d71a9a741fbf8c1fd7eec204b1bd",
+    "output_sha256": "5f88a7970a70eca448ef6dc0263007a9d7d4d71a9a741fbf8c1fd7eec204b1bd"
+  },
+  "hard": {
+    "total": 6970,
+    "wrong": 0,
+    "four_flip_tie": [
+      4,
+      4,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ]
+  },
+  "faults": {
+    "seed": 134579,
+    "trials": 720,
+    "per_cell_error": 0.01,
+    "wrong": 0,
+    "distance_from_tie_min": 2.162000077538316,
+    "max_prediction_difference": 0.02973724195935562,
+    "equal_channels_refused": 10
+  },
+  "inversion": [
+    {
+      "site": "Amman",
+      "day": "2027-03-20",
+      "contrasts": [
+        5.526218559808883,
+        6.063693042890106,
+        6.199473969431619,
+        6.06550466659121,
+        5.530155005740016
+      ]
+    },
+    {
+      "site": "Amman",
+      "day": "2027-06-21",
+      "contrasts": [
+        6.454373243471741,
+        6.910952193465587,
+        7.014408234235446,
+        6.9109021171904415,
+        6.454427175295537
+      ]
+    },
+    {
+      "site": "Amman",
+      "day": "2027-12-21",
+      "contrasts": [
+        3.662191700891179,
+        4.242635154178038,
+        4.404074832551533,
+        4.242555428155352,
+        3.6621264793017896
+      ]
+    },
+    {
+      "site": "Sydney",
+      "day": "2027-03-20",
+      "contrasts": [
+        5.458592661133243,
+        5.986208535770897,
+        6.118154324472142,
+        5.984218031930298,
+        5.454552722630736
+      ]
+    },
+    {
+      "site": "Sydney",
+      "day": "2027-06-21",
+      "contrasts": [
+        3.467810318093466,
+        4.045013410966842,
+        4.206930881919844,
+        4.044951438411579,
+        3.4677767776485915
+      ]
+    },
+    {
+      "site": "Sydney",
+      "day": "2027-12-21",
+      "contrasts": [
+        6.434997946443263,
+        6.882881637889098,
+        6.983739526965314,
+        6.882842907118581,
+        6.4350786804126106
+      ]
+    }
+  ],
+  "camera": {
+    "simulated": true,
+    "site": "Amman",
+    "timestamp": "2027-06-21T12:38:00+03:00",
+    "white_point_cd_m2": 32.0,
+    "corners": [
+      [
+        44,
+        40
+      ],
+      [
+        951,
+        67
+      ],
+      [
+        908,
+        665
+      ],
+      [
+        69,
+        610
+      ]
+    ],
+    "epsilon": 0.02,
+    "tests": {
+      "intact": {
+        "slot": 3,
+        "status": "separated",
+        "held_out": {
+          "pixels": 180,
+          "min_inconsistent_pixels": 0,
+          "max_abs_residual": 0.007640876791751849,
+          "mean_abs_residual": 0.0043358245722176425
+        },
+        "contrast_floor": 3.3043519629176927,
+        "sha256": "bfd6537fdc04428e100e17c32be7cef24cb7b2f229c9217e8da0f4ad4e227624"
+      },
+      "one_bad_cell": {
+        "slot": 3,
+        "status": "separated",
+        "held_out": {
+          "pixels": 180,
+          "min_inconsistent_pixels": 0,
+          "max_abs_residual": 0.007692249915881799,
+          "mean_abs_residual": 0.004964090731874602
+        },
+        "contrast_floor": 3.652203612057525,
+        "sha256": "54b2588d6ce2b479ffa35db59044793f0d012084ff2c7efeaec57eb4fe174ffa"
+      },
+      "held_out_mismatch": {
+        "slot": null,
+        "status": "spatial mismatch",
+        "held_out": {
+          "pixels": 180,
+          "min_inconsistent_pixels": 9,
+          "max_abs_residual": 0.8879993928932584,
+          "mean_abs_residual": 0.04535646979829839
+        },
+        "contrast_floor": null,
+        "sha256": "d845250240f3d9f4943b5972d0e2cdcf0ee00800eda2d023255dd585c51c8feb"
+      },
+      "no_sun": {
+        "slot": null,
+        "status": "unresolved",
+        "held_out": {
+          "pixels": 180,
+          "min_inconsistent_pixels": 0,
+          "max_abs_residual": 0.001070151288238716,
+          "mean_abs_residual": 0.0002374683994292599
+        },
+        "contrast_floor": null,
+        "sha256": "ee1b449893773aefad7c48eaa9442b736b9faf6a64f88dc89a3d0ba5585b654e"
+      },
+      "clipped": {
+        "slot": null,
+        "status": "clipping risk",
+        "held_out": {
+          "pixels": 180,
+          "min_inconsistent_pixels": 9,
+          "max_abs_residual": 0.9577190978125132,
+          "mean_abs_residual": 0.048831185783901554
+        },
+        "contrast_floor": null,
+        "sha256": "203b1e29f91434fe2c829f89b95deed6b158f329010cc44fce8b73109ea5c82b"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "simulated": true,
+  "model": "geometric",
+  "spa": "d4181aaa490f90bd6da2df6c435fefd849008ae7",
+  "height_um": 35400,
+  "wall_um": 300,
+  "pdf": "fb5e9139171af3402a82482862ae488734a6f7e00c391c7cc02f77a301d2d58c",
+  "sites": [
+    {
+      "name": "Amman",
+      "days": 31,
+      "minutes": 44640,
+      "above_horizon_or_grazing": 26436,
+      "outside_guard": 22933,
+      "at_appointments": 465,
+      "outside_reach_excess_um": 519.4406507459216,
+      "appointment_side_clear_um": 484.1310831201454,
+      "appointment_end_clear_um": 9231.622738606486
+    },
+    {
+      "name": "Blacksburg",
+      "days": 31,
+      "minutes": 44640,
+      "above_horizon_or_grazing": 27322,
+      "outside_guard": 23819,
+      "at_appointments": 465,
+      "outside_reach_excess_um": 651.9167720007326,
+      "appointment_side_clear_um": 393.84130655111403,
+      "appointment_end_clear_um": 5770.837437500351
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # Making a film pair
 
+Use [Fieldbook](../Fieldbook.html) for design, scheduling and field tools.
+Read [planning and season search](planning.md) for the solid-substrate
+compiler or [Meridian](meridian.md) for a repeating clock. This guide
+also covers the ten air-gap designs.
+
 ## Read one first
 
 Open [Sunpost.html](../Sunpost.html). Select an edition and compare the cities
@@ -27,7 +32,7 @@ Python `tzdata` package. In the extracted release kit, from the directory with
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install downloads/sunpost_optics-0.1.0-py3-none-any.whl
+python -m pip install downloads/sunpost_optics-0.2.0-py3-none-any.whl
 python -m pip install "pytest>=8" "pypdf>=4" "pypdfium2>=4"
 sunpost --help
 sunpost verify editions/postcard

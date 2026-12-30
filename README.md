@@ -1,30 +1,72 @@
 # Sunpost
 
-**One plate, different stories in different skies.** Mount identical copies
-relative to local true north and level. In Reykjavík a whale dives, in Lisbon
-a sailboat crosses the river, in Dakar a bird comes home. With a fully diffuse
-sky all three can show the same lighthouse.
+**Compile sunlight into a movie.** Put identical copies of a passive display
+in Amman and Blacksburg. At local solar noon a heart pulses in one city and
+a boat crosses the other. The Sun selects the picture. There is no motor,
+battery, electronics or connection between the copies.
 
-**[Download the complete kit](https://github.com/nazeeh111/Sunpost/archive/refs/tags/v0.1.0.zip)** · [Illustrated field guide](Sunpost.pdf) · [Results and assumptions](docs/validation.md)
+**[Download the complete kit](https://github.com/nazeeh111/Sunpost/archive/refs/tags/v0.2.0.zip)** ·
+[Offline Fieldbook](Fieldbook.html) · [How to design a plate](docs/planning.md) ·
+[Evidence and limitations](docs/verification-02.md)
 
-Extract the ZIP and open [Tour.html](Tour.html) in a browser. Press **Play**.
-Try [the editor](synchronized/Studio.html) to draw your own story or
-[the simulator](Sunpost.html) to compare ten designs. Each page works
-offline. For a single page, open the file on GitHub and use **Download raw
-file**. Save it with the `.html` extension before opening it.
+![Simulated Daylight screens in Amman and Blacksburg with two moving light paths inside one cell](docs/media/Daylight.gif)
+
+The loop compresses 54 solar minutes into seconds. Both screens use a
+fixed exposure. The center shows where the two beams land in one cell.
+The labels above each display are civil times. [Source and light readings](routes/checks/loop.json)
+
+**Simulation only.** The print files have been checked digitally.
+No physical prototype has been measured. Direct sunlight, accurate
+alignment and a shaded diffuser are essential. The same light can recur
+elsewhere. The design cannot authenticate a location.
+
+## Try it in a minute
+
+Extract the kit and open **Fieldbook.html** in a browser. The compiler,
+example movies, simulator and downloads are in that file. No account,
+Python installation or network connection is needed. On GitHub, use
+**Download raw file** to save an individual HTML file before opening it.
+
+1. Move the time slider. Switch to **Inside a pixel** to see both
+   geographic addresses on the same print.
+2. Choose **What collides at noon?** Two different year-round messages
+   would need the same incoming ray. Inspect the suggested timing change.
+3. Choose **Daylight** and **Find dates**. Try Austin in 2027. The
+   unchanged plate supports two six-day runs of the Amman film under
+   the specified conditions. To design for another site, edit a movie
+   and use **Find the longest season**.
+4. Download a print kit. It contains the films, a reusable project,
+   a timetable and any stop templates. The [Python replay](#compile-your-first-plate)
+   compares the masks with a separate implementation and generates a PDF.
+
+## What the compiler decides
+
+| Need | Example and result | Inspect |
+|---|---|---|
+| Keep the same solar times in two nearby latitude bands | **Daylight** supports June 6–July 6, 2027 in Amman and Blacksburg, with three ±2 minute windows at 11:33, 12:00 and 12:27. Geometric protection uses a fin array. | [Build](routes/daylight/BUILD.md) · [A4 films](routes/daylight/film-pair.pdf) · [Checks](routes/checks/daylight.json) |
+| Fit three films through the year | **Crossing** searches 26 stock options and stepped time changes. A second optimizer agrees on a maximum shift of 60 minutes and 175 minutes total. Other appearances are possible. | [Schedule](routes/crossing/schedule.csv) · [Independent optimization](routes/checks/crossing-milp.json) |
+| Keep exact times across the date line and high latitudes | **Voyage** fits nine dated appointments in Reykjavík, Kiritimati and Ushuaia with no retiming. | [Inputs](examples/voyage.json) · [Films](routes/voyage/film-pair.pdf) |
+| Play a clock every day | **Meridian** supports two independent five-frame films at 31.5°–37.5° north and south. The physical illumination still has to be adequate. | [Annual clock](docs/meridian.md) · [Why two is sharp at noon](docs/meridian-theory.md) |
+| Diagnose a reading | **Observatory** uses a reference row to estimate ten optical contributions from a single capture and can abstain when the measurements disagree. | [Try the damaged image](docs/witness.md) · [Results](meridian/readback/readback.json) |
+
+[How the solver works](docs/planning.md) distinguishes a physical
+contradiction, a rejected manufacturing option and a missing measurement.
+The sample plates encode original, changeable images. They have no
+hard-coded city selector.
+
+## More ways to use sunlight
+
+The [illustrated field guide](Sunpost.pdf) covers the earlier air-gap
+collection. Open [Tour](Tour.html) to compare a three-city program,
+[Studio](synchronized/Studio.html) to edit it, or the
+[simulator](Sunpost.html) to inspect all ten air-gap editions.
 
 ![Computed screen readings in three cities as the light changes](docs/media/Lighthouse.gif)
 
-The loop compresses 72 minutes into seconds. The Sun's angle selects the
-printed image continuously. A controlled mix of light fields changes the
-weather in all three simulations together. The changing display white point
-is labeled. Real clouds and haze will vary from place to place.
-
-**Research status.** All ten designs are simulated. No physical prototype
-has been built or measured. The device has two patterned sheets, an air gap,
-a diffusing screen and a shade. It needs no battery, clock, tracking or moving
-parts. It senses incoming light. The same directional light field can recur
-at another location or time. It cannot enforce geographic access.
+A whale dives in Reykjavík, a sailboat crosses Lisbon and a bird returns to
+Dakar. A controlled mix of direct and diffuse light can change all three
+pictures to a shared lighthouse. The loop compresses 72 minutes into seconds.
+The changing white point is labeled. Real clouds and haze vary by site.
 
 ## Watch the same print go around the world
 
@@ -93,8 +135,11 @@ environment, run the following in a POSIX shell.
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install downloads/sunpost_optics-0.1.0-py3-none-any.whl
+python -m pip install downloads/sunpost_optics-0.2.0-py3-none-any.whl
 python -m pip install "pytest>=8" "pypdf>=4" "pypdfium2>=4"
+sunpost plan examples/daylight.json -o my-design
+sunpost check-plan my-design --job examples/daylight.json
+sunpost scan-plan my-design --track 1 --date 2027-06-21 -o first-day
 sunpost check examples/postcard.json
 sunpost compile examples/postcard.json -o first
 sunpost verify first
@@ -106,6 +151,14 @@ python -m pytest -q
 The second install adds test tools. To develop from source, use
 `python -m pip install ".[test]"` in place of both installs. The JavaScript
 pages and guide can be used without Python.
+
+To import a Fieldbook download instead, run
+`sunpost plan Sunpost-film-kit.zip -o my-import`. The program compares
+the actual SVGs, recomputes the appointment times and makes a PDF.
+Use `sunpost best-season examples/daylight.json --year 2027 -o year`
+to search for the longest continuous run of the same solar hours.
+The [reproduction commands](docs/verification-02.md) include the
+optional Rattle replay.
 
 The folder `first` contains the matched film positives in PDF and SVG, an
 STL and DXF spacer, seat coordinates, a base template, the schedule, a
@@ -156,6 +209,7 @@ without checking its origin. Python can verify the examples without it.
 |---|---|
 | [src/sunpost](src/sunpost) | Compiler, optical models, physical simulation, offline viewer and Studio |
 | [examples](examples) | Original artwork, drawing programs, input jobs and an intentional collision |
+| [routes](routes) · [meridian](meridian) | Fixed and repeating film pairs, source requests, measurement examples, calendars, print and optical checks |
 | [editions](editions) | Ten print runs and two optional accessories |
 | [synchronized](synchronized) · [hood](hood) | Alternative timing print, editor, evidence and viewing shade |
 | [docs](docs) | Assumptions, equations, diagrams, reference links and operating limits |

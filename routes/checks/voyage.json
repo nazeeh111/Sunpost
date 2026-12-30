@@ -1,0 +1,66 @@
+{
+  "simulated": true,
+  "reference": "d4181aaa490f90bd6da2df6c435fefd849008ae7",
+  "aim_deg": 0.35,
+  "print_check": {
+    "pdf_sha256": "2d396ac04a1d4f3fbd7ea5d6f2f38062312cd03e63fe2e9d12a5b19dabab27e4",
+    "plate_mm": [
+      372.0,
+      276.0
+    ],
+    "entrance": {
+      "page_mm": [
+        384.0000222222222,
+        288.0000166666667
+      ],
+      "clear_rectangles": 88,
+      "marks": 10,
+      "worst_delta_um": 0.18333333334885538
+    },
+    "code": {
+      "page_mm": [
+        384.0000222222222,
+        288.0000166666667
+      ],
+      "clear_rectangles": 380,
+      "marks": 10,
+      "worst_delta_um": 0.18333333334885538
+    },
+    "decoded_bits": 792,
+    "tiles_read": 2252800,
+    "distinct_clear_states": 10
+  },
+  "integer_solar_minutes": true,
+  "sites": [
+    {
+      "name": "Reykjavík",
+      "days": 1,
+      "samples": 21,
+      "peak_clock_error_seconds": 1.8442819118499756,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 21,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.262282703165514
+    },
+    {
+      "name": "Kiritimati",
+      "days": 1,
+      "samples": 21,
+      "peak_clock_error_seconds": 1.1129920482635498,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 21,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.26767996903615515
+    },
+    {
+      "name": "Ushuaia",
+      "days": 1,
+      "samples": 21,
+      "peak_clock_error_seconds": 0.7387809753417969,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 21,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.27096959176272356
+    }
+  ]
+}

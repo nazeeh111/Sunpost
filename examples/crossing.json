@@ -1,0 +1,47 @@
+{
+  "title": "Flight, bridge and dive",
+  "size": [
+    11,
+    8
+  ],
+  "max_mm": [
+    405,
+    285
+  ],
+  "hold": 3,
+  "step": 5,
+  "move": 90,
+  "light": "hood",
+  "tracks": [
+    {
+      "name": "Amman",
+      "lat": 31.95,
+      "lon": 35.93,
+      "zone": "Asia/Amman",
+      "date": "annual",
+      "start": "11:00",
+      "every": 60,
+      "frames": "frames/flight.gif"
+    },
+    {
+      "name": "Blacksburg",
+      "lat": 37.23,
+      "lon": -80.41,
+      "zone": "America/New_York",
+      "date": "annual",
+      "start": "11:00",
+      "every": 60,
+      "frames": "frames/crossing.gif"
+    },
+    {
+      "name": "Cape Town",
+      "lat": -33.92,
+      "lon": 18.42,
+      "zone": "Africa/Johannesburg",
+      "date": "annual",
+      "start": "11:00",
+      "every": 60,
+      "frames": "frames/dive.gif"
+    }
+  ]
+}

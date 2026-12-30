@@ -1,0 +1,13 @@
+{
+  "executed": true,
+  "controls": 10,
+  "negative_controls": 6,
+  "half_plane_tests": 25380,
+  "printed_bits": 1800,
+  "meets_ten_percent": true,
+  "input_sha256": "345c21e2b75f58d54541647e0775fffc1dc36235b63b2b24204020d8e9aa9259",
+  "expected_sha256": "f9869dd85eaf99cb17fb00f21110b115b6aaf05cd8c86deb79cbcc033b3614c4",
+  "records": 27191,
+  "output_sha256": "f9869dd85eaf99cb17fb00f21110b115b6aaf05cd8c86deb79cbcc033b3614c4",
+  "checker_sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259"
+}

@@ -17,9 +17,17 @@ def main():
     p.add_argument("--runner", type=Path, help="Optional Linux runner forwarding ANTT_CACHE_DIR")
     p.add_argument("--work", type=Path, required=True, help="A fresh project-local directory")
     p.add_argument("--report", type=Path)
-    p.add_argument("--paired", action="store_true", help="check the complementary group theorems")
+    group = p.add_mutually_exclusive_group()
+    group.add_argument(
+        "--annual", action="store_true", help="check the annual channel and witness-strip counts"
+    )
+    group.add_argument(
+        "--paired", action="store_true", help="check the complementary group theorems"
+    )
     a = p.parse_args()
-    src = Path(__file__).parents[1] / ("theory/paired" if a.paired else "theory/src")
+    src = Path(__file__).parents[1] / (
+        "theory/annual" if a.annual else "theory/paired" if a.paired else "theory/src"
+    )
     base = a.work.resolve()
     lib = a.lib.resolve()
     base.mkdir(exist_ok=False)
@@ -52,6 +60,18 @@ def main():
         claims = ["overlap", "impossible", "arbitrary", "pointwise-optimal", "quota-optimal"]
         if a.paired:
             claims = ["minimum", "attained", "complement", "both-errors", "constant-area"]
+        if a.annual:
+            claims = [
+                "no-three",
+                "count",
+                "cap",
+                "ceiling",
+                "required-length",
+                "triangle",
+                "decode-three",
+                "uncertainty",
+                "forecast",
+            ]
         flags = [arg for name in claims for arg in ["--show", "SolarFilm." + name]]
         checked = subprocess.run(
             [*runner, tool, "--kernel", "both", "--allow-native-ext", "nat", *flags, cache],

@@ -1,0 +1,15 @@
+{
+  "executed": true,
+  "controls": 10,
+  "negative_controls": 6,
+  "containment": 48,
+  "printed_bits": 528,
+  "disjoint_masks": 15,
+  "guard_checks": 459,
+  "minimum_extra_um": 15,
+  "input_sha256": "552009cfbb810c90893bb72f15c5918f14b153a4a3c327a77c70ffc031f0ad2a",
+  "expected_sha256": "9f78c535819b7528d542553c35ab77edc1ac7ce69cb09ce37344d33ebb1e8957",
+  "records": 1063,
+  "output_sha256": "9f78c535819b7528d542553c35ab77edc1ac7ce69cb09ce37344d33ebb1e8957",
+  "checker_sha256": "ca1d30377054e86ba14fa13fbd3c4a9e08189f0009a58aef005a8b30ecb44259"
+}

@@ -1,0 +1,56 @@
+{
+  "simulated": true,
+  "reference": "d4181aaa490f90bd6da2df6c435fefd849008ae7",
+  "aim_deg": 0.35,
+  "print_check": {
+    "pdf_sha256": "07576c68a02d9efc956b85f7b1c870cc3f8ffc3339eb833c66a39f3b05293dff",
+    "plate_mm": [
+      224.0,
+      188.0
+    ],
+    "entrance": {
+      "page_mm": [
+        297.0000127777777,
+        210.00000333333332
+      ],
+      "clear_rectangles": 238,
+      "marks": 10,
+      "worst_delta_um": 0.02333333330170717
+    },
+    "code": {
+      "page_mm": [
+        297.0000127777777,
+        210.00000333333332
+      ],
+      "clear_rectangles": 1118,
+      "marks": 10,
+      "worst_delta_um": 0.02388888888526708
+    },
+    "decoded_bits": 528,
+    "tiles_read": 316800,
+    "distinct_clear_states": 7
+  },
+  "integer_solar_minutes": true,
+  "sites": [
+    {
+      "name": "Amman",
+      "days": 31,
+      "samples": 2883,
+      "peak_clock_error_seconds": 1.393627405166626,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 651,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.2626951864665182
+    },
+    {
+      "name": "Blacksburg",
+      "days": 31,
+      "samples": 2883,
+      "peak_clock_error_seconds": 1.393446922302246,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 651,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.2626842152323087
+    }
+  ]
+}

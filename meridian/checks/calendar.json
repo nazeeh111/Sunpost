@@ -1,0 +1,1548 @@
+{
+  "reference": "d4181aaa490f90bd6da2df6c435fefd849008ae7",
+  "delta_t": 69,
+  "sites": [
+    {
+      "site": {
+        "name": "Amman",
+        "lat": 31.95,
+        "lon": 35.93,
+        "zone": "Asia/Amman",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 27.098500134404777,
+      "max_reference_deviation_deg": 0.03456760929599161,
+      "residual_cone_deg": 0.41448234432543096,
+      "min_geometric_hit": 0.9999999999999994,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 7.891358614829413,
+      "strongest_dark_cd_m2": 2.229519157447581,
+      "worst_paired_contrast": 3.8362976809171894,
+      "worst_utc": "2027-12-22T11:39:43+00:00",
+      "pointwise_limit_lux_for_3": 9.338260391005365,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 0,
+        "in_daylight": 1825,
+        "correct_channel_90": 232,
+        "different_channel_90": 599,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          739.8400036,
+          770.4796994333333
+        ]
+      }
+    },
+    {
+      "site": {
+        "name": "Blacksburg",
+        "lat": 37.23,
+        "lon": -80.41,
+        "zone": "America/New_York",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 22.61144728485591,
+      "max_reference_deviation_deg": 0.04117301403916958,
+      "residual_cone_deg": 0.4078393967915996,
+      "min_geometric_hit": 0.9999999999999994,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 6.59646710862255,
+      "strongest_dark_cd_m2": 2.2239944318994618,
+      "worst_paired_contrast": 3.248467145480918,
+      "worst_utc": "2027-12-21T19:24:44+00:00",
+      "pointwise_limit_lux_for_3": 5.094535683979725,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 0,
+        "in_daylight": 1825,
+        "correct_channel_90": 238,
+        "different_channel_90": 585,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          725.3164923,
+          810.82606735
+        ]
+      }
+    },
+    {
+      "site": {
+        "name": "Los Angeles",
+        "lat": 34.0522,
+        "lon": -118.2437,
+        "zone": "America/Los_Angeles",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 25.319781952445812,
+      "max_reference_deviation_deg": 0.037060153345327626,
+      "residual_cone_deg": 0.4120190597430571,
+      "min_geometric_hit": 0.9999999999999994,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 7.385382889497499,
+      "strongest_dark_cd_m2": 2.2276502229143142,
+      "worst_paired_contrast": 3.608408333138879,
+      "worst_utc": "2027-12-21T21:56:07+00:00",
+      "pointwise_limit_lux_for_3": 7.680035221982411,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 184,
+        "in_daylight": 1825,
+        "correct_channel_90": 566,
+        "different_channel_90": 875,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          696.6573561666667,
+          782.1317595
+        ]
+      }
+    },
+    {
+      "site": {
+        "name": "Tokyo",
+        "lat": 35.6762,
+        "lon": 139.6503,
+        "zone": "Asia/Tokyo",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 23.938058431764624,
+      "max_reference_deviation_deg": 0.038570860458525945,
+      "residual_cone_deg": 0.4104358762711208,
+      "min_geometric_hit": 0.9999999999999993,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 6.985485302881562,
+      "strongest_dark_cd_m2": 2.22590587402625,
+      "worst_paired_contrast": 3.4266653241258145,
+      "worst_utc": "2027-12-22T04:44:41+00:00",
+      "pointwise_limit_lux_for_3": 6.369458034266371,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 99,
+        "in_daylight": 1825,
+        "correct_channel_90": 1172,
+        "different_channel_90": 27,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          684.9601615166666,
+          715.5971935666666
+        ]
+      }
+    },
+    {
+      "site": {
+        "name": "Cape Town",
+        "lat": -33.9249,
+        "lon": 18.4241,
+        "zone": "Africa/Johannesburg",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 25.427823697385673,
+      "max_reference_deviation_deg": 0.03655324084934214,
+      "residual_cone_deg": 0.4211951990158139,
+      "min_geometric_hit": 0.9999999999999994,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 7.416411314644599,
+      "strongest_dark_cd_m2": 2.4131870865933998,
+      "worst_paired_contrast": 3.6224251657435316,
+      "worst_utc": "2027-06-21T12:53:05+00:00",
+      "pointwise_limit_lux_for_3": 7.7815803112175566,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 0,
+        "in_daylight": 1825,
+        "correct_channel_90": 68,
+        "different_channel_90": 1140,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          749.8634854666667,
+          780.5034152166667
+        ]
+      }
+    },
+    {
+      "site": {
+        "name": "Sydney",
+        "lat": -33.8688,
+        "lon": 151.2093,
+        "zone": "Australia/Sydney",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 25.475538072072002,
+      "max_reference_deviation_deg": 0.036896445096142476,
+      "residual_cone_deg": 0.4208467120033522,
+      "min_geometric_hit": 0.9999999999999994,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 7.430101316096921,
+      "strongest_dark_cd_m2": 2.4132554523932304,
+      "worst_paired_contrast": 3.628617429150373,
+      "worst_utc": "2027-06-21T04:01:52+00:00",
+      "pointwise_limit_lux_for_3": 7.826446270151973,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 475,
+        "in_daylight": 1825,
+        "correct_channel_90": 934,
+        "different_channel_90": 646,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          704.7141231666667,
+          789.3613877333333
+        ]
+      }
+    },
+    {
+      "site": {
+        "name": "Santiago",
+        "lat": -33.4489,
+        "lon": -70.6693,
+        "zone": "America/Santiago",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 25.830936798014815,
+      "max_reference_deviation_deg": 0.036288167122121504,
+      "residual_cone_deg": 0.4214338893726752,
+      "min_geometric_hit": 0.9999999999999994,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 7.531843915688179,
+      "strongest_dark_cd_m2": 2.413750916712126,
+      "worst_paired_contrast": 3.674584847331215,
+      "worst_utc": "2027-06-21T18:49:31+00:00",
+      "pointwise_limit_lux_for_3": 8.159885189865776,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 0,
+        "in_daylight": 1825,
+        "correct_channel_90": 0,
+        "different_channel_90": 978,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          759.03940245,
+          836.8771374333334
+        ]
+      }
+    },
+    {
+      "site": {
+        "name": "Buenos Aires",
+        "lat": -34.6037,
+        "lon": -58.3816,
+        "zone": "America/Argentina/Buenos_Aires",
+        "pressure": 1010.0,
+        "temperature": 15.0
+      },
+      "year": 2027,
+      "days": 365,
+      "appointments": 1825,
+      "samples": 5475,
+      "lower_altitude_deg": 24.85157066900997,
+      "max_reference_deviation_deg": 0.03731784840728348,
+      "residual_cone_deg": 0.4204794729635547,
+      "min_geometric_hit": 0.9999999999999994,
+      "pixel_decisions": 985500,
+      "wrong": 0,
+      "weakest_white_cd_m2": 7.250516895739054,
+      "strongest_dark_cd_m2": 2.4123371703184313,
+      "worst_paired_contrast": 3.547253442373268,
+      "worst_utc": "2027-06-21T18:00:21+00:00",
+      "pointwise_limit_lux_for_3": 7.237897959394029,
+      "fails_at_200_lux": 5475,
+      "fails_at_design_light": 0,
+      "same_civil_label": {
+        "within_window": 0,
+        "in_daylight": 1825,
+        "correct_channel_90": 35,
+        "different_channel_90": 1337,
+        "total": 1825,
+        "solar_noon_clock_minutes": [
+          757.0861469666667,
+          787.7263669333333
+        ]
+      }
+    }
+  ],
+  "lighting": {
+    "direct_lux": 85000,
+    "diffuse_lux": 9000,
+    "viewer_lux": 10,
+    "clear": 0.88,
+    "optical_density": 4.2,
+    "transmit": 0.48,
+    "reflect": 0.3
+  },
+  "band": {
+    "latitude_mdeg": [
+      31500,
+      37500
+    ],
+    "minutes": [
+      -120,
+      -60,
+      0,
+      60,
+      120
+    ],
+    "hold_minutes": 5,
+    "thickness_um": 10000,
+    "thickness_error_um": 80,
+    "index_ppm": [
+      1480000,
+      1505000
+    ],
+    "cone_mdeg": 720,
+    "shift_um": 45,
+    "source_edge_um": 12,
+    "code_edge_um": 12,
+    "reserve_um": 10,
+    "min_feature_um": 180,
+    "isolated": true
+  },
+  "summary": {
+    "days": 2920,
+    "appointments": 14600,
+    "samples": 43800,
+    "pixel_decisions": 7884000,
+    "wrong": 0,
+    "fails_at_design_light": 0,
+    "fails_at_200_lux": 43800,
+    "lower_altitude_deg": 22.61144728485591,
+    "residual_cone_deg": 0.4078393967915996,
+    "min_geometric_hit": 0.9999999999999993,
+    "worst_paired_contrast": 3.248467145480918,
+    "pointwise_limit_lux_for_3": 5.094535683979725,
+    "max_reference_deviation_deg": 0.04117301403916958,
+    "same_civil_label": {
+      "within_window": 758,
+      "correct_channel_90": 3245,
+      "different_channel_90": 6187,
+      "in_daylight": 14600,
+      "total": 14600
+    }
+  },
+  "geometry": {
+    "as_printed": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "admitted": true,
+      "open_fraction": 0.001657019063579853,
+      "dimensions_um": [
+        14440,
+        17620
+      ],
+      "half_um": [
+        340,
+        310
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": true,
+      "miss_bound": 0.085598309
+    },
+    "parallel": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "admitted": true,
+      "open_fraction": 0.001042218660997168,
+      "dimensions_um": [
+        14180,
+        17620
+      ],
+      "half_um": [
+        210,
+        310
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": true,
+      "miss_bound": 0.115964756
+    },
+    "smaller_partition": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "admitted": true,
+      "open_fraction": 0.0017536251013519884,
+      "dimensions_um": [
+        14480,
+        17580
+      ],
+      "half_um": [
+        360,
+        310
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": true,
+      "miss_bound": 0.082813225
+    },
+    "allow_repeats": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": false
+      },
+      "admitted": true,
+      "open_fraction": 0.002678553276272186,
+      "dimensions_um": [
+        9740,
+        16160
+      ],
+      "half_um": [
+        340,
+        310
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": false,
+      "miss_bound": 0.085598309
+    },
+    "air_allow_repeats": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1000000,
+          1000000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": false
+      },
+      "admitted": true,
+      "open_fraction": 0.0008346749916108501,
+      "dimensions_um": [
+        28440,
+        46440
+      ],
+      "half_um": [
+        520,
+        530
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": false,
+      "miss_bound": 0.311720359
+    },
+    "more_minutes": {
+      "admitted": false,
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -80,
+          -40,
+          0,
+          40,
+          80,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "reason": "No printable set of dividers. Increase time spacing, reduce hold or use thicker measured stock"
+    },
+    "wider_band": {
+      "admitted": false,
+      "config": {
+        "latitude_mdeg": [
+          30000,
+          40000
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "reason": "A window reaches low Sun. Narrow the latitude band or shorten the day"
+    },
+    "tropics": {
+      "admitted": false,
+      "config": {
+        "latitude_mdeg": [
+          22000,
+          36000
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 10000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "reason": "North and south share a ray or lack a printable gap. Move farther from the tropics, reduce the span, or improve alignment"
+    },
+    "4000_um": {
+      "admitted": false,
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 4000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "reason": "North and south share a ray or lack a printable gap. Move farther from the tropics, reduce the span, or improve alignment"
+    },
+    "6000_um": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 6000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "admitted": true,
+      "open_fraction": 0.0010390285083446977,
+      "dimensions_um": [
+        8700,
+        10620
+      ],
+      "half_um": [
+        160,
+        150
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": true,
+      "miss_bound": 0.164409955
+    },
+    "8000_um": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 8000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "admitted": true,
+      "open_fraction": 0.001409078879010361,
+      "dimensions_um": [
+        11560,
+        14120
+      ],
+      "half_um": [
+        250,
+        230
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": true,
+      "miss_bound": 0.109732564
+    },
+    "12000_um": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 12000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "admitted": true,
+      "open_fraction": 0.0018337969766953602,
+      "dimensions_um": [
+        17320,
+        21120
+      ],
+      "half_um": [
+        430,
+        390
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": true,
+      "miss_bound": 0.071725059
+    },
+    "15000_um": {
+      "config": {
+        "latitude_mdeg": [
+          31500,
+          37500
+        ],
+        "minutes": [
+          -120,
+          -60,
+          0,
+          60,
+          120
+        ],
+        "hold_minutes": 5,
+        "thickness_um": 15000,
+        "thickness_error_um": 80,
+        "index_ppm": [
+          1480000,
+          1505000
+        ],
+        "cone_mdeg": 720,
+        "shift_um": 45,
+        "source_edge_um": 12,
+        "code_edge_um": 12,
+        "reserve_um": 10,
+        "min_feature_um": 180,
+        "isolated": true
+      },
+      "admitted": true,
+      "open_fraction": 0.001998490964015943,
+      "dimensions_um": [
+        21640,
+        26360
+      ],
+      "half_um": [
+        570,
+        500
+      ],
+      "minimum_cosine": 0.366683989,
+      "isolated": true,
+      "miss_bound": 0.059573242
+    }
+  },
+  "collision": {
+    "minutes": 0,
+    "declinations_deg": [
+      -2.639999999999999,
+      2.639999999999999
+    ],
+    "common_enu": [
+      -0.0,
+      -0.5677000720068375,
+      0.8232354634267353
+    ],
+    "elevation_deg": 55.41000000000001
+  },
+  "latitude_limits": {
+    "0": {
+      "max_abs_lat_deg": 46.5,
+      "minimum_spacing_strict_deg": 47.0,
+      "site_limit": 2
+    },
+    "1": {
+      "max_abs_lat_deg": 45.15039112104888,
+      "minimum_spacing_strict_deg": 48.46986925345088,
+      "site_limit": 2
+    },
+    "2": {
+      "max_abs_lat_deg": 40.70450452667866,
+      "minimum_spacing_strict_deg": 53.320448615673314,
+      "site_limit": 2
+    }
+  },
+  "marginal_test": {
+    "sample_count": 84,
+    "tightest": {
+      "D": 0.002,
+      "S": 0,
+      "miss": 0.010170364484262784,
+      "limit": 0.010269129818870747,
+      "slack": 9.876533460795311e-05
+    },
+    "trials": [
+      {
+        "D": 0.002,
+        "S": 0,
+        "miss": 0.010170364484262784,
+        "limit": 0.010269129818870747,
+        "slack": 9.876533460795311e-05
+      },
+      {
+        "D": 0.002,
+        "S": 0.001,
+        "miss": 0.010641063971471021,
+        "limit": 0.011861764673293912,
+        "slack": 0.0012207007018228966
+      },
+      {
+        "D": 0.002,
+        "S": 0.005,
+        "miss": 0.012528669734564124,
+        "limit": 0.018232304090986577,
+        "slack": 0.005703634356422405
+      },
+      {
+        "D": 0.002,
+        "S": 0.02,
+        "miss": 0.0196112628629046,
+        "limit": 0.042121826907334056,
+        "slack": 0.022510564044429415
+      },
+      {
+        "D": 0.0027288426606428373,
+        "S": 0,
+        "miss": 0.011901888758720891,
+        "limit": 0.012035444601645233,
+        "slack": 0.00013355584292429334
+      },
+      {
+        "D": 0.0027288426606428373,
+        "S": 0.001,
+        "miss": 0.012356334584409434,
+        "limit": 0.013565112311227858,
+        "slack": 0.0012087777268183775
+      },
+      {
+        "D": 0.0027288426606428373,
+        "S": 0.005,
+        "miss": 0.014178795519454002,
+        "limit": 0.019683783149558362,
+        "slack": 0.005504987630104319
+      },
+      {
+        "D": 0.0027288426606428373,
+        "S": 0.02,
+        "miss": 0.021026390942756934,
+        "limit": 0.042628798793297756,
+        "slack": 0.021602407850540795
+      },
+      {
+        "D": 0.003723291133272139,
+        "S": 0,
+        "miss": 0.013928780175722633,
+        "limit": 0.014113533869872385,
+        "slack": 0.00018475369414971965
+      },
+      {
+        "D": 0.003723291133272139,
+        "S": 0.001,
+        "miss": 0.014368019041461011,
+        "limit": 0.015580234434614471,
+        "slack": 0.0012122153931534152
+      },
+      {
+        "D": 0.003723291133272139,
+        "S": 0.005,
+        "miss": 0.016126765656622077,
+        "limit": 0.02144703669358282,
+        "slack": 0.005320271036960755
+      },
+      {
+        "D": 0.003723291133272139,
+        "S": 0.02,
+        "miss": 0.022738653030171085,
+        "limit": 0.04344754516471412,
+        "slack": 0.020708892134543078
+      },
+      {
+        "D": 0.005080137841233114,
+        "S": 0,
+        "miss": 0.016294735370311786,
+        "limit": 0.016561417932283305,
+        "slack": 0.00026668256197148743
+      },
+      {
+        "D": 0.005080137841233114,
+        "S": 0.001,
+        "miss": 0.016720870567751622,
+        "limit": 0.017965151352184853,
+        "slack": 0.0012442807844332826
+      },
+      {
+        "D": 0.005080137841233114,
+        "S": 0.005,
+        "miss": 0.01842541135751319,
+        "limit": 0.023580085031791043,
+        "slack": 0.00515467367427791
+      },
+      {
+        "D": 0.005080137841233114,
+        "S": 0.02,
+        "miss": 0.024801265743064516,
+        "limit": 0.044636086330314254,
+        "slack": 0.019834820587249724
+      },
+      {
+        "D": 0.0069314484315514645,
+        "S": 0,
+        "miss": 0.019119943180077037,
+        "limit": 0.019449081097969785,
+        "slack": 0.00032913791789279667
+      },
+      {
+        "D": 0.0069314484315514645,
+        "S": 0.001,
+        "miss": 0.0195250673998717,
+        "limit": 0.020789847373030794,
+        "slack": 0.0012647799731591025
+      },
+      {
+        "D": 0.0069314484315514645,
+        "S": 0.005,
+        "miss": 0.021145564279050233,
+        "limit": 0.026152912473274822,
+        "slack": 0.005007348194224548
+      },
+      {
+        "D": 0.0069314484315514645,
+        "S": 0.02,
+        "miss": 0.027276788236938576,
+        "limit": 0.04626440659918994,
+        "slack": 0.01898761836225138
+      },
+      {
+        "D": 0.00945741609003176,
+        "S": 0,
+        "miss": 0.022364726588223083,
+        "limit": 0.022861430924643645,
+        "slack": 0.0004967043364205725
+      },
+      {
+        "D": 0.00945741609003176,
+        "S": 0.001,
+        "miss": 0.022758525435218724,
+        "limit": 0.024139230054864114,
+        "slack": 0.0013807046196453454
+      },
+      {
+        "D": 0.00945741609003176,
+        "S": 0.005,
+        "miss": 0.024333720823202398,
+        "limit": 0.029250426575745985,
+        "slack": 0.004916705752543549
+      },
+      {
+        "D": 0.00945741609003176,
+        "S": 0.02,
+        "miss": 0.030239736309373044,
+        "limit": 0.04841741352905301,
+        "slack": 0.01817767721968
+      },
+      {
+        "D": 0.012903900242964322,
+        "S": 0,
+        "miss": 0.026165476526716858,
+        "limit": 0.026902223057801013,
+        "slack": 0.0007367465310841315
+      },
+      {
+        "D": 0.012903900242964322,
+        "S": 0.001,
+        "miss": 0.026547456040204143,
+        "limit": 0.028117055043180943,
+        "slack": 0.001569599002976818
+      },
+      {
+        "D": 0.012903900242964322,
+        "S": 0.005,
+        "miss": 0.02807537409415317,
+        "limit": 0.03297638298470066,
+        "slack": 0.004901008890547454
+      },
+      {
+        "D": 0.012903900242964322,
+        "S": 0.02,
+        "miss": 0.03377858390214983,
+        "limit": 0.05119886276539959,
+        "slack": 0.017420278863249816
+      },
+      {
+        "D": 0.017606356735840253,
+        "S": 0,
+        "miss": 0.030743799079214984,
+        "limit": 0.03169939022689415,
+        "slack": 0.0009555911476791801
+      },
+      {
+        "D": 0.017606356735840253,
+        "S": 0.001,
+        "miss": 0.031106892417040566,
+        "limit": 0.03285125506743354,
+        "slack": 0.0017443626503930165
+      },
+      {
+        "D": 0.017606356735840253,
+        "S": 0.005,
+        "miss": 0.03255926576834278,
+        "limit": 0.037458714429591096,
+        "slack": 0.004899448661248362
+      },
+      {
+        "D": 0.017606356735840253,
+        "S": 0.02,
+        "miss": 0.037998490605861024,
+        "limit": 0.05473668703768194,
+        "slack": 0.01673819643182095
+      },
+      {
+        "D": 0.024022488679628626,
+        "S": 0,
+        "miss": 0.0360210633571616,
+        "limit": 0.037412479388725675,
+        "slack": 0.0013914160315641189
+      },
+      {
+        "D": 0.024022488679628626,
+        "S": 0.001,
+        "miss": 0.03637040295992833,
+        "limit": 0.038501377084424526,
+        "slack": 0.0021309741244961433
+      },
+      {
+        "D": 0.024022488679628626,
+        "S": 0.005,
+        "miss": 0.037767761370995356,
+        "limit": 0.042856967867219924,
+        "slack": 0.005089206496224574
+      },
+      {
+        "D": 0.024022488679628626,
+        "S": 0.02,
+        "miss": 0.04300785541249674,
+        "limit": 0.059190433302702676,
+        "slack": 0.01618257789020594
+      },
+      {
+        "D": 0.03277679596189011,
+        "S": 0,
+        "miss": 0.04263644097516672,
+        "limit": 0.04424335934499613,
+        "slack": 0.001606918369829402
+      },
+      {
+        "D": 0.03277679596189011,
+        "S": 0.001,
+        "miss": 0.04296074232888991,
+        "limit": 0.04526928989585444,
+        "slack": 0.002308547566964525
+      },
+      {
+        "D": 0.03277679596189011,
+        "S": 0.005,
+        "miss": 0.04425794774378433,
+        "limit": 0.04937301209928768,
+        "slack": 0.0051150643555033515
+      },
+      {
+        "D": 0.03277679596189011,
+        "S": 0.02,
+        "miss": 0.0491224680496386,
+        "limit": 0.06476197036216234,
+        "slack": 0.015639502312523756
+      },
+      {
+        "D": 0.044721359549995794,
+        "S": 0,
+        "miss": 0.05034618774009547,
+        "limit": 0.05245216646359182,
+        "slack": 0.0021059787234963823
+      },
+      {
+        "D": 0.044721359549995794,
+        "S": 0.001,
+        "miss": 0.05065097801736218,
+        "limit": 0.05341512986960959,
+        "slack": 0.0027641518522474318
+      },
+      {
+        "D": 0.044721359549995794,
+        "S": 0.005,
+        "miss": 0.051870139126430015,
+        "limit": 0.05726698349368067,
+        "slack": 0.0053968443672506305
+      },
+      {
+        "D": 0.044721359549995794,
+        "S": 0.02,
+        "miss": 0.056441993285433645,
+        "limit": 0.07171143458394724,
+        "slack": 0.015269441298513597
+      },
+      {
+        "D": 0.06101877689098774,
+        "S": 0,
+        "miss": 0.05944608044138522,
+        "limit": 0.06238189090666823,
+        "slack": 0.0029358104652830175
+      },
+      {
+        "D": 0.06101877689098774,
+        "S": 0.001,
+        "miss": 0.05973383119593234,
+        "limit": 0.06328188716784545,
+        "slack": 0.0035480559719131
+      },
+      {
+        "D": 0.06101877689098774,
+        "S": 0.005,
+        "miss": 0.06088483421411994,
+        "limit": 0.06688187221255439,
+        "slack": 0.005997037998434429
+      },
+      {
+        "D": 0.06101877689098774,
+        "S": 0.02,
+        "miss": 0.06520109553232334,
+        "limit": 0.08038181613021286,
+        "slack": 0.015180720597889552
+      },
+      {
+        "D": 0.08325532074018732,
+        "S": 0,
+        "miss": 0.07001323567542472,
+        "limit": 0.0744975901110582,
+        "slack": 0.004484354435633442
+      },
+      {
+        "D": 0.08325532074018732,
+        "S": 0.001,
+        "miss": 0.07028609102064975,
+        "limit": 0.0753346192273949,
+        "slack": 0.005048528206745173
+      },
+      {
+        "D": 0.08325532074018732,
+        "S": 0.005,
+        "miss": 0.07137751240154966,
+        "limit": 0.07868273569274167,
+        "slack": 0.007305223291191987
+      },
+      {
+        "D": 0.08325532074018732,
+        "S": 0.02,
+        "miss": 0.07547034257992602,
+        "limit": 0.09123817243779204,
+        "slack": 0.015767829857866067
+      },
+      {
+        "D": 0.11359533548066277,
+        "S": 0,
+        "miss": 0.08152939924734215,
+        "limit": 0.08945091049655583,
+        "slack": 0.007921511249213697
+      },
+      {
+        "D": 0.11359533548066277,
+        "S": 0.001,
+        "miss": 0.08179961534800939,
+        "limit": 0.09022497246805199,
+        "slack": 0.008425357120042554
+      },
+      {
+        "D": 0.11359533548066277,
+        "S": 0.005,
+        "miss": 0.08288047975067858,
+        "limit": 0.0933212203540366,
+        "slack": 0.010440740603357979
+      },
+      {
+        "D": 0.11359533548066277,
+        "S": 0.02,
+        "miss": 0.08693372126068766,
+        "limit": 0.1049321499264789,
+        "slack": 0.017998428665791266
+      },
+      {
+        "D": 0.1549918987548337,
+        "S": 0,
+        "miss": 0.0994280052994454,
+        "limit": 0.10818917949546088,
+        "slack": 0.00876117419601552
+      },
+      {
+        "D": 0.1549918987548337,
+        "S": 0.001,
+        "miss": 0.09966364336544242,
+        "limit": 0.10890027432211649,
+        "slack": 0.009236630956674041
+      },
+      {
+        "D": 0.1549918987548337,
+        "S": 0.005,
+        "miss": 0.10060619562942918,
+        "limit": 0.11174465362873895,
+        "slack": 0.011138457999309792
+      },
+      {
+        "D": 0.1549918987548337,
+        "S": 0.02,
+        "miss": 0.10414076661937899,
+        "limit": 0.12241107602857314,
+        "slack": 0.018270309409194163
+      },
+      {
+        "D": 0.21147425268811282,
+        "S": 0,
+        "miss": 0.11560944142038343,
+        "limit": 0.13214409148818332,
+        "slack": 0.01653465006779986
+      },
+      {
+        "D": 0.21147425268811282,
+        "S": 0.001,
+        "miss": 0.11584337813912415,
+        "limit": 0.1327922191699984,
+        "slack": 0.01694884103087424
+      },
+      {
+        "D": 0.21147425268811282,
+        "S": 0.005,
+        "miss": 0.11677912501408705,
+        "limit": 0.1353847298972587,
+        "slack": 0.018605604883171645
+      },
+      {
+        "D": 0.21147425268811282,
+        "S": 0.02,
+        "miss": 0.12028817579519746,
+        "limit": 0.1451066451244848,
+        "slack": 0.02481846932928733
+      },
+      {
+        "D": 0.2885399811814427,
+        "S": 0,
+        "miss": 0.12768676706008775,
+        "limit": 0.16356406444290453,
+        "slack": 0.03587729738281675
+      },
+      {
+        "D": 0.2885399811814427,
+        "S": 0.001,
+        "miss": 0.12792918905085293,
+        "limit": 0.16414922497987905,
+        "slack": 0.03622003592902612
+      },
+      {
+        "D": 0.2885399811814427,
+        "S": 0.005,
+        "miss": 0.12889887701391345,
+        "limit": 0.1664898671277772,
+        "slack": 0.0375909901138638
+      },
+      {
+        "D": 0.2885399811814427,
+        "S": 0.02,
+        "miss": 0.13253520687538978,
+        "limit": 0.1752672751823952,
+        "slack": 0.04273206830700538
+      },
+      {
+        "D": 0.39369010497450113,
+        "S": 0,
+        "miss": 0.1723674326273935,
+        "limit": 0.20610803898320879,
+        "slack": 0.03374060635581533
+      },
+      {
+        "D": 0.39369010497450113,
+        "S": 0.001,
+        "miss": 0.17255163615903224,
+        "limit": 0.20663023237534278,
+        "slack": 0.0340785962163106
+      },
+      {
+        "D": 0.39369010497450113,
+        "S": 0.005,
+        "miss": 0.17328845028558615,
+        "limit": 0.20871900594387877,
+        "slack": 0.03543055565829267
+      },
+      {
+        "D": 0.39369010497450113,
+        "S": 0.02,
+        "miss": 0.17605150326016406,
+        "limit": 0.21655190682588868,
+        "slack": 0.040500403565724596
+      },
+      {
+        "D": 0.5371591767636877,
+        "S": 0,
+        "miss": 0.19127564894204685,
+        "limit": 0.2659179208933269,
+        "slack": 0.07464227195128004
+      },
+      {
+        "D": 0.5371591767636877,
+        "S": 0.001,
+        "miss": 0.19145531572829144,
+        "limit": 0.26637714714062033,
+        "slack": 0.07492183141232889
+      },
+      {
+        "D": 0.5371591767636877,
+        "S": 0.005,
+        "miss": 0.1921739828732698,
+        "limit": 0.26821405212979416,
+        "slack": 0.0760400692565244
+      },
+      {
+        "D": 0.5371591767636877,
+        "S": 0.02,
+        "miss": 0.19486898466693836,
+        "limit": 0.275102445839196,
+        "slack": 0.0802334611722576
+      },
+      {
+        "D": 0.7329114385542688,
+        "S": 0,
+        "miss": 0.19596285658066914,
+        "limit": 0.35357124832068176,
+        "slack": 0.15760839174001262
+      },
+      {
+        "D": 0.7329114385542688,
+        "S": 0.001,
+        "miss": 0.19617784954071915,
+        "limit": 0.35396750742313465,
+        "slack": 0.1577896578824155
+      },
+      {
+        "D": 0.7329114385542688,
+        "S": 0.005,
+        "miss": 0.19703782138091974,
+        "limit": 0.3555525438329463,
+        "slack": 0.15851472245202658
+      },
+      {
+        "D": 0.7329114385542688,
+        "S": 0.02,
+        "miss": 0.20026271578167176,
+        "limit": 0.3614964303697401,
+        "slack": 0.16123371458806834
+      },
+      {
+        "D": 1.0,
+        "S": 0,
+        "miss": 0.26382831955597275,
+        "limit": 0.4876579348476117,
+        "slack": 0.22382961529163903
+      },
+      {
+        "D": 1.0,
+        "S": 0.001,
+        "miss": 0.2640167431637991,
+        "limit": 0.4879912268052241,
+        "slack": 0.22397448364142503
+      },
+      {
+        "D": 1.0,
+        "S": 0.005,
+        "miss": 0.2647704375951051,
+        "limit": 0.4893243946356736,
+        "slack": 0.22455395704056846
+      },
+      {
+        "D": 1.0,
+        "S": 0.02,
+        "miss": 0.2675967917125017,
+        "limit": 0.4943237739998593,
+        "slack": 0.22672698228735755
+      }
+    ]
+  },
+  "sky": {
+    "nominal": [
+      [
+        0.06439996195096469,
+        0.06786225361059005,
+        0.06355651551181027,
+        0.06785583376166994,
+        0.06440657263897646,
+        0.06439996195096469,
+        0.06786225361059005,
+        0.06355651551181027,
+        0.06785583376166994,
+        0.06440657263897646
+      ],
+      0.9092975638948448
+    ],
+    "refined": [
+      [
+        0.06440011998375243,
+        0.0678622480412474,
+        0.06355651505509959,
+        0.06785582819647833,
+        0.06440673317796344,
+        0.06440011998375243,
+        0.0678622480412474,
+        0.06355651505509959,
+        0.06785582819647833,
+        0.06440673317796344
+      ],
+      0.9092975638948447
+    ],
+    "max_change": 1.605389869790974e-07
+  },
+  "severe_light": {
+    "contrast": 3.0,
+    "normal_direct_lux": 85000,
+    "min_incidence_cos": 0.366683989,
+    "minimum_entry": 0.7225217932944463,
+    "minimum_fill": 0.001536657223439745,
+    "max_diffuse_lux_with_zero_viewer": 3710.4207106429703,
+    "max_viewer_lux_at_given_diffuse": 3.408324640279322,
+    "diffuse_lux": 2000,
+    "passes": true
+  }
+}

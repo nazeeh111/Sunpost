@@ -1,0 +1,259 @@
+{
+  "format": "sunpost-route-report/1",
+  "title": "Daylight / Pulse and passage",
+  "appointments": 6,
+  "profiles_in_size": 41,
+  "clock_step_min": 10,
+  "light_budget": [
+    85000,
+    6000,
+    5,
+    3
+  ],
+  "light_limits": {
+    "minimum_direct_normal_lux": 85000,
+    "maximum_diffuse_horizontal_lux": 6000,
+    "maximum_viewer_lux": 5,
+    "minimum_ratio": 3
+  },
+  "calendar_limits": [],
+  "annual_equal_directions": [],
+  "annual_uniform_disk_lower_bound": {
+    "continuous_strict_min": null,
+    "grid_min": 0,
+    "slots": []
+  },
+  "search": "complete in the specified finite catalogue",
+  "family": "periodic",
+  "season_tests": [
+    {
+      "radius_days": 0,
+      "feasible": true
+    },
+    {
+      "radius_days": 30,
+      "feasible": false
+    },
+    {
+      "radius_days": 15,
+      "feasible": true
+    },
+    {
+      "radius_days": 22,
+      "feasible": false
+    },
+    {
+      "radius_days": 18,
+      "feasible": false
+    },
+    {
+      "radius_days": 16,
+      "feasible": false
+    }
+  ],
+  "status": "as requested",
+  "solution": {
+    "max_move_min": 0,
+    "sum_move_min": 0,
+    "profile": 55,
+    "stock_mm": 40.0,
+    "aperture_mm": [
+      1.3,
+      0.58
+    ],
+    "size_mm": [
+      230.8,
+      193.6
+    ],
+    "season_radius_days": 15,
+    "dated_run_days": 31,
+    "direct_error_upper": 0.098127251,
+    "minimum_cos_ppm": 945665,
+    "viewer_headroom_lux": 41.882223,
+    "shifts_min": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scheduled": [
+      "11:33",
+      "12:00",
+      "12:27",
+      "11:33",
+      "12:00",
+      "12:27"
+    ]
+  },
+  "apron_clearance_um": 4135,
+  "optical_bound": {
+    "wavelength_nm": [
+      430,
+      700
+    ],
+    "axis": [
+      {
+        "fresnel_ppb": 27377397,
+        "obliquity_ppb": 1797377,
+        "D_upper_ppb": 13340526
+      },
+      {
+        "fresnel_ppb": 67577470,
+        "obliquity_ppb": 1375007,
+        "D_upper_ppb": 70262679
+      }
+    ],
+    "miss_ppb": 98127251,
+    "minimum_hit_ppb": 901872749,
+    "arbitrary_binary_frames": 6
+  },
+  "schedule": [
+    {
+      "track": 1,
+      "frame": 1,
+      "date": "2027-06-21",
+      "repeats": false,
+      "basis": "solar",
+      "requested": "11:33",
+      "scheduled": "11:33",
+      "shift_min": 0,
+      "solar_minute": 693,
+      "start_utc": "2027-06-21T09:09:03+00:00",
+      "center_utc": "2027-06-21T09:11:02.194054+00:00",
+      "end_utc": "2027-06-21T09:13:02+00:00",
+      "start_local": "2027-06-21T12:09:03+03:00",
+      "center_local": "2027-06-21T12:11:02.194054+03:00",
+      "end_local": "2027-06-21T12:13:02+03:00",
+      "zone": "Asia/Amman"
+    },
+    {
+      "track": 1,
+      "frame": 2,
+      "date": "2027-06-21",
+      "repeats": false,
+      "basis": "solar",
+      "requested": "12:00",
+      "scheduled": "12:00",
+      "shift_min": 0,
+      "solar_minute": 720,
+      "start_utc": "2027-06-21T09:36:03+00:00",
+      "center_utc": "2027-06-21T09:38:02.439258+00:00",
+      "end_utc": "2027-06-21T09:40:02+00:00",
+      "start_local": "2027-06-21T12:36:03+03:00",
+      "center_local": "2027-06-21T12:38:02.439258+03:00",
+      "end_local": "2027-06-21T12:40:02+03:00",
+      "zone": "Asia/Amman"
+    },
+    {
+      "track": 1,
+      "frame": 3,
+      "date": "2027-06-21",
+      "repeats": false,
+      "basis": "solar",
+      "requested": "12:27",
+      "scheduled": "12:27",
+      "shift_min": 0,
+      "solar_minute": 747,
+      "start_utc": "2027-06-21T10:03:03+00:00",
+      "center_utc": "2027-06-21T10:05:02.684456+00:00",
+      "end_utc": "2027-06-21T10:07:02+00:00",
+      "start_local": "2027-06-21T13:03:03+03:00",
+      "center_local": "2027-06-21T13:05:02.684456+03:00",
+      "end_local": "2027-06-21T13:07:02+03:00",
+      "zone": "Asia/Amman"
+    },
+    {
+      "track": 2,
+      "frame": 1,
+      "date": "2027-06-21",
+      "repeats": false,
+      "basis": "solar",
+      "requested": "11:33",
+      "scheduled": "11:33",
+      "shift_min": 0,
+      "solar_minute": 693,
+      "start_utc": "2027-06-21T16:54:29+00:00",
+      "center_utc": "2027-06-21T16:56:28.018815+00:00",
+      "end_utc": "2027-06-21T16:58:28+00:00",
+      "start_local": "2027-06-21T12:54:29-04:00",
+      "center_local": "2027-06-21T12:56:28.018815-04:00",
+      "end_local": "2027-06-21T12:58:28-04:00",
+      "zone": "America/New_York"
+    },
+    {
+      "track": 2,
+      "frame": 2,
+      "date": "2027-06-21",
+      "repeats": false,
+      "basis": "solar",
+      "requested": "12:00",
+      "scheduled": "12:00",
+      "shift_min": 0,
+      "solar_minute": 720,
+      "start_utc": "2027-06-21T17:21:29+00:00",
+      "center_utc": "2027-06-21T17:23:28.263826+00:00",
+      "end_utc": "2027-06-21T17:25:28+00:00",
+      "start_local": "2027-06-21T13:21:29-04:00",
+      "center_local": "2027-06-21T13:23:28.263826-04:00",
+      "end_local": "2027-06-21T13:25:28-04:00",
+      "zone": "America/New_York"
+    },
+    {
+      "track": 2,
+      "frame": 3,
+      "date": "2027-06-21",
+      "repeats": false,
+      "basis": "solar",
+      "requested": "12:27",
+      "scheduled": "12:27",
+      "shift_min": 0,
+      "solar_minute": 747,
+      "start_utc": "2027-06-21T17:48:29+00:00",
+      "center_utc": "2027-06-21T17:50:28.508828+00:00",
+      "end_utc": "2027-06-21T17:52:28+00:00",
+      "start_local": "2027-06-21T13:48:29-04:00",
+      "center_local": "2027-06-21T13:50:28.508828-04:00",
+      "end_local": "2027-06-21T13:52:28-04:00",
+      "zone": "America/New_York"
+    }
+  ],
+  "protection": {
+    "guard_solar": [
+      "11:04",
+      "12:56"
+    ],
+    "foreign_code_geometric_overlap": 0,
+    "minimum_cos_ppm": 929759,
+    "boxes": 112,
+    "phase_offset_um": 0,
+    "apron_cells": 3
+  },
+  "stop": {
+    "model": "opaque walls, direct geometric paths only",
+    "height_um": 35400,
+    "height_error_um": 100,
+    "wall_um": 300,
+    "edge_envelope_um": 400,
+    "rib_count": 18,
+    "rib_length_um": 193000,
+    "cap_count": 2,
+    "cap_length_um": 230800,
+    "guard_half_minutes": 56,
+    "min_side_excess_um": 89,
+    "min_end_excess_um": 5329,
+    "cutoff_excess_um": 95,
+    "required_clear_reserve_um": 200
+  },
+  "date_ranges": [
+    [
+      "2027-06-06",
+      "2027-07-06"
+    ],
+    [
+      "2027-06-06",
+      "2027-07-06"
+    ]
+  ]
+}

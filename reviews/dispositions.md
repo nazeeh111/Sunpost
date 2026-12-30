@@ -1,7 +1,7 @@
 # Technical decisions after review
 
 This is a record of corrections and the tests that support them.
-Three independent, limited reviews examined the optical assumptions,
+The first three independent, limited reviews examined the optical assumptions,
 capacity argument and one-minute proof. The reviews used separate
 snapshots. Later corrections and extensions were checked in the implementation
 and with separate numerical methods. This record is not external peer review.
@@ -46,6 +46,54 @@ No experimental validation has been performed.
   independent reviewer also found fractional solutions on cases that
   required branching. The argument makes no claim of fractional optimality,
   universal frame count or precision beyond the tested matrices.
+
+## Meridian and the calibration strip
+
+Two subsequent reviews examined the channel count and optical model,
+including whether the geometric result supports the stated light and
+print claims. The results and checks below apply to version 0.2.
+
+| Finding | Decision and evidence |
+|---|---|
+| Equal incident lux alone cannot bound diffuse power in a cell. Spatially varying directional mixtures can concentrate light. | Require the same incident radiance for each direction and wavelength over the face, or a separate upper bound on stray flux. Apply the same assumption to the direct beam. The [derivation](../docs/meridian-theory.md) specifies the optical constants. The 3∶1 test at 2,000 diffuse lux passes at 3.40 viewer lux and fails at 3.41. |
+| Solar directions and ray travel have opposite horizontal signs. | Use east, north, up for the vector to the Sun, and negate both horizontal components for propagation. The equinox and reflection checks exercise both hemispheres. |
+| An earlier default covered a narrower band, with a weaker elevation test. | The code and declaration now use 31.5°–37.5°, all seasonal declinations, and a 20° minimum after the angular expansion. A high-latitude annual control fails. |
+| A constant-success program could imitate a successful integer run. | Append fixed positive controls and six rejections. Report execution separately from a generated question stream. A test substitutes a constant-success program and requires its rejection. |
+| A rescaled film PDF with a refreshed manifest could escape an SVG-only audit. | Compare a reproducible PDF, read each physical polygon independently and test a rescaled page with a refreshed inventory. The [reader](../tools/meridian_print.py) reconstructs 1,800 and 1,980 bits on the two versions. |
+| Whole-second calendar output cannot represent arbitrary fractional instants. | Restrict calendar export to positive-duration windows and round inward. Preserve exact single instants in the table. Test a spring time change and a Pacific date-line location. |
+
+The [regression suite](../tests/test_meridian.py) includes the synthetic
+photographs and error controls. The quadratic optical calculation has no
+uniform error estimate relative to the full wave equation. The separate
+wave runs are sampled corroboration. The camera decoder assumes a common
+linear response and known cell-error bounds.
+
+## Route scheduling and physical support
+
+A separate pair of independent, limited reviews examined the finite
+scheduling algorithm, periodic entrance array, transfer claim and solar
+stop. They used pinned source and evidence. Follow-up implementations,
+including the whole-year interval search, were checked against controls
+and independent calculations. The following items changed the release.
+
+| Finding | Decision and evidence |
+|---|---|
+| Unguarded appointments before 06:00 or after 18:00 were incorrectly discarded even under polar daylight. | Bound sine and cosine using quadrant reflection and all contained extrema. Both solvers accept the 89.5° N, June 21, 05:50 solar example with zero movement. Only the optional guard retains the explicit daytime domain. |
+| One skipped transit could abort the whole season or transfer year. | An invalid date excludes intervals containing it. For Apia around December 28, 2011, a one-day radius survives. The transfer scan lists December 30 as unavailable. An explicitly mandatory missing date remains an error. |
+| A single dark station could receive a misleading geometric diagnosis. | Test light admission before attributing failure to guard packing. The zero-direct control now reports light and tests a different, explicitly labeled illumination proposal. |
+| A translated footprint could straddle an image boundary. | The solver locates a common gap in the occupied rows and columns. It reserves a blank tile on both sides, adjusts the finite aperture allowance and rechecks each printed support. The Daylight screen is intentionally displaced 1.8 mm north. |
+| Light can enter a bare slab edge and bypass the fins. | At hour angle 60° in the Amman example, the unsealed control permits about 90 mm of horizontal travel over 40 mm depth, enough to reach the first column. Each Route kit now includes two edge templates, four opaque wraps in assembly and an explicit side-light test. [Build steps](../routes/daylight/BUILD.md) |
+| The standalone kit did not label the illumination units or inequality directions. | The local and browser kits specify minima, maxima, spatial uniformity, screen and material assumptions. A job with no contrast requirement has a separate warning. |
+| Initial transfer replay only tested the film addresses and timing. | The [extended check](../tools/transfer_study.py) also reads the wall geometry and checks prescribed contrast from reference incidence. It tests every minute of 134 transferred days and detects excessively tall walls, insufficiently tall walls and bright ambient conditions. |
+
+[Route controls](../tests/test_routes.py) compare the retiming solver with
+exhaustive enumeration. The [calendar checks](../tests/test_calendar_fit.py)
+compare the longest-run procedure with exhaustive short calendars and
+reject an incomplete exclusion list. The [offline comparison](../tools/field_compare.cjs)
+tests the delivered four examples, clock and aperture geometry and
+transferred dates. The browser interface itself was exercised with
+simulated elements and canvas rendering. A visual browser session and
+physical trials remain unverified.
 
 ## What to build first
 

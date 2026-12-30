@@ -19,6 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 TOP = (
     "README.md",
+    "Fieldbook.html",
     "LICENSE",
     "NOTICE.md",
     "pyproject.toml",
@@ -32,6 +33,8 @@ TOP = (
 )
 DIRS = (
     "src",
+    "routes",
+    "meridian",
     "tests",
     "tools",
     "examples",
@@ -215,6 +218,7 @@ def main():
         products.append(archive_path)
         for name, src in {
             "Sunpost.pdf": "Sunpost.pdf",
+            "Fieldbook.html": "Fieldbook.html",
             "Sunpost.html": "Sunpost.html",
             "Tour.html": "Tour.html",
             "Studio.html": "Studio.html",

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sunpost-optics"
-version = "0.1.0"
+version = "0.2.0"
 description = "Compile dated solar directions and original images into a passive two-mask display"
 requires-python = ">=3.11"
 readme = "README.md"
@@ -18,7 +18,7 @@ sunpost = "sunpost.cli:main"
 [tool.setuptools.packages.find]
 where = ["src"]
 [tool.setuptools.package-data]
-sunpost = ["*.html","*.js","*.woff2","*.txt","land.json"]
+sunpost = ["*.html","*.js","*.woff2","*.txt","land.json","routes.json"]
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]

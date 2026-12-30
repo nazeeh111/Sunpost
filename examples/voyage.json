@@ -1,0 +1,47 @@
+{
+  "title": "Islands and high latitudes",
+  "size": [
+    11,
+    8
+  ],
+  "max_mm": [
+    405,
+    285
+  ],
+  "hold": 3,
+  "step": 5,
+  "move": 60,
+  "light": "hood",
+  "tracks": [
+    {
+      "name": "Reykjavík",
+      "lat": 64.1466,
+      "lon": -21.9426,
+      "zone": "Atlantic/Reykjavik",
+      "date": "2028-06-21",
+      "start": "11:00",
+      "every": 60,
+      "frames": "frames/flight.gif"
+    },
+    {
+      "name": "Kiritimati",
+      "lat": 1.8721,
+      "lon": -157.4278,
+      "zone": "Pacific/Kiritimati",
+      "date": "2028-03-20",
+      "start": "11:00",
+      "every": 60,
+      "frames": "frames/crossing.gif"
+    },
+    {
+      "name": "Ushuaia",
+      "lat": -54.8019,
+      "lon": -68.303,
+      "zone": "America/Argentina/Ushuaia",
+      "date": "2028-12-21",
+      "start": "11:00",
+      "every": 60,
+      "frames": "frames/dive.gif"
+    }
+  ]
+}

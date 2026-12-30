@@ -1,0 +1,66 @@
+{
+  "simulated": true,
+  "reference": "d4181aaa490f90bd6da2df6c435fefd849008ae7",
+  "aim_deg": 0.35,
+  "print_check": {
+    "pdf_sha256": "9328e7648a407c74c7a05593bcc20a06dccd6de36b702136b552fe34e447cfb7",
+    "plate_mm": [
+      363.2,
+      269.6
+    ],
+    "entrance": {
+      "page_mm": [
+        375.19998055555556,
+        281.5999927777778
+      ],
+      "clear_rectangles": 88,
+      "marks": 10,
+      "worst_delta_um": 0.18194444436812773
+    },
+    "code": {
+      "page_mm": [
+        375.19998055555556,
+        281.5999927777778
+      ],
+      "clear_rectangles": 7328,
+      "marks": 10,
+      "worst_delta_um": 0.18194444436812773
+    },
+    "decoded_bits": 792,
+    "tiles_read": 2141568,
+    "distinct_clear_states": 10
+  },
+  "integer_solar_minutes": true,
+  "sites": [
+    {
+      "name": "Amman",
+      "days": 1,
+      "samples": 21,
+      "peak_clock_error_seconds": 0.34243083000183105,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 21,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.2677141201043753
+    },
+    {
+      "name": "Blacksburg",
+      "days": 1,
+      "samples": 21,
+      "peak_clock_error_seconds": 0.36402463912963867,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 21,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.26769296305486967
+    },
+    {
+      "name": "Cape Town",
+      "days": 1,
+      "samples": 21,
+      "peak_clock_error_seconds": 0.3429439067840576,
+      "aperture_support_failures": 0,
+      "scheduled_samples": 21,
+      "foreign_support_samples": 0,
+      "peak_solar_radius_deg": 0.26771025520056374
+    }
+  ]
+}

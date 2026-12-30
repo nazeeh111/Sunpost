@@ -1,0 +1,146 @@
+-- Annual channels and balanced observations, using only finite counts.
+-- Discretization, light transport and the row extraction remain external.
+from Prim.Native.Nat use ℕ, zero, suc, ◌+◌, ◌*◌, ◌≤◌
+from native.Nat use mul-le-mul_right
+from std.Bool use Bool, false, true
+from std.Path use ◌≡◌
+from std.List use List, [], ◌∷◌
+
+-- The subjects are the floors of latitude in thousandths of a degree
+-- shifted by the allowed southern boundary. A 47 degree strict separation
+-- survives flooring as a weak 47000 unit separation.
+pub no-three : (a b c : ℕ) → a + 47000 ≤ b → b + 47000 ≤ c → c ≤ 93000 → ⊥
+no-three a b c p q r = omega
+
+-- Total unequal unordered pairs in one row of illuminated slot labels.
+abbrev pub ones : List Bool → ℕ
+ones [] = 0
+ones (true ∷ xs) = suc (ones xs)
+ones (false ∷ xs) = ones xs
+
+abbrev pub zeros : List Bool → ℕ
+zeros [] = 0
+zeros (true ∷ xs) = zeros xs
+zeros (false ∷ xs) = suc (zeros xs)
+
+abbrev pub pairs : List Bool → ℕ
+pairs [] = 0
+pairs (true ∷ xs) = zeros xs + pairs xs
+pairs (false ∷ xs) = ones xs + pairs xs
+
+pub count : (xs : List Bool) → pairs xs ≡ ones xs * zeros xs
+count [] = omega
+count (true ∷ xs) = omega (count xs)
+count (false ∷ xs) = omega (count xs)
+
+pub cap : (x y : ℕ) → x + y ≡ 10 → x * y ≤ 25
+cap zero y h = omega
+cap (suc zero) y h = omega
+cap (suc (suc zero)) y h = omega
+cap (suc (suc (suc zero))) y h = omega
+cap (suc (suc (suc (suc zero)))) y h = omega
+cap (suc (suc (suc (suc (suc zero))))) y h = omega
+cap (suc (suc (suc (suc (suc (suc zero)))))) y h = omega
+cap (suc (suc (suc (suc (suc (suc (suc zero))))))) y h = omega
+cap (suc (suc (suc (suc (suc (suc (suc (suc zero)))))))) y h = omega
+cap (suc (suc (suc (suc (suc (suc (suc (suc (suc zero))))))))) y h = omega
+cap (suc (suc (suc (suc (suc (suc (suc (suc (suc (suc zero)))))))))) y h = omega
+cap (suc (suc (suc (suc (suc (suc (suc (suc (suc (suc (suc k))))))))))) y h = omega
+
+abbrev pub energy : List (List Bool) → ℕ
+energy [] = 0
+energy (row ∷ rows) = pairs row + energy rows
+
+abbrev pub valid : List (List Bool) → Type 0
+valid [] = zero ≡ zero
+valid (row ∷ rows) = (ones row + zeros row ≡ 10) × valid rows
+
+abbrev pub number : List (List Bool) → ℕ
+number [] = 0
+number (row ∷ rows) = suc (number rows)
+
+pub ceiling : (rs : List (List Bool)) → valid rs → energy rs ≤ 25 * number rs
+ceiling [] h = omega
+ceiling (r ∷ rs) h = omega (count r, cap (ones r) (zeros r) h.0, ceiling rs h.1)
+
+-- The 45 unordered pairs require at least 8 disagreements each. Each
+-- slot uses exactly one half of the strip, so the row count is even.
+pub required-length : (rs : List (List Bool)) (half : ℕ) →
+  valid rs → 45 * 8 ≤ energy rs → number rs ≡ half + half → 16 ≤ number rs
+required-length rs half h coverage even = omega (ceiling rs h, coverage, even)
+
+-- An arbitrary pair of transmitted binary IDs and a measured word.
+pub data Triple : Type 0 where
+  triple : Bool → Bool → Bool → Triple
+
+abbrev diff : Bool → Bool → ℕ
+diff true true = 0
+diff false false = 0
+diff true false = 1
+diff false true = 1
+
+abbrev pub separation : List Triple → ℕ
+separation [] = 0
+separation (triple a b r ∷ xs) = diff a b + separation xs
+
+abbrev pub toA : List Triple → ℕ
+toA [] = 0
+toA (triple a b r ∷ xs) = diff a r + toA xs
+
+abbrev pub toB : List Triple → ℕ
+toB [] = 0
+toB (triple a b r ∷ xs) = diff b r + toB xs
+
+pub triangle : (xs : List Triple) → separation xs ≤ toA xs + toB xs
+triangle [] = omega
+triangle (triple false false false ∷ xs) = omega (triangle xs)
+triangle (triple true false false ∷ xs) = omega (triangle xs)
+triangle (triple false true false ∷ xs) = omega (triangle xs)
+triangle (triple true true false ∷ xs) = omega (triangle xs)
+triangle (triple false false true ∷ xs) = omega (triangle xs)
+triangle (triple true false true ∷ xs) = omega (triangle xs)
+triangle (triple false true true ∷ xs) = omega (triangle xs)
+triangle (triple true true true ∷ xs) = omega (triangle xs)
+
+pub decode-three : (xs : List Triple) → 8 ≤ separation xs → toA xs ≤ 3 → 5 ≤ toB xs
+decode-three xs gap close = omega (gap, close, triangle xs)
+
+-- Linear reconstruction with signed coefficients and bounded readings in a
+-- common integer unit. A negative coefficient swaps the measured and true
+-- intensities. A zero coefficient allows an arbitrary outlier.
+pub data Term : Type 0 where
+  term : ℕ → ℕ → ℕ → Term
+
+abbrev pub within : ℕ → List Term → Type 0
+within e [] = zero ≡ zero
+within e (term w x y ∷ xs) =
+  (x * w ≤ y * w + e * w) × (y * w ≤ x * w + e * w) × within e xs
+
+abbrev pub norm : List Term → ℕ
+norm [] = 0
+norm (term w x y ∷ xs) = w + norm xs
+
+abbrev pub lhs : List Term → ℕ
+lhs [] = 0
+lhs (term w x y ∷ xs) = x * w + lhs xs
+
+abbrev pub rhs : List Term → ℕ
+rhs [] = 0
+rhs (term w x y ∷ xs) = y * w + rhs xs
+
+pub sample : (w e x y : ℕ) → x ≤ y + e → x * w ≤ y * w + e * w
+sample w e x y h = omega (mul-le-mul_right w h)
+
+pub uncertainty : (e : ℕ) (ts : List Term) → within e ts →
+  (lhs ts ≤ rhs ts + e * norm ts) × (rhs ts ≤ lhs ts + e * norm ts)
+uncertainty e [] h = (omega, omega)
+uncertainty e (term w x y ∷ xs) h =
+  (omega (h.0, (uncertainty e xs h.2).0), omega (h.1, (uncertainty e xs h.2).1))
+
+-- If the inverse gives an exact value at scale 80 and has norm at most
+-- 400, prediction deviates by at most five input error units after scaling.
+pub forecast : (e u v : ℕ) (ts : List Term) → within e ts → norm ts ≤ 400 →
+  lhs ts + 80 * v ≡ rhs ts + 80 * u → (u ≤ v + 5 * e) × (v ≤ u + 5 * e)
+forecast e u v ts ok bounded reconstruction =
+  (omega ((uncertainty e ts ok).0, mul-le-mul_right e bounded, reconstruction),
+   omega ((uncertainty e ts ok).1, mul-le-mul_right e bounded, reconstruction))

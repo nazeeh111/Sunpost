@@ -42,6 +42,12 @@ def parser():
     )
     p.add_argument("--version", action="version", version=__version__)
     sub = p.add_subparsers(dest="action", required=True)
+    from .daily import add_commands
+
+    add_commands(sub, checker_args)
+    from .route import arguments
+
+    arguments(sub, checker_args)
     a = sub.add_parser("check", help="screen directions and rank geometry, no mask output")
     a.add_argument("job", type=Path)
     a = sub.add_parser("compile", help="compile an image schedule into a single physical design")
@@ -271,6 +277,14 @@ def run(a):
             command.insert(0, str(a.runner.resolve()))
     elif getattr(a, "runner", None):
         raise ValueError("Use --runner with --rattle")
+    if a.action in ("plan", "check-plan", "scan-plan", "find-dates", "best-season"):
+        from .route import run as route_run
+
+        return route_run(a, command)
+    if a.action in ("annual", "field", "survey", "aim"):
+        from .daily import run_daily
+
+        return run_daily(a, command)
     if a.action == "sun":
         return vars(solar(Site("point", a.lat, a.lon, a.zone), a.at))
     if a.action == "verify":
@@ -555,7 +569,7 @@ def main(argv=None):
             raise FileExistsError(f"Output exists. Choose a new path: {a.out}")
         answer = run(a)
         print(json_text(answer), end="")
-        return 0
+        return 3 if a.action in ("plan", "best-season") and answer["status"] == "blocked" else 0
     except Incompatible as exc:
         print(
             json_text(dict(status="incompatible", reason=str(exc), conflicts=exc.failures)),

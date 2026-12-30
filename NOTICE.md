@@ -11,7 +11,7 @@ numerical outputs use the [MIT license](LICENSE) unless noted here.
 * [Inter](https://github.com/rsms/inter) is copyright the Inter Project
   Authors, licensed under the [SIL Open Font License](src/sunpost/Inter-OFL.txt).
   The portable pages embed the font and license.
-* The printed guide embeds subsets of Bitstream Vera supplied by ReportLab.
+* The printed guide and paper field cards embed subsets of Bitstream Vera supplied by ReportLab.
   The [font notice and license](docs/bitstream-vera-license.txt) accompany it.
 * [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/)
   places its map data in the public domain. The [rounded outlines](src/sunpost/land.json)

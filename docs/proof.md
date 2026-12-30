@@ -202,3 +202,11 @@ Rattle describes itself as a research system. Review its [security
 considerations](https://github.com/anthropics/rattle#security-considerations).
 The optional executable has separate licensing in [verification](../verification/NOTICE)
 and the proof directory carries its own [notice](../proof/NOTICE).
+
+
+## Calendar displays
+
+The [annual clock and calibrated witness proofs](../theory/annual/Lib.antt)
+cover the stated conditional counting and propagation of measurement error.
+The [reference runs](verification-02.md) describe the numerical input,
+negative controls and direct replay of Route and Meridian integer checks.
